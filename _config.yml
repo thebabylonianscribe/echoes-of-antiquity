@@ -2,7 +2,7 @@ title: Echoes of Antiquity
 tagline: Explore the origins of civilization
 email: ''
 description: A careful guide to Sumerian cuneiform and the ancient world.
-baseurl: '/NOME-DO-REPOSITORIO'
+baseurl: '/echoes-of-antiquity'
 url: ''
 markdown: kramdown
 permalink: /:categories/:title/
