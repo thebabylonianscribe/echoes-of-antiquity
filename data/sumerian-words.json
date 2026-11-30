@@ -1,6 +1,46 @@
 [
-  {"lemma":"an","normalized":"an","readings":["an"],"glosses":["heaven","sky"],"sign_ids":["U+1202D"],"note":"Introductory gloss only; grammatical and semantic function depends on context."},
-  {"lemma":"dingir","normalized":"dingir","readings":["dingir"],"glosses":["god","deity"],"sign_ids":["U+1202D"],"note":"Can also function as a divine determinative; it is not always pronounced as an independent word."},
-  {"lemma":"ki","normalized":"ki","readings":["ki"],"glosses":["place","earth","ground"],"sign_ids":["U+121A0"],"note":"Meanings and grammatical uses depend on the construction."},
-  {"lemma":"lugal","normalized":"lugal","readings":["lugal"],"glosses":["king","ruler"],"sign_ids":["U+12217"],"note":"A conventional introductory gloss; usage varies historically."}
+  {"lemma":"an",
+    "normalized":"an",
+    "readings":["an"],
+    "glosses":["heaven","sky"],
+    "sign_ids":["U+1202D"],
+    "note":"Introductory gloss only; grammatical and semantic function depends on context."
+  },
+    {"lemma":"dingir",
+      "normalized":"dingir",
+      "readings":["dingir"],
+      "glosses":["god","deity"],
+      "sign_ids":["U+1202D"],
+      "note":"Can also function as a divine determinative; it is not always pronounced as an independent word."
+    },
+  {"lemma":"ki",
+    "normalized":"ki",
+    "readings":["ki"],
+    "glosses":["place","earth",
+      "ground"],"sign_ids":["U+121A0"],
+    "note":"Meanings and grammatical uses depend on the construction."
+  },
+  {"lemma":"lugal",
+    "normalized":"lugal",
+    "readings":["lugal"],
+    "glosses":["king","ruler"],
+    "sign_ids":["U+12217"],
+    "note":"A conventional introductory gloss; usage varies historically."
+  },  
+{
+  "lemma": "a",
+  "normalized": "a",
+  "readings": ["a"],
+  "glosses": ["water"],
+  "sign_ids": ["U+12000"],
+  "note": "Introductory gloss; verify lexical and grammatical uses in context."
+},
+{
+  "lemma": "e2",
+  "normalized": "e2",
+  "readings": ["e2", "é"],
+  "glosses": ["house", "temple"],
+  "sign_ids": ["U+1208D"],
+  "note": "Introductory gloss; verify readings and contextual uses in specialist editions."
+}  
 ]
