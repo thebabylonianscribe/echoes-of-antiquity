@@ -19,6 +19,14 @@
       .replace(/š/g, 'sh').replace(/ṣ/g, 's')
       .replace(/ʾ/g, '').replace(/[^a-z0-9]/g, '');
   }
+
+  function normalizeGlyph(value) {
+  return String(value || '').replace(
+    /[\uFE00-\uFE0F\u{E0100}-\u{E01EF}\s]/gu,
+    ''
+  );
+}
+  
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
@@ -28,25 +36,67 @@
     const glosses = (word ? word.glosses : sign.glosses).join(' · ');
     return `<article class="result-card"><div class="result-glyph" lang="sux">${escapeHtml(sign.unicode)}</div><div><h2 class="result-title">${escapeHtml(title)}</h2><div class="result-reading">${escapeHtml(reading)}</div><p class="result-gloss">${escapeHtml(glosses)}</p><p class="result-note">${escapeHtml(word ? word.note : sign.note)}</p><div class="result-meta-line">${escapeHtml(sign.id)} · ${escapeHtml(sign.language)} · ${escapeHtml(sign.record_status)}</div></div></article>`;
   }
-  function render() {
-    const query = normalize(input.value.trim());
-    if (!query) { results.innerHTML = '<p class="empty-state">Enter a sign, reading or word to begin.</p>'; count.textContent = '0 RESULTS'; return; }
-    let html = '';
-    if (mode === 'to-signs') {
-      const matches = words.filter(w => normalize(w.lemma).includes(query) || w.readings.some(r => normalize(r).includes(query)) || w.glosses.some(g => normalize(g).includes(query)));
-      const ids = new Set(matches.flatMap(w => w.sign_ids));
-      const matchedSigns = signs.filter(s => ids.has(s.id) || normalize(s.name).includes(query) || s.readings.some(r => normalize(r).includes(query)));
-      html = matchedSigns.map(s => {
-        const word = matches.find(w => w.sign_ids.includes(s.id));
-        return signCard(s, word);
-      }).join('');
-    } else {
-      const matchedSigns = signs.filter(s => s.unicode.includes(input.value.trim()) || normalize(s.name).includes(query) || s.readings.some(r => normalize(r).includes(query)) || s.glosses.some(g => normalize(g).includes(query)));
-      html = matchedSigns.map(s => signCard(s, null)).join('');
-    }
-    results.innerHTML = html || '<p class="empty-state">No matching entry in this small starter dataset. Try <strong>dingir</strong>, <strong>an</strong>, <strong>ki</strong> or <strong>lugal</strong>.</p>';
-    count.textContent = `${(html.match(/result-card/g) || []).length} ${((html.match(/result-card/g) || []).length === 1) ? 'RESULT' : 'RESULTS'}`;
+function render() {
+  const rawQuery = input.value.trim();
+  const query = normalize(rawQuery);
+  const glyphQuery = normalizeGlyph(rawQuery);
+
+  if (!rawQuery) {
+    results.innerHTML = '<p class="empty-state">Enter a sign, reading or word to begin.</p>';
+    count.textContent = '0 RESULTS';
+    return;
   }
+
+  let html = '';
+
+  if (mode === 'to-signs') {
+    const matches = words.filter(w =>
+      query && (
+        normalize(w.lemma).includes(query) ||
+        w.readings.some(r => normalize(r).includes(query)) ||
+        w.glosses.some(g => normalize(g).includes(query))
+      )
+    );
+
+    const ids = new Set(matches.flatMap(w => w.sign_ids));
+
+    const matchedSigns = signs.filter(s =>
+      ids.has(s.id) ||
+      (query && (
+        normalize(s.name).includes(query) ||
+        s.readings.some(r => normalize(r).includes(query))
+      ))
+    );
+
+    html = matchedSigns.map(s => {
+      const word = matches.find(w => w.sign_ids.includes(s.id));
+      return signCard(s, word);
+    }).join('');
+
+  } else {
+    const matchedSigns = signs.filter(s => {
+      const glyphMatch =
+        glyphQuery &&
+        normalizeGlyph(s.unicode).includes(glyphQuery);
+
+      const textMatch = query && (
+        normalize(s.name).includes(query) ||
+        s.readings.some(r => normalize(r).includes(query)) ||
+        s.glosses.some(g => normalize(g).includes(query))
+      );
+
+      return glyphMatch || textMatch;
+    });
+
+    html = matchedSigns.map(s => signCard(s, null)).join('');
+  }
+
+  results.innerHTML = html ||
+    '<p class="empty-state">No matching entry in this small starter dataset. Try <strong>dingir</strong>, <strong>an</strong>, <strong>ki</strong> or <strong>lugal</strong>.</p>';
+
+  const total = (html.match(/result-card/g) || []).length;
+  count.textContent = `${total} ${total === 1 ? 'RESULT' : 'RESULTS'}`;
+}
   function setMode(next) {
     mode = next;
     tabs.forEach(tab => { const active = tab.dataset.mode === mode; tab.classList.toggle('active', active); tab.setAttribute('aria-selected', String(active)); });
