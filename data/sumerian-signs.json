@@ -31,5 +31,27 @@
     "note": "Common introductory gloss. Historical titles and their political force vary by period and context.",
     "record_status": "starter-record; verify against cited editions before scholarly reuse",
     "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
-  }
+  },
+{
+  "id": "U+12000",
+  "unicode": "𒀀",
+  "name": "A",
+  "readings": ["a"],
+  "language": "Sumerian",
+  "glosses": ["water"],
+  "note": "Introductory lexical association. Verify the reading and contextual uses against specialist editions.",
+  "record_status": "provisional; requires lexical verification",
+  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+},
+{
+  "id": "U+1208D",
+  "unicode": "𒂍",
+  "name": "E₂",
+  "readings": ["e2", "é"],
+  "language": "Sumerian",
+  "glosses": ["house", "temple"],
+  "note": "Introductory glosses. The reading and meaning depend on textual context.",
+  "record_status": "provisional; requires lexical verification",
+  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+}
 ]
