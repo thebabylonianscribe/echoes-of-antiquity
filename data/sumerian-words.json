@@ -42,5 +42,30 @@
   "glosses": ["house", "temple"],
   "sign_ids": ["U+1208D"],
   "note": "Introductory gloss; verify readings and contextual uses in specialist editions."
-}  
+},
+  
+  {
+    "lemma": "en",
+    "normalized": "en",
+    "readings": ["en"],
+    "glosses": ["lord", "master"],
+    "sign_ids": ["U+12097"],
+    "note": "Introductory gloss; lexical and historical uses require contextual verification."
+  },
+  {
+    "lemma": "sal",
+    "normalized": "sal",
+    "readings": ["sal"],
+    "glosses": ["woman", "female"],
+    "sign_ids": ["U+12229"],
+    "note": "Introductory gloss; grammatical and lexical uses depend on context."
+  },
+  {
+    "lemma": "ud",
+    "normalized": "ud",
+    "readings": ["ud"],
+    "glosses": ["day", "sun"],
+    "sign_ids": ["U+12313"],
+    "note": "Introductory gloss; meanings and uses depend on the construction."
+  }
 ]
