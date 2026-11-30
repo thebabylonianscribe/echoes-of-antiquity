@@ -1,0 +1,16 @@
+title: Echoes of Antiquity
+tagline: Explore the origins of civilization
+email: ''
+description: A careful guide to Sumerian cuneiform and the ancient world.
+baseurl: '/NOME-DO-REPOSITORIO'
+url: ''
+markdown: kramdown
+permalink: /:categories/:title/
+plugins: []
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - docs
+  - node_modules
+  - vendor
