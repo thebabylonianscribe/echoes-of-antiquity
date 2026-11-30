@@ -1,0 +1,35 @@
+[
+  {
+    "id": "U+1202D",
+    "unicode": "𒀭",
+    "name": "AN / DINGIR",
+    "readings": ["an", "dingir"],
+    "language": "Sumerian",
+    "glosses": ["heaven", "sky", "deity / divine determinative"],
+    "note": "The sign has several uses. Its reading and function depend on its position and the text; the glosses here are introductory, not interchangeable translations.",
+    "record_status": "starter-record; verify against cited editions before scholarly reuse",
+    "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
+  },
+  {
+    "id": "U+121A0",
+    "unicode": "𒆠",
+    "name": "KI",
+    "readings": ["ki"],
+    "language": "Sumerian",
+    "glosses": ["place", "earth / ground"],
+    "note": "A sign with multiple logographic and grammatical uses. Do not assume one English equivalent in every occurrence.",
+    "record_status": "starter-record; verify against cited editions before scholarly reuse",
+    "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
+  },
+  {
+    "id": "U+12217",
+    "unicode": "𒈗",
+    "name": "LUGAL",
+    "readings": ["lugal"],
+    "language": "Sumerian",
+    "glosses": ["king", "ruler"],
+    "note": "Common introductory gloss. Historical titles and their political force vary by period and context.",
+    "record_status": "starter-record; verify against cited editions before scholarly reuse",
+    "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
+  }
+]
