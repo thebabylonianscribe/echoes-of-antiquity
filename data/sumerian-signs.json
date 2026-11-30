@@ -53,5 +53,40 @@
   "note": "Introductory glosses. The reading and meaning depend on textual context.",
   "record_status": "provisional; requires lexical verification",
   "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-}
+},
+  
+  {
+    "id": "U+12097",
+    "unicode": "𒂗",
+    "name": "EN",
+    "readings": ["en"],
+    "language": "Sumerian",
+    "glosses": ["lord", "master"],
+    "note": "An introductory gloss. The sign can have different readings and functions depending on the text and period.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
+  },
+  {
+    "id": "U+12229",
+    "unicode": "𒈩",
+    "name": "SAL",
+    "readings": ["sal"],
+    "language": "Sumerian",
+    "glosses": ["woman", "female"],
+    "note": "Introductory glosses only. The sign's grammatical and lexical uses depend on context.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
+  },
+  {
+    "id": "U+12313",
+    "unicode": "𒌓",
+    "name": "UD",
+    "readings": ["ud"],
+    "language": "Sumerian",
+    "glosses": ["day", "sun"],
+    "note": "Introductory glosses. Do not assume that these meanings are interchangeable in every occurrence.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
+  }
+
 ]
