@@ -66,17 +66,17 @@
     "record_status": "provisional; requires lexical verification",
     "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
   },
-  {
-    "id": "U+12229",
-    "unicode": "𒈩",
-    "name": "SAL",
-    "readings": ["sal"],
-    "language": "Sumerian",
-    "glosses": ["woman", "female"],
-    "note": "Introductory glosses only. The sign's grammatical and lexical uses depend on context.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
-  },
+{
+  "id": "U+122A9",
+  "unicode": "𒊩",
+  "name": "SAL",
+  "readings": ["sal"],
+  "language": "Sumerian",
+  "glosses": ["woman", "female"],
+  "note": "Introductory glosses only. The sign's grammatical and lexical uses depend on context.",
+  "record_status": "provisional; requires lexical verification",
+  "source_note": "Unicode character identity verified; lexical values require verification against specialist editions."
+},
   {
     "id": "U+12313",
     "unicode": "𒌓",
