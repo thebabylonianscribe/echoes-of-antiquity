@@ -24,7 +24,9 @@ permalink: /discover/
       Discover how ancient people used clay to record transactions,
       preserve knowledge and tell stories.
     </p>
-    <span class="text-link">Coming soon</span>
+    <a class="text-link" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
+      Read the article →
+    </a>
   </article>
 
   <article class="discover-card">
