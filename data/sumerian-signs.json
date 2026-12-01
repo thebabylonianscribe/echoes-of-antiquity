@@ -1,3 +1,4 @@
+
 [
   {
     "id": "U+1202D",
@@ -6,9 +7,9 @@
     "readings": ["an", "dingir"],
     "language": "Sumerian",
     "glosses": ["heaven", "sky", "deity / divine determinative"],
-    "note": "The sign has several uses. Its reading and function depend on its position and the text; the glosses here are introductory, not interchangeable translations.",
+    "note": "The reading and function depend on context.",
     "record_status": "starter-record; verify against cited editions before scholarly reuse",
-    "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
   },
   {
     "id": "U+121A0",
@@ -17,9 +18,9 @@
     "readings": ["ki"],
     "language": "Sumerian",
     "glosses": ["place", "earth / ground"],
-    "note": "A sign with multiple logographic and grammatical uses. Do not assume one English equivalent in every occurrence.",
+    "note": "A sign with multiple logographic and grammatical uses.",
     "record_status": "starter-record; verify against cited editions before scholarly reuse",
-    "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
   },
   {
     "id": "U+12217",
@@ -28,32 +29,32 @@
     "readings": ["lugal"],
     "language": "Sumerian",
     "glosses": ["king", "ruler"],
-    "note": "Common introductory gloss. Historical titles and their political force vary by period and context.",
+    "note": "Historical titles vary by period and context.",
     "record_status": "starter-record; verify against cited editions before scholarly reuse",
-    "source_note": "Unicode code point and character identity are provided for lookup; lexical values require specialist verification."
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
   },
-{
-  "id": "U+12000",
-  "unicode": "𒀀",
-  "name": "A",
-  "readings": ["a"],
-  "language": "Sumerian",
-  "glosses": ["water"],
-  "note": "Introductory lexical association. Verify the reading and contextual uses against specialist editions.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+1208D",
-  "unicode": "𒂍",
-  "name": "E₂",
-  "readings": ["e2", "é"],
-  "language": "Sumerian",
-  "glosses": ["house", "temple"],
-  "note": "Introductory glosses. The reading and meaning depend on textual context.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
+  {
+    "id": "U+12000",
+    "unicode": "𒀀",
+    "name": "A",
+    "readings": ["a"],
+    "language": "Sumerian",
+    "glosses": ["water"],
+    "note": "Introductory lexical association.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+1208D",
+    "unicode": "𒂍",
+    "name": "E₂",
+    "readings": ["e2", "é"],
+    "language": "Sumerian",
+    "glosses": ["house", "temple"],
+    "note": "Reading and meaning depend on textual context.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
   {
     "id": "U+12097",
     "unicode": "𒂗",
@@ -61,21 +62,21 @@
     "readings": ["en"],
     "language": "Sumerian",
     "glosses": ["lord", "master"],
-    "note": "An introductory gloss. The sign can have different readings and functions depending on the text and period.",
+    "note": "The sign can have different readings and functions.",
     "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
   },
-{
-  "id": "U+122A9",
-  "unicode": "𒊩",
-  "name": "SAL",
-  "readings": ["sal"],
-  "language": "Sumerian",
-  "glosses": ["woman", "female"],
-  "note": "Introductory glosses only. The sign's grammatical and lexical uses depend on context.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode character identity; lexical values require specialist verification."
-},
+  {
+    "id": "U+122A9",
+    "unicode": "𒊩",
+    "name": "SAL",
+    "readings": ["sal"],
+    "language": "Sumerian",
+    "glosses": ["woman", "female"],
+    "note": "Grammatical and lexical uses depend on context.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
   {
     "id": "U+12313",
     "unicode": "𒌓",
@@ -83,119 +84,107 @@
     "readings": ["ud"],
     "language": "Sumerian",
     "glosses": ["day", "sun"],
-    "note": "Introductory glosses. Do not assume that these meanings are interchangeable in every occurrence.",
+    "note": "Meanings are not interchangeable in every occurrence.",
     "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require verification against specialist editions."
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
   },
-  ,
-{
-  "id": "U+120BC",
-  "unicode": "𒂼",
-  "name": "AMA",
-  "readings": ["ama"],
-  "language": "Sumerian",
-  "glosses": ["mother"],
-  "note": "Introductory gloss; usage depends on textual context.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+12111",
-  "unicode": "𒄑",
-  "name": "GIŠ",
-  "readings": ["ĝeš", "giš"],
-  "language": "Sumerian",
-  "glosses": ["tree", "wood"],
-  "note": "May also function as a determinative in written words.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+121B3",
-  "unicode": "𒆳",
-  "name": "KUR",
-  "readings": ["kur"],
-  "language": "Sumerian",
-  "glosses": ["mountain", "foreign land"],
-  "note": "Meanings vary with context and textual period.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+1222C",
-  "unicode": "𒈬",
-  "name": "MU",
-  "readings": ["mu"],
-  "language": "Sumerian",
-  "glosses": ["name", "year"],
-  "note": "A sign with multiple lexical and grammatical uses.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+12261",
-  "unicode": "𒉡",
-  "name": "NU",
-  "readings": ["nu"],
-  "language": "Sumerian",
-  "glosses": ["not", "no"],
-  "note": "Introductory gloss for a negative element; grammatical function depends on context.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+122BA",
-  "unicode": "𒊺",
-  "name": "ŠE",
-  "readings": ["še"],
-  "language": "Sumerian",
-  "glosses": ["barley", "grain"],
-  "note": "A common agricultural term in Mesopotamian texts.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+122D7",
-  "unicode": "𒋗",
-  "name": "ŠU",
-  "readings": ["šu"],
-  "language": "Sumerian",
-  "glosses": ["hand"],
-  "note": "Also appears in expressions with meanings beyond the body part.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+12309",
-  "unicode": "𒌉",
-  "name": "DUMU",
-  "readings": ["dumu"],
-  "language": "Sumerian",
-  "glosses": ["child", "son"],
-  "note": "Kinship and status terminology should be interpreted in context.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+12337",
-  "unicode": "𒌷",
-  "name": "URU",
-  "readings": ["uru"],
-  "language": "Sumerian",
-  "glosses": ["city", "town"],
-  "note": "Commonly associated with urban settlements.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-},
-{
-  "id": "U+120BC",
-  "unicode": "𒂼",
-  "name": "AMA",
-  "readings": ["ama"],
-  "language": "Sumerian",
-  "glosses": ["mother"],
-  "note": "Introductory gloss; usage depends on textual context.",
-  "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
-}
+  {
+    "id": "U+120BC",
+    "unicode": "𒂼",
+    "name": "AMA",
+    "readings": ["ama"],
+    "language": "Sumerian",
+    "glosses": ["mother"],
+    "note": "Introductory gloss; usage depends on textual context.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+12111",
+    "unicode": "𒄑",
+    "name": "GIŠ",
+    "readings": ["ĝeš", "giš"],
+    "language": "Sumerian",
+    "glosses": ["tree", "wood"],
+    "note": "May also function as a determinative.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+121B3",
+    "unicode": "𒆳",
+    "name": "KUR",
+    "readings": ["kur"],
+    "language": "Sumerian",
+    "glosses": ["mountain", "foreign land"],
+    "note": "Meanings vary with context and textual period.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+1222C",
+    "unicode": "𒈬",
+    "name": "MU",
+    "readings": ["mu"],
+    "language": "Sumerian",
+    "glosses": ["name", "year"],
+    "note": "A sign with multiple lexical and grammatical uses.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+12261",
+    "unicode": "𒉡",
+    "name": "NU",
+    "readings": ["nu"],
+    "language": "Sumerian",
+    "glosses": ["not", "no"],
+    "note": "Negative element; grammatical function depends on context.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+122BA",
+    "unicode": "𒊺",
+    "name": "ŠE",
+    "readings": ["še"],
+    "language": "Sumerian",
+    "glosses": ["barley", "grain"],
+    "note": "A common agricultural term in Mesopotamian texts.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+122D7",
+    "unicode": "𒋗",
+    "name": "ŠU",
+    "readings": ["šu"],
+    "language": "Sumerian",
+    "glosses": ["hand"],
+    "note": "Also appears in expressions with broader meanings.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+12309",
+    "unicode": "𒌉",
+    "name": "DUMU",
+    "readings": ["dumu"],
+    "language": "Sumerian",
+    "glosses": ["child", "son"],
+    "note": "Kinship terminology should be interpreted in context.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  },
+  {
+    "id": "U+12337",
+    "unicode": "𒌷",
+    "name": "URU",
+    "readings": ["uru"],
+    "language": "Sumerian",
+    "glosses": ["city", "town"],
+    "note": "Commonly associated with urban settlements.",
+    "record_status": "provisional; requires lexical verification",
+    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+  }
 ]
