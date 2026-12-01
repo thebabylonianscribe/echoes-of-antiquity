@@ -1,18 +1,136 @@
 ---
 layout: default
-title: The first words of civilization
+title: Explore the Ancient World
 permalink: /
 ---
+
 <section class="hero">
-  <p class="eyebrow">A field guide to the ancient world</p>
-  <h1>Read the signs.<br><em>Meet the world behind them.</em></h1>
-  <p class="hero-copy">Explore the building blocks of Sumerian cuneiform — one sign, reading and word at a time.</p>
-  <a class="button" href="{{ '/translator/' | relative_url }}">Explore the cuneiform tool <span aria-hidden="true">↗</span></a>
-  <p class="hero-note">A research-led learning resource. Not an automatic sentence translator.</p>
+  <p class="eyebrow">Discover the world that came before us</p>
+
+  <h1>Echoes of<br><em>Antiquity.</em></h1>
+
+  <p class="hero-copy">
+    Step into the ancient world through forgotten stories, remarkable discoveries,
+    interactive experiences and the traces left by early civilizations.
+  </p>
+
+  <a class="button" href="{{ '/learn/' | relative_url }}">
+    Start exploring <span aria-hidden="true">↗</span>
+  </a>
+
+  <p class="hero-note">
+    No history background required. Just curiosity.
+  </p>
 </section>
-<section class="feature-grid" aria-label="Explore">
-  <a class="feature-card" href="{{ '/translator/' | relative_url }}"><span class="card-index">01 / TOOL</span><span class="feature-sign">𒀭</span><h2>Cuneiform explorer</h2><p>Look up a sign, search a transliteration, and explore concise English glosses.</p><span class="text-link">Open the tool →</span></a>
-  <a class="feature-card" href="{{ '/learn/' | relative_url }}"><span class="card-index">02 / FIELD NOTES</span><span class="feature-sign">𒆠</span><h2>Learn the script</h2><p>Build a foundation in the history, structure and interpretation of cuneiform.</p><span class="text-link">Start learning →</span></a>
-  <div class="feature-card feature-card-dark"><span class="card-index">03 / PRINCIPLE</span><span class="feature-sign">𒈗</span><h2>Context matters</h2><p>A sign can have several readings and uses. We show uncertainty rather than hiding it.</p><span class="text-link">Our editorial standard</span></div>
+
+<section class="feature-grid" aria-label="Explore the ancient world">
+
+  <a class="feature-card" href="{{ '/learn/' | relative_url }}">
+    <span class="card-index">01 / DISCOVER</span>
+    <span class="feature-sign">𒀭</span>
+    <h2>Stories of the past</h2>
+    <p>
+      Meet ancient people, explore forgotten cities and uncover the stories
+      behind the world's earliest civilizations.
+    </p>
+    <span class="text-link">Discover ancient history →</span>
+  </a>
+
+  <a class="feature-card" href="{{ '/translator/' | relative_url }}">
+    <span class="card-index">02 / EXPLORE</span>
+    <span class="feature-sign">𒆠</span>
+    <h2>Unlock ancient writing</h2>
+    <p>
+      Explore Sumerian cuneiform, look up signs and discover how people
+      recorded their world thousands of years ago.
+    </p>
+    <span class="text-link">Open the Cuneiform Explorer →</span>
+  </a>
+
+  <div class="feature-card">
+    <span class="card-index">03 / EXPERIENCE</span>
+    <span class="feature-sign">𒈗</span>
+    <h2>History you can experience</h2>
+    <p>
+      Take on challenges, test your knowledge and experience the ancient
+      world through interactive activities.
+    </p>
+    <span class="text-link">New experiences coming soon</span>
+  </div>
+
+  <a class="feature-card" href="{{ '/learn/' | relative_url }}">
+    <span class="card-index">04 / LEARN</span>
+    <span class="feature-sign">𒂍</span>
+    <h2>Learn at your own pace</h2>
+    <p>
+      Build your understanding with accessible guides, explanations and
+      learning resources for curious minds.
+    </p>
+    <span class="text-link">Explore learning resources →</span>
+  </a>
+
 </section>
-<section class="intro-row"><div><p class="eyebrow">A note on translation</p><h2>Signs are clues,<br>not one-to-one words.</h2></div><p>Cuneiform is a writing system used for multiple languages over thousands of years. This first release focuses on introductory Sumerian sign and word lookup. Results are learning aids, not definitive translations of ancient passages.</p></section>
+
+<section class="intro-row" id="cuneiform">
+  <div>
+    <p class="eyebrow">Start with Mesopotamia</p>
+    <h2>Before books,<br>there were clay tablets.</h2>
+  </div>
+
+  <div>
+    <p>
+      Thousands of years ago, people in Mesopotamia developed one of the
+      world's earliest writing systems. They used clay tablets to record
+      transactions, tell stories, preserve knowledge and communicate across
+      generations.
+    </p>
+    <p>
+      Their marks still speak to us today. Begin exploring the signs,
+      words and world of Sumerian cuneiform.
+    </p>
+    <a class="text-link" href="{{ '/translator/' | relative_url }}">
+      Explore cuneiform →
+    </a>
+  </div>
+</section>
+
+<section class="intro-row" id="stories">
+  <div>
+    <p class="eyebrow">Stories worth rediscovering</p>
+    <h2>The ancient world<br>was full of life.</h2>
+  </div>
+
+  <div>
+    <p>
+      Ancient history is more than kings, battles and dates. It is also
+      about students learning to write, merchants keeping accounts,
+      families telling stories and ordinary people playing games.
+    </p>
+    <p>
+      We bring these human stories into focus, making the distant past
+      easier to understand and more exciting to explore.
+    </p>
+    <a class="text-link" href="{{ '/learn/' | relative_url }}">
+      Begin your journey →
+    </a>
+  </div>
+</section>
+
+<section class="intro-row">
+  <div>
+    <p class="eyebrow">Our approach</p>
+    <h2>Curiosity first.<br>Context always.</h2>
+  </div>
+
+  <div>
+    <p>
+      The ancient world is complex. Words, signs, objects and historical
+      accounts can have different interpretations depending on their
+      context.
+    </p>
+    <p>
+      We aim to make ancient history accessible without hiding uncertainty
+      or presenting learning tools as definitive scholarly translations.
+    </p>
+  </div>
+</section>
