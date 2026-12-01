@@ -67,5 +67,13 @@
     "glosses": ["day", "sun"],
     "sign_ids": ["U+12313"],
     "note": "Introductory gloss; meanings and uses depend on the construction."
-  }
+  }, {"lemma":"ama","normalized":"ama","readings":["ama"],"glosses":["mother"],"sign_ids":["U+120BC"],"note":"Introductory gloss; usage depends on textual context."},
+{"lemma":"ĝeš","normalized":"gesh","readings":["ĝeš","giš"],"glosses":["tree","wood"],"sign_ids":["U+12111"],"note":"May also function as a determinative."},
+{"lemma":"kur","normalized":"kur","readings":["kur"],"glosses":["mountain","foreign land"],"sign_ids":["U+121B3"],"note":"Meanings vary with context."},
+{"lemma":"mu","normalized":"mu","readings":["mu"],"glosses":["name","year"],"sign_ids":["U+1222C"],"note":"A sign with multiple lexical and grammatical uses."},
+{"lemma":"nu","normalized":"nu","readings":["nu"],"glosses":["not","no"],"sign_ids":["U+12261"],"note":"Negative element; grammatical function depends on context."},
+{"lemma":"še","normalized":"she","readings":["še"],"glosses":["barley","grain"],"sign_ids":["U+122BA"],"note":"Common agricultural term."},
+{"lemma":"šu","normalized":"shu","readings":["šu"],"glosses":["hand"],"sign_ids":["U+122D7"],"note":"Also appears in expressions with broader meanings."},
+{"lemma":"dumu","normalized":"dumu","readings":["dumu"],"glosses":["child","son"],"sign_ids":["U+12309"],"note":"Kinship terminology should be interpreted in context."},
+{"lemma":"uru","normalized":"uru","readings":["uru"],"glosses":["city","town"],"sign_ids":["U+12337"],"note":"Commonly associated with urban settlements."}
 ]
