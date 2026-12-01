@@ -47,7 +47,7 @@ permalink: /
     <span class="text-link">Open the Cuneiform Explorer →</span>
   </a>
 
-  <div class="feature-card">
+  <div class="feature-card" id="experience">
     <span class="card-index">03 / EXPERIENCE</span>
     <span class="feature-sign">𒈗</span>
     <h2>History you can experience</h2>
