@@ -54,7 +54,6 @@
   "record_status": "provisional; requires lexical verification",
   "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
 },
-  
   {
     "id": "U+12097",
     "unicode": "𒂗",
@@ -75,7 +74,7 @@
   "glosses": ["woman", "female"],
   "note": "Introductory glosses only. The sign's grammatical and lexical uses depend on context.",
   "record_status": "provisional; requires lexical verification",
-  "source_note": "Unicode character identity verified; lexical values require verification against specialist editions."
+  "source_note": "Unicode character identity; lexical values require specialist verification."
 },
   {
     "id": "U+12313",
