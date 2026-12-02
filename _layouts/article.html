@@ -1,0 +1,45 @@
+---
+layout: default
+---
+
+<article class="article-page">
+  <header class="article-header">
+    <p class="eyebrow">
+      {% if page.categories contains "discover" %}
+        DISCOVER THE ANCIENT WORLD
+      {% else %}
+        ECHOES OF ANTIQUITY
+      {% endif %}
+    </p>
+
+    <h1>{{ page.title }}</h1>
+
+    {% if page.description %}
+      <p class="article-deck">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="article-meta">
+      {% if page.date %}
+        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
+          {{ page.date | date: "%B %-d, %Y" }}
+        </time>
+      {% endif %}
+
+      {% if page.author %}
+        <span>·</span>
+        <span>{{ page.author }}</span>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="article-content">
+    {{ content }}
+  </div>
+
+  <footer class="article-footer">
+    <p>Continue exploring the ancient world.</p>
+    <a class="text-link" href="{{ '/discover/' | relative_url }}">
+      More stories from the past →
+    </a>
+  </footer>
+</article>
