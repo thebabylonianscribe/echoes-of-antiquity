@@ -79,12 +79,21 @@ History is not only about what makes past civilizations different from our own. 
 
 The Royal Game of Ur reminds us that people were playing, competing and having fun long before the modern world existed.
 
-<div class="references">
+<section class="references">
+  <h2>References and further reading</h2>
 
-## References and further reading
-
-- Leonard Woolley, archaeological reports on the excavations at Ur and its Royal Cemetery.
-- The British Museum: collection and research materials on the Royal Game of Ur.
-- Irving Finkel: research on the Babylonian clay tablet preserving rules for the game of twenty squares.
-
-</div>
+  <ul>
+    <li>
+      Leonard Woolley, archaeological reports on the excavations
+      at Ur and its Royal Cemetery.
+    </li>
+    <li>
+      The British Museum, collection and research materials
+      on the Royal Game of Ur.
+    </li>
+    <li>
+      Irving Finkel, research on the Babylonian clay tablet
+      preserving rules for the Game of Twenty Squares.
+    </li>
+  </ul>
+</section>
