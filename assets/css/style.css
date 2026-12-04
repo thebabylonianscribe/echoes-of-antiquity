@@ -737,5 +737,159 @@ main {
     padding: 25px;
   }
 }
-  
+
+  /* LEARN PAGE */
+
+.learning-intro {
+  max-width: 700px;
+  margin: 70px 0 55px;
+}
+
+.learning-intro h2,
+.learning-more h2 {
+  font-family: var(--serif);
+  font-size: clamp(29px, 4vw, 40px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 12px 0 16px;
+}
+
+.learning-intro > p:last-child,
+.learning-more > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.learning-path {
+  margin: 65px 0 90px;
+}
+
+.learning-path-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--line);
+}
+
+.learning-path-header h2 {
+  font-family: var(--serif);
+  font-size: clamp(27px, 4vw, 37px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.learning-path-header p:not(.eyebrow) {
+  max-width: 620px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.learning-level {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.lesson-list {
+  border-bottom: 1px solid var(--line);
+}
+
+.lesson-card {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.lesson-card:last-child {
+  border-bottom: none;
+}
+
+.lesson-number {
+  font-family: var(--serif);
+  font-size: 34px;
+  color: var(--terra);
+}
+
+.lesson-info h3 {
+  margin: 7px 0 10px;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.lesson-info > p:not(.lesson-status) {
+  max-width: 680px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.lesson-status {
+  color: var(--terra);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.lesson-info .text-link {
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.learning-more {
+  margin: 80px 0 60px;
+  padding: 35px;
+  background: var(--paper-dark, #eee9de);
+}
+
+.learning-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 25px;
+  margin-top: 25px;
+}
+
+.learning-links a {
+  color: var(--terra);
+  font-size: 14px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+}
+
+.learning-links a:hover {
+  border-color: var(--terra);
+}
+
+@media (max-width: 600px) {
+  .learning-path-header {
+    flex-direction: column;
+  }
+
+  .lesson-card {
+    grid-template-columns: 42px 1fr;
+    gap: 12px;
+    padding: 24px 0;
+  }
+
+  .lesson-number {
+    font-size: 28px;
+  }
+
+  .lesson-info h3 {
+    font-size: 22px;
+  }
+
+  .learning-more {
+    padding: 24px;
+  }
+}
 }
