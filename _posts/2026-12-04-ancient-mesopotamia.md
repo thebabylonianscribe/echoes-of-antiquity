@@ -5,6 +5,8 @@ description: "Discover ancient Mesopotamia through its geography, first cities, 
 date: 2026-12-04
 categories:
   - discover
+tags:
+  - civilizations
 permalink: /discover/ancient-mesopotamia/
 ---
 
