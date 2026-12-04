@@ -656,4 +656,25 @@ main {
     margin-top: 38px;
   }
 }
+
+  /* RELATED ARTICLES */
+
+.related-articles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 22px;
+}
+
+.related-articles a {
+  color: var(--terra);
+  font-size: 13px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+}
+
+.related-articles a:hover {
+  border-color: var(--terra);
+}
 }
