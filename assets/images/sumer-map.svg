@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="title desc">
+  <title id="title">Map of ancient Sumer in southern Mesopotamia</title>
+  <desc id="desc">A schematic map showing the approximate locations of Nippur, Uruk, Lagash, Ur and Eridu, between the Euphrates and Tigris rivers, north of the Persian Gulf.</desc>
+
+  <defs>
+    <pattern id="paper" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#f4efe3"/>
+      <circle cx="2" cy="3" r=".45" fill="#d8cfbd" opacity=".45"/>
+      <circle cx="9" cy="9" r=".35" fill="#d8cfbd" opacity=".35"/>
+    </pattern>
+    <pattern id="water" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#dce7e4"/>
+      <path d="M0 5 Q4 2 8 5 T16 5" fill="none" stroke="#b5cbc7" stroke-width="1" opacity=".65"/>
+    </pattern>
+    <style>
+      .map-label { font-family: Georgia, serif; fill: #34372f; }
+      .city { font-family: Arial, sans-serif; font-size: 17px; font-weight: bold; fill: #34372f; }
+      .small { font-family: Arial, sans-serif; font-size: 13px; fill: #777568; letter-spacing: 1.5px; }
+      .river-label { font-family: Georgia, serif; font-size: 19px; font-style: italic; fill: #527c7b; }
+      .city-dot { fill: #9a573b; stroke: #f4efe3; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="700" fill="url(#paper)"/>
+  <rect x="24" y="24" width="952" height="652" fill="none" stroke="#b9ad98" stroke-width="1.5"/>
+
+  <!-- Heading -->
+  <text x="65" y="78" class="map-label" font-size="34" letter-spacing="1">ANCIENT SUMER</text>
+  <text x="67" y="106" class="small">SOUTHERN MESOPOTAMIA · APPROXIMATE LOCATION</text>
+  <path d="M65 124 H935" stroke="#c9beab" stroke-width="1"/>
+
+  <!-- Land and Gulf -->
+  <path d="M65 145 H935 V530
+           C870 535 830 552 780 565
+           C700 586 640 603 565 611
+           C470 621 380 612 300 595
+           C210 576 135 552 65 540 Z"
+        fill="#e9e1d1"/>
+
+  <path d="M65 540
+           C160 555 215 580 300 595
+           C390 615 470 625 565 611
+           C660 598 720 580 780 565
+           C840 550 890 535 935 530
+           V650 H65 Z"
+        fill="url(#water)"/>
+
+  <!-- Subtle terrain -->
+  <path d="M100 180 Q210 155 310 190 T520 185 T770 195 T910 175"
+        fill="none" stroke="#d5cbb9" stroke-width="2"/>
+  <path d="M100 260 Q210 235 310 265 T520 260 T770 270 T910 250"
+        fill="none" stroke="#d5cbb9" stroke-width="1.5"/>
+  <path d="M100 350 Q220 330 320 355 T540 350 T760 360 T910 340"
+        fill="none" stroke="#d5cbb9" stroke-width="1.5"/>
+
+  <!-- Euphrates -->
+  <path d="M285 145
+           C300 190 275 225 305 260
+           C335 300 310 330 345 365
+           C365 395 340 430 370 465
+           C390 495 370 530 410 560
+           C445 585 495 594 555 605"
+        fill="none" stroke="#8fb4b0" stroke-width="13" stroke-linecap="round"/>
+  <path d="M285 145
+           C300 190 275 225 305 260
+           C335 300 310 330 345 365
+           C365 395 340 430 370 465
+           C390 495 370 530 410 560
+           C445 585 495 594 555 605"
+        fill="none" stroke="#dce7e4" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Tigris -->
+  <path d="M720 145
+           C700 190 735 225 705 265
+           C680 300 710 335 675 375
+           C650 415 680 445 645 480
+           C620 515 610 555 555 605"
+        fill="none" stroke="#8fb4b0" stroke-width="13" stroke-linecap="round"/>
+  <path d="M720 145
+           C700 190 735 225 705 265
+           C680 300 710 335 675 375
+           C650 415 680 445 645 480
+           C620 515 610 555 555 605"
+        fill="none" stroke="#dce7e4" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- River labels -->
+  <text x="230" y="300" class="river-label" transform="rotate(-65 230 300)">Euphrates</text>
+  <text x="740" y="300" class="river-label" transform="rotate(66 740 300)">Tigris</text>
+
+  <!-- Approximate Sumer region -->
+  <path d="M245 245
+           C350 220 550 230 730 280
+           C760 350 735 475 650 535
+           C535 570 385 555 285 490
+           C245 420 225 325 245 245 Z"
+        fill="#b17b55" opacity=".08"
+        stroke="#a16b49" stroke-width="2.2" stroke-dasharray="8 7"/>
+
+  <text x="490" y="320" class="map-label" font-size="26" font-style="italic" text-anchor="middle" fill="#9a684b">Sumer</text>
+  <text x="490" y="342" class="small" text-anchor="middle">APPROXIMATE REGION</text>
+
+  <!-- Cities -->
+  <circle cx="475" cy="255" r="8" class="city-dot"/>
+  <text x="493" y="250" class="city">Nippur</text>
+
+  <circle cx="430" cy="385" r="8" class="city-dot"/>
+  <text x="448" y="380" class="city">Uruk</text>
+
+  <circle cx="625" cy="410" r="8" class="city-dot"/>
+  <text x="643" y="405" class="city">Lagash</text>
+
+  <circle cx="390" cy="505" r="8" class="city-dot"/>
+  <text x="408" y="500" class="city">Ur</text>
+
+  <circle cx="300" cy="550" r="8" class="city-dot"/>
+  <text x="318" y="545" class="city">Eridu</text>
+
+  <!-- Gulf label -->
+  <text x="500" y="645" class="map-label" font-size="22" font-style="italic" text-anchor="middle" fill="#527c7b">Persian Gulf</text>
+
+  <!-- North arrow -->
+  <g transform="translate(880 180)">
+    <text x="0" y="-22" class="small" text-anchor="middle">N</text>
+    <path d="M0 -10 L-11 22 L0 15 L11 22 Z" fill="#565b45"/>
+    <path d="M0 15 V38" stroke="#565b45" stroke-width="2"/>
+  </g>
+
+  <!-- Map note -->
+  <path d="M65 610 H250" stroke="#b9ad98" stroke-width="1"/>
+  <text x="65" y="635" class="small">SCHEMATIC MAP · NOT TO SCALE</text>
+  <text x="65" y="653" class="small">Ancient river courses and coastlines changed over time.</text>
+</svg>
