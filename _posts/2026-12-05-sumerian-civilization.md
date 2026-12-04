@@ -5,6 +5,8 @@ description: "Discover the Sumerian civilization, from its first cities and rule
 date: 2026-12-04
 categories:
   - discover
+tags:
+  - civilizations
 permalink: /discover/sumerian-civilization/ 
 ---
 
