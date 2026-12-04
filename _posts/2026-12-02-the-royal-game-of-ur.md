@@ -5,6 +5,8 @@ description: "Discover the Royal Game of Ur, an ancient board game that reveals 
 date: 2026-12-02
 categories:
   - discover
+tags:
+  - daily-life
 author: Echoes of Antiquity
 permalink: /discover/royal-game-of-ur/
 ---
