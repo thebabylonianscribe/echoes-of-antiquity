@@ -5,6 +5,8 @@ description: "Meet Gilgamesh, the legendary king whose ancient story explores fr
 date: 2026-12-02
 categories:
   - discover
+tags:
+  - myths
 author: Echoes of Antiquity
 permalink: /discover/gilgamesh-humanitys-first-great-hero/
 ---
