@@ -5,6 +5,8 @@ description: Discover how writing emerged in ancient Mesopotamia and how clay ta
 date: 2026-12-01
 categories:
   - discover
+tags:
+  - writing
 permalink: /discover/before-books-clay-tablets/
 ---
 
