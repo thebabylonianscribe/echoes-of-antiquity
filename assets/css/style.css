@@ -677,4 +677,65 @@ main {
 .related-articles a:hover {
   border-color: var(--terra);
 }
+
+  /* DISCOVER EDITORIAL SECTIONS */
+
+.discover-section {
+  margin: 75px 0;
+}
+
+.section-heading {
+  max-width: 680px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.discover-note h2 {
+  margin: 10px 0 14px;
+  font-family: var(--serif);
+  font-size: clamp(28px, 4vw, 39px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.section-heading > p:last-child,
+.discover-note > p:last-child {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.discover-card h3 {
+  margin: 18px 0 12px;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.discover-card h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.discover-card h3 a:hover {
+  color: var(--terra);
+}
+
+.discover-note {
+  margin: 90px 0 60px;
+  padding: 38px;
+  background: var(--paper-dark, #eee9de);
+}
+
+@media (max-width: 760px) {
+  .discover-section {
+    margin: 55px 0;
+  }
+
+  .discover-note {
+    margin: 60px 0 40px;
+    padding: 25px;
+  }
+}
+  
 }
