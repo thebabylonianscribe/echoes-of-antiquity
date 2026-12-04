@@ -1,6 +1,6 @@
 ---
 layout: article
-title: "The 4,500-Year-Old Game People Still Want to Play"
+title: "The Royal Game of Ur: History, Rules and How to Play"
 description: "Discover the Royal Game of Ur, an ancient board game that reveals how people in Mesopotamia spent their free time."
 date: 2026-12-02
 categories:
