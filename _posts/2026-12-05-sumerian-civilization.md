@@ -5,7 +5,7 @@ description: "Discover the Sumerian civilization, from its first cities and rule
 date: 2026-12-05
 categories:
   - discover
-permalink: /discover/sumerian-civilization/
+permalink: /discover/sumerian-civilization/ 
 ---
 
 The Sumerians lived in southern Mesopotamia, in a region where some of the world's earliest cities emerged. They built complex communities, developed systems of writing, organized long-distance trade and created traditions that influenced later societies across the ancient Near East.
