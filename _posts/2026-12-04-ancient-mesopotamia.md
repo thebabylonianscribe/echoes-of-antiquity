@@ -69,7 +69,6 @@ Important Sumerian cities included:
 
 - **Uruk:** one of the most significant early urban centers and closely associated with the development of writing.
 - **Ur:** an important city in southern Mesopotamia, known for its royal cemetery and monumental architecture.
-- **Ur:** a major urban center in southern Mesopotamia, known for its royal cemetery and monumental architecture.
 - **Nippur:** an important religious center associated with the god Enlil.
 - **Lagash:** a powerful city-state known from inscriptions and archaeological discoveries.
 - **Kish:** an influential early city with an important place in Mesopotamian royal traditions.
