@@ -31,8 +31,8 @@ Sumer was located in the southern part of ancient Mesopotamia, in what is now so
 The region was shaped by the Tigris and Euphrates rivers. Their waters supported agriculture in an otherwise relatively dry environment, but farming depended on managing water carefully.
 
 <figure>
-  <img src="/echoes-of-antiquity/assets/images/sumer-map.jpg" alt="Map showing the approximate location of ancient Sumer in southern Mesopotamia">
-  <figcaption>Approximate location of Sumer in southern Mesopotamia. A detailed historical map will be added to this page.</figcaption>
+  <img src="/echoes-of-antiquity/assets/images/sumer-map.svg" alt="Schematic map of ancient Sumer showing the Euphrates, Tigris, Persian Gulf and approximate locations of Nippur, Uruk, Lagash, Ur and Eridu">
+  <figcaption>Schematic map of ancient Sumer. City locations are approximate, and ancient river courses and coastlines changed over time.</figcaption>
 </figure>
 
 The landscape was not identical to the modern one. River courses shifted over time, and ancient coastlines and wetlands differed from those seen today.
