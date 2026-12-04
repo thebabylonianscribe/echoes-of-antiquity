@@ -37,9 +37,42 @@ layout: default
   </div>
 
   <footer class="article-footer">
-    <p>Continue exploring the ancient world.</p>
-    <a class="text-link" href="{{ '/discover/' | relative_url }}">
-      More stories from the past →
+  <p>Continue exploring the ancient world.</p>
+
+  <nav class="related-articles" aria-label="Related articles">
+    <a href="{{ '/discover/' | relative_url }}">
+      Explore all stories →
     </a>
-  </footer>
+
+    {% unless page.url contains 'ancient-mesopotamia' %}
+      <a href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">
+        Ancient Mesopotamia →
+      </a>
+    {% endunless %}
+
+    {% unless page.url contains 'sumerian-civilization' %}
+      <a href="{{ '/discover/sumerian-civilization/' | relative_url }}">
+        Sumerian Civilization →
+      </a>
+    {% endunless %}
+
+    {% unless page.url contains 'gilgamesh-humanitys-first-great-hero' %}
+      <a href="{{ '/discover/gilgamesh-humanitys-first-great-hero/' | relative_url }}">
+        The Epic of Gilgamesh →
+      </a>
+    {% endunless %}
+
+    {% unless page.url contains 'royal-game-of-ur' %}
+      <a href="{{ '/discover/royal-game-of-ur/' | relative_url }}">
+        The Royal Game of Ur →
+      </a>
+    {% endunless %}
+
+    {% unless page.url contains 'before-books-clay-tablets' %}
+      <a href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
+        Before Books, There Were Clay Tablets →
+      </a>
+    {% endunless %}
+  </nav>
+</footer>
 </article>
