@@ -1,7 +1,139 @@
 ---
 layout: default
-title: Learn cuneiform
+title: Learn
+description: Follow accessible learning paths through ancient civilizations, history, writing and culture.
 permalink: /learn/
 ---
-<section class="page-heading"><p class="eyebrow">FIELD NOTES</p><h1>Learn cuneiform</h1><p>A growing introduction to the script, its languages and the people who used it.</p></section>
-<div class="prose"><h2>What is cuneiform?</h2><p>Cuneiform is a writing system named for the wedge-shaped impressions made by a stylus. It was used across the ancient Near East to write several languages, including Sumerian and Akkadian. It changed over time and across regions.</p><h2>Why this tool starts with Sumerian</h2><p>The first release focuses on a small set of Sumerian sign and word records. It is deliberately narrow: a compact, documented resource is more useful than a large list that implies certainty where there is none.</p><h2>How to read a result</h2><p>A sign may have more than one reading or function. A displayed English gloss is a learning aid, not a universal substitution. To interpret an actual tablet, the surrounding signs, grammar, date, genre and editorial conventions all matter.</p></div>
+
+<section class="page-heading">
+  <p class="eyebrow">LEARN ABOUT THE ANCIENT WORLD</p>
+  <h1>Understand the past.<br><em>One step at a time.</em></h1>
+  <p class="hero-copy">
+    Follow guided learning paths, build your historical knowledge
+    and discover how the earliest civilizations shaped human history.
+  </p>
+</section>
+
+<section class="learning-intro">
+  <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+  <h2>Start with the foundations.</h2>
+  <p>
+    No previous knowledge is required. Begin with the geography and
+    history of Mesopotamia, then explore its cities, people, writing
+    systems and cultural legacy.
+  </p>
+</section>
+
+<section class="learning-path">
+  <div class="learning-path-header">
+    <div>
+      <p class="eyebrow">LEARNING PATH 01</p>
+      <h2>Introduction to Ancient Mesopotamia</h2>
+      <p>
+        Discover one of the world's earliest centers of urban life
+        through six introductory lessons.
+      </p>
+    </div>
+    <span class="learning-level">BEGINNER</span>
+  </div>
+
+  <div class="lesson-list">
+
+    <article class="lesson-card">
+      <span class="lesson-number">01</span>
+      <div class="lesson-info">
+        <p class="lesson-status">START HERE</p>
+        <h3>What Was Ancient Mesopotamia?</h3>
+        <p>
+          Understand what Mesopotamia was, where it existed and
+          why it became one of the most important regions in
+          ancient history.
+        </p>
+        <a class="text-link" href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">
+          Read the introductory guide →
+        </a>
+      </div>
+    </article>
+
+    <article class="lesson-card">
+      <span class="lesson-number">02</span>
+      <div class="lesson-info">
+        <p class="lesson-status">COMING SOON</p>
+        <h3>The Geography of Mesopotamia</h3>
+        <p>
+          Explore the Tigris and Euphrates rivers, the surrounding
+          landscape, natural resources and the importance of water.
+        </p>
+      </div>
+    </article>
+
+    <article class="lesson-card">
+      <span class="lesson-number">03</span>
+      <div class="lesson-info">
+        <p class="lesson-status">COMING SOON</p>
+        <h3>The Rise of the First Cities</h3>
+        <p>
+          Learn how settlements developed into cities, how
+          communities became more complex and why urban life
+          transformed the ancient world.
+        </p>
+      </div>
+    </article>
+
+    <article class="lesson-card">
+      <span class="lesson-number">04</span>
+      <div class="lesson-info">
+        <p class="lesson-status">AVAILABLE</p>
+        <h3>Sumerian Civilization</h3>
+        <p>
+          Meet the Sumerians and discover their cities, government,
+          religion, agriculture and achievements.
+        </p>
+        <a class="text-link" href="{{ '/discover/sumerian-civilization/' | relative_url }}">
+          Explore Sumerian civilization →
+        </a>
+      </div>
+    </article>
+
+    <article class="lesson-card">
+      <span class="lesson-number">05</span>
+      <div class="lesson-info">
+        <p class="lesson-status">AVAILABLE</p>
+        <h3>Cuneiform: The First Writing Systems</h3>
+        <p>
+          Discover how people began recording information on clay
+          tablets and how cuneiform developed over time.
+        </p>
+        <a class="text-link" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
+          Discover the origins of writing →
+        </a>
+      </div>
+    </article>
+
+    <article class="lesson-card">
+      <span class="lesson-number">06</span>
+      <div class="lesson-info">
+        <p class="lesson-status">COMING SOON</p>
+        <h3>The Legacy of Ancient Mesopotamia</h3>
+        <p>
+          Explore the ideas, traditions, stories and inventions
+          that continued to influence later civilizations.
+        </p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="learning-more">
+  <p class="eyebrow">LEARN THROUGH EXPLORATION</p>
+  <h2>Go beyond the lessons.</h2>
+  <p>
+    Historical knowledge becomes more meaningful when you explore
+    the objects, stories and written records left by ancient people.
+  </p>
+  <div class="learning-links">
+    <a href="{{ '/discover/' | relative_url }}">Discover historical stories →</a>
+    <a href="{{ '/translator/' | relative_url }}">Explore cuneiform writing →</a>
+  </div>
+</section>
