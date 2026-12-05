@@ -471,12 +471,14 @@ permalink: /learn/cuneiform-the-first-writing-systems/
     </ul>
   </section>
 
-  <nav class="lesson-navigation" aria-label="Lesson navigation">
-    <a href="{{ '/learn/sumerian-civilization/' | relative_url }}">
-      ← Previous lesson: Sumerian Civilization
-    </a>
-    <span>Next lesson: Legacy of Mesopotamia · Coming soon</span>
-  </nav>
+<nav class="lesson-navigation" aria-label="Lesson navigation">
+  <a href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">
+    ← Previous lesson: Cuneiform: The First Writing Systems
+  </a>
+  <a href="{{ '/learn/completion/' | relative_url }}">
+    Complete the Learning Path →
+  </a>
+</nav>
 
 </article>
 
