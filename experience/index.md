@@ -8,58 +8,47 @@ permalink: /experience/
 <section class="page-heading experience-heading">
   <p class="eyebrow">EXPERIENCE · INTERACTIVE CHALLENGE</p>
   <h1>Ancient Message<br><em>Challenge.</em></h1>
-  <p class="hero-copy">
-    Step into the work of a Mesopotamian record keeper. Read a short,
-    modern-language reconstruction of an ancient-style account and use
-    the clues to discover what it tells us.
-  </p>
+  <p class="hero-copy">Read a sequence of Sumerian cuneiform signs, use the vocabulary guide, and test what you can identify.</p>
 </section>
 
 <section class="message-intro">
   <p class="eyebrow">YOUR TASK</p>
-  <h2>A delivery has been recorded.</h2>
-  <p>
-    Imagine that a clay tablet has arrived from a local storehouse.
-    The text below is an educational reconstruction, not a real translated
-    tablet or a direct quotation from an ancient source.
-  </p>
+  <h2>Read the signs, one at a time.</h2>
+  <p>This is a learning exercise built from individual Sumerian sign values in the site's introductory vocabulary. It is not a transcription of an ancient tablet, and the sequence should not be read as a grammatical Sumerian sentence.</p>
 </section>
 
 <section class="message-tablet" aria-labelledby="tablet-title">
-  <div class="tablet-label">
-    <span>STOREHOUSE RECORD</span>
-    <span>RECONSTRUCTED EXAMPLE</span>
+  <div class="tablet-label"><span>SUMERIAN SIGN SEQUENCE</span><span>TEACHING EXERCISE</span></div>
+  <h2 id="tablet-title">What do these signs mean?</h2>
+  <div class="cuneiform-sequence" lang="sux" aria-label="Lugal, uru, she, a">𒈗　𒌷　𒊺　𒀀</div>
+  <p class="tablet-transliteration">LUGAL · URU · ŠE · A</p>
+  <p class="tablet-note">The signs are presented as a vocabulary sequence for practice, not as a continuous ancient inscription. Sign values can vary with context.</p>
+</section>
+
+<section class="vocabulary-panel" aria-labelledby="vocabulary-title">
+  <p class="eyebrow">VOCABULARY GUIDE</p>
+  <h2 id="vocabulary-title">Use these clues</h2>
+  <div class="vocabulary-grid">
+    <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒈗</span><div><strong>LUGAL</strong><span>king · ruler</span></div></div>
+    <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒌷</span><div><strong>URU</strong><span>city · town</span></div></div>
+    <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒊺</span><div><strong>ŠE</strong><span>barley · grain</span></div></div>
+    <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒀀</span><div><strong>A</strong><span>water</span></div></div>
   </div>
-  <h2 id="tablet-title">A record from the storehouse</h2>
-  <div class="tablet-text">
-    <p>“The storehouse received 30 measures of barley from the fields.</p>
-    <p>10 measures were issued to workers.</p>
-    <p>The remaining barley was kept in storage.”</p>
-  </div>
-  <p class="tablet-note">A simplified modern-language scenario inspired by administrative record keeping in ancient Mesopotamia.</p>
+  <p class="tablet-note">These are introductory glosses. A sign's reading and meaning depend on its use in a real text.</p>
 </section>
 
 <section class="challenge-panel" id="challenge" aria-labelledby="challenge-title">
-  <div class="challenge-topline">
-    <p class="eyebrow">TEST YOUR INTERPRETATION</p>
-    <p id="question-counter" class="question-counter">Question 1 of 5</p>
-  </div>
+  <div class="challenge-topline"><p class="eyebrow">TEST YOUR INTERPRETATION</p><p id="question-counter" class="question-counter">Question 1 of 4</p></div>
   <div class="challenge-progress" aria-hidden="true"><span id="challenge-progress-fill"></span></div>
-  <h2 id="challenge-title">What was delivered to the storehouse?</h2>
-  <div id="challenge-options" class="challenge-options">
-    <button class="challenge-option" type="button" data-answer="0">Barley</button>
-    <button class="challenge-option" type="button" data-answer="1">Copper</button>
-    <button class="challenge-option" type="button" data-answer="2">Wool</button>
-  </div>
-  <p id="challenge-feedback" class="challenge-feedback" aria-live="polite">Choose the answer supported by the record.</p>
+  <h2 id="challenge-title">Which sign is read LUGAL?</h2>
+  <div id="challenge-options" class="challenge-options"></div>
+  <p id="challenge-feedback" class="challenge-feedback" aria-live="polite">Choose the matching cuneiform sign.</p>
   <button id="challenge-next" class="challenge-next" type="button" disabled>Next question →</button>
 </section>
 
 <section id="challenge-result" class="challenge-result" hidden aria-live="polite">
-  <p class="eyebrow">CHALLENGE COMPLETE</p>
-  <h2 id="result-title">Well done.</h2>
-  <p id="result-score" class="result-score"></p>
-  <p id="result-message"></p>
+  <p class="eyebrow">CHALLENGE COMPLETE</p><h2 id="result-title">Well done.</h2>
+  <p id="result-score" class="result-score"></p><p id="result-message"></p>
   <button id="challenge-restart" class="challenge-next" type="button">Try again</button>
 </section>
 
