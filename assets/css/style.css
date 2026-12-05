@@ -1247,3 +1247,228 @@ button.progress-reset:hover {
     white-space: normal;
   }
 }
+
+
+/* EXPERIENCE — ANCIENT MESSAGE CHALLENGE */
+
+.experience-heading {
+  max-width: 850px;
+}
+
+.experience-heading h1 em {
+  color: var(--terra);
+  font-weight: 500;
+}
+
+.message-intro,
+.experience-context {
+  max-width: 760px;
+  margin: 55px 0 30px;
+}
+
+.message-intro h2,
+.experience-context h2 {
+  margin: 10px 0 14px;
+  font: 500 clamp(29px, 4vw, 40px)/1.2 var(--serif);
+}
+
+.message-intro > p:last-child,
+.experience-context > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.message-tablet {
+  max-width: 760px;
+  margin: 35px 0 65px;
+  padding: clamp(24px, 5vw, 42px);
+  background: #eee9de;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(36, 37, 31, .045);
+}
+
+.tablet-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--terra);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.message-tablet h2 {
+  margin: 28px 0 18px;
+  font: 500 27px/1.25 var(--serif);
+}
+
+.tablet-text {
+  max-width: 600px;
+  padding-left: 20px;
+  border-left: 2px solid var(--terra);
+  font: 19px/1.7 var(--serif);
+}
+
+.tablet-text p {
+  margin: 0 0 8px;
+}
+
+.tablet-note {
+  margin: 28px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.challenge-panel,
+.challenge-result {
+  max-width: 760px;
+  margin: 65px 0;
+  padding: clamp(24px, 5vw, 42px);
+  border: 1px solid var(--line);
+}
+
+.challenge-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.question-counter {
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.challenge-progress {
+  height: 6px;
+  margin: 10px 0 30px;
+  overflow: hidden;
+  background: #e5dfd2;
+  border-radius: 10px;
+}
+
+.challenge-progress span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--olive);
+  transition: width .25s ease;
+}
+
+.challenge-panel h2,
+.challenge-result h2 {
+  margin: 12px 0 24px;
+  font: 500 clamp(25px, 4vw, 34px)/1.25 var(--serif);
+}
+
+.challenge-options {
+  display: grid;
+  gap: 10px;
+}
+
+.challenge-option {
+  width: 100%;
+  padding: 14px 17px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: 14px var(--sans);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease;
+}
+
+.challenge-option:hover:not(:disabled) {
+  border-color: var(--terra);
+  background: rgba(140, 87, 60, .05);
+}
+
+.challenge-option:focus-visible,
+.challenge-next:focus-visible {
+  outline: 3px solid rgba(140, 87, 60, .35);
+  outline-offset: 3px;
+}
+
+.challenge-option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.challenge-option.is-correct {
+  border-color: var(--olive);
+  background: rgba(86, 91, 69, .09);
+}
+
+.challenge-option.is-incorrect {
+  border-color: var(--terra);
+  background: rgba(140, 87, 60, .07);
+}
+
+.challenge-feedback {
+  min-height: 45px;
+  margin: 18px 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.challenge-feedback.is-correct {
+  color: var(--olive);
+}
+
+.challenge-feedback.is-incorrect {
+  color: var(--terra);
+}
+
+.challenge-next {
+  padding: 13px 20px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: white;
+  font: 600 13px var(--sans);
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.challenge-next:hover:not(:disabled) {
+  border-color: var(--terra);
+  background: var(--terra);
+}
+
+.challenge-next:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.challenge-result[hidden] {
+  display: none;
+}
+
+.result-score {
+  color: var(--terra);
+  font: 500 27px var(--serif);
+}
+
+.experience-context {
+  margin: 75px 0;
+  padding: 32px;
+  background: var(--paper-dark, #eee9de);
+}
+
+@media (max-width: 600px) {
+  .tablet-label {
+    flex-direction: column;
+  }
+
+  .challenge-topline {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .experience-context {
+    padding: 24px;
+  }
+}
