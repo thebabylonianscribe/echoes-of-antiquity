@@ -1213,17 +1213,99 @@ main {
   text-decoration: underline;
 }
 
-.lesson-card.lesson-visited .lesson-number {
-  color: var(--olive);
+/* LEARNING PROGRESS */
+
+.learning-progress {
+  margin: 38px 0 45px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
+.learning-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.learning-progress-heading h3 {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.learning-progress-count {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.progress-track {
+  display: block;
+  width: 100%;
+  height: 9px;
+  margin: 0 0 17px;
+  overflow: hidden;
+  background: #e5dfd2;
+  border-radius: 20px;
+}
+
+.progress-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--olive);
+  border-radius: 20px;
+  transition: width .35s ease;
+}
+
+.learning-progress-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.learning-progress-footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+button.progress-reset {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 9px 15px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+button.progress-reset:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.lesson-card.lesson-visited .lesson-number,
 .lesson-card.lesson-visited .lesson-status {
   color: var(--olive);
 }
 
 @media (max-width: 600px) {
   .learning-progress {
-    padding: 22px;
+    padding: 23px 0;
   }
 
   .learning-progress-heading,
