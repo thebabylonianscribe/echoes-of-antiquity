@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Cuneiform: The First Writing Systems
-description: Discover how cuneiform emerged in ancient Mesopotamia, how clay tablets were written and how this early writing system changed human history.
+title: "Cuneiform: The First Writing Systems"
+description: "Discover how cuneiform emerged in ancient Mesopotamia, how clay tablets were written and how this early writing system changed human history."
 permalink: /learn/cuneiform-the-first-writing-systems/
 ---
 
