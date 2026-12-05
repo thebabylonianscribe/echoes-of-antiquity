@@ -47,7 +47,7 @@ permalink: /
     <span class="text-link">Open the Cuneiform Explorer →</span>
   </a>
 
-  <div class="feature-card" id="experience">
+  <a class="feature-card" id="experience" href="{{ \'/experience/\' | relative_url }}">
     <span class="card-index">03 / EXPERIENCE</span>
     <span class="feature-sign">𒈗</span>
     <h2>History you can experience</h2>
@@ -55,8 +55,8 @@ permalink: /
       Take on challenges, test your knowledge and experience the ancient
       world through interactive activities.
     </p>
-    <span class="text-link">New experiences coming soon</span>
-  </div>
+    <span class="text-link">Try the Ancient Message Challenge →</span>
+  </a>
 
   <a class="feature-card" href="{{ '/learn/' | relative_url }}">
     <span class="card-index">04 / LEARN</span>
