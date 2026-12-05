@@ -506,13 +506,9 @@ permalink: /learn/the-legacy-of-mesopotamia/
     </ul>
   </section>
 
-  <nav class="lesson-navigation" aria-label="Lesson navigation">
-    <a href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">
-      ← Previous lesson: Cuneiform: The First Writing Systems
-    </a>
-    <a href="{{ '/learn/' | relative_url }}">
-      Return to the Learning Path →
-    </a>
+    <nav class="lesson-navigation" aria-label="Lesson navigation">
+    <a href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">← Previous: Cuneiform: The First Writing Systems</a>
+    <a href="{{ '/learn/completion/' | relative_url }}">Complete the Learning Path →</a>
   </nav>
 
 </article>

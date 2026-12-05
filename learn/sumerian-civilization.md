@@ -474,11 +474,9 @@ permalink: /learn/sumerian-civilization/
     </ul>
   </section>
 
-  <nav class="lesson-navigation" aria-label="Lesson navigation">
-    <a href="{{ '/learn/the-rise-of-the-first-cities/' | relative_url }}">
-      ← Previous lesson: The Rise of the First Cities
-    </a>
-    <span>Next lesson: Cuneiform: The First Writing Systems · Coming soon</span>
+    <nav class="lesson-navigation" aria-label="Lesson navigation">
+    <a href="{{ '/learn/the-rise-of-the-first-cities/' | relative_url }}">← Previous: The Rise of the First Cities</a>
+    <a href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">Next: Cuneiform: The First Writing Systems →</a>
   </nav>
 
 </article>

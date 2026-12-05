@@ -268,7 +268,7 @@ permalink: /learn/what-was-ancient-mesopotamia/
     </ul>
   </section>
 
-  <nav class="lesson-navigation" aria-label="Lesson navigation">
+    <nav class="lesson-navigation" aria-label="Lesson navigation">
     <a href="{{ '/learn/' | relative_url }}">← All lessons</a>
     <a href="{{ '/learn/geography-of-mesopotamia/' | relative_url }}">Next lesson: Geography of Mesopotamia →</a>
   </nav>

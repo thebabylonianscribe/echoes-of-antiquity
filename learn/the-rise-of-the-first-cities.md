@@ -357,11 +357,9 @@ permalink: /learn/the-rise-of-the-first-cities/
     </ul>
   </section>
 
-  <nav class="lesson-navigation" aria-label="Lesson navigation">
-    <a href="{{ '/learn/geography-of-mesopotamia/' | relative_url }}">
-      ← Previous lesson: Geography of Mesopotamia
-    </a>
-    <span>Next lesson: Sumerian Civilization · Coming soon</span>
+    <nav class="lesson-navigation" aria-label="Lesson navigation">
+    <a href="{{ '/learn/geography-of-mesopotamia/' | relative_url }}">← Previous: Geography of Mesopotamia</a>
+    <a href="{{ '/learn/sumerian-civilization/' | relative_url }}">Next: Sumerian Civilization →</a>
   </nav>
 
 </article>

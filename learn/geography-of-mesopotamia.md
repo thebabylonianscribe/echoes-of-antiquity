@@ -309,11 +309,9 @@ permalink: /learn/geography-of-mesopotamia/
     </ul>
   </section>
 
-  <nav class="lesson-navigation" aria-label="Lesson navigation">
-    <a href="{{ '/learn/what-was-ancient-mesopotamia/' | relative_url }}">
-      ← Previous lesson: What Was Ancient Mesopotamia?
-    </a>
-    <span>Next lesson: The Rise of the First Cities · Coming soon</span>
+    <nav class="lesson-navigation" aria-label="Lesson navigation">
+    <a href="{{ '/learn/what-was-ancient-mesopotamia/' | relative_url }}">← Previous: What Was Ancient Mesopotamia?</a>
+    <a href="{{ '/learn/the-rise-of-the-first-cities/' | relative_url }}">Next: The Rise of the First Cities →</a>
   </nav>
 
 </article>
