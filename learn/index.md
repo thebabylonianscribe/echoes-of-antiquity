@@ -39,21 +39,20 @@ permalink: /learn/
 
   <div class="lesson-list">
 
-    <article class="lesson-card">
-      <span class="lesson-number">01</span>
-      <div class="lesson-info">
-        <p class="lesson-status">START HERE</p>
-        <h3>What Was Ancient Mesopotamia?</h3>
-        <p>
-          Understand what Mesopotamia was, where it existed and
-          why it became one of the most important regions in
-          ancient history.
-        </p>
-        <a class="text-link" href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">
-          Read the introductory guide →
-        </a>
-      </div>
-    </article>
+<article class="lesson-card">
+  <span class="lesson-number">01</span>
+  <div class="lesson-info">
+    <p class="lesson-status">AVAILABLE</p>
+    <h3>What Was Ancient Mesopotamia?</h3>
+    <p>
+      Discover the region, its rivers, its peoples and the societies
+      that shaped one of the ancient world's most influential regions.
+    </p>
+    <a class="text-link" href="{{ '/learn/what-was-ancient-mesopotamia/' | relative_url }}">
+      Start lesson →
+    </a>
+  </div>
+</article>
 
     <article class="lesson-card">
       <span class="lesson-number">02</span>
