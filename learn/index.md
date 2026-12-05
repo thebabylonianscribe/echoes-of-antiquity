@@ -85,20 +85,21 @@ permalink: /learn/
   </div>
 </article>
 
-    <article class="lesson-card">
-      <span class="lesson-number">04</span>
-      <div class="lesson-info">
-        <p class="lesson-status">AVAILABLE</p>
-        <h3>Sumerian Civilization</h3>
-        <p>
-          Meet the Sumerians and discover their cities, government,
-          religion, agriculture and achievements.
-        </p>
-        <a class="text-link" href="{{ '/discover/sumerian-civilization/' | relative_url }}">
-          Explore Sumerian civilization →
-        </a>
-      </div>
-    </article>
+<article class="lesson-card">
+  <span class="lesson-number">04</span>
+  <div class="lesson-info">
+    <p class="lesson-status">AVAILABLE</p>
+    <h3>Sumerian Civilization</h3>
+    <p>
+      Explore the cities, government, religion, economy and
+      achievements of the Sumerians, one of the earliest
+      urban civilizations in history.
+    </p>
+    <a class="text-link" href="{{ '/learn/sumerian-civilization/' | relative_url }}">
+      Start lesson →
+    </a>
+  </div>
+</article>
 
     <article class="lesson-card">
       <span class="lesson-number">05</span>
