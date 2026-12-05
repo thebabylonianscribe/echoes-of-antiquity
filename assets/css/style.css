@@ -1472,3 +1472,17 @@ button.progress-reset:hover {
     padding: 24px;
   }
 }
+
+/* CUNEIFORM VOCABULARY CHALLENGE */
+.cuneiform-sequence { margin: 25px 0 8px; color: var(--ink); font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: clamp(42px, 8vw, 70px); line-height: 1.5; letter-spacing: .04em; overflow-wrap: anywhere; }
+.tablet-transliteration { margin: 0; color: var(--terra); font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+.vocabulary-panel { max-width: 760px; margin: 45px 0 65px; }
+.vocabulary-panel h2 { margin: 8px 0 22px; font: 500 clamp(27px, 4vw, 36px)/1.2 var(--serif); }
+.vocabulary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.vocabulary-item { display: flex; align-items: center; gap: 18px; padding: 18px 12px; border-bottom: 1px solid var(--line); }
+.vocabulary-sign { min-width: 52px; color: var(--terra); font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: 38px; text-align: center; }
+.vocabulary-item strong, .vocabulary-item div span { display: block; }
+.vocabulary-item strong { font-size: 12px; letter-spacing: .1em; }
+.vocabulary-item div span { color: var(--muted); font-size: 13px; }
+.sign-option { font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: 38px; text-align: center; }
+@media (max-width: 600px) { .vocabulary-grid { grid-template-columns: 1fr; } .tablet-label { flex-wrap: wrap; } }
