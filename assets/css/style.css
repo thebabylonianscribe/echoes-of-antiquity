@@ -1486,3 +1486,81 @@ button.progress-reset:hover {
 .vocabulary-item div span { color: var(--muted); font-size: 13px; }
 .sign-option { font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: 38px; text-align: center; }
 @media (max-width: 600px) { .vocabulary-grid { grid-template-columns: 1fr; } .tablet-label { flex-wrap: wrap; } }
+
+/* NAME IN CUNEIFORM EXPERIENCE */
+.name-tool, .name-explainer { max-width: 760px; margin: 38px 0 70px; }
+.name-tool label { display: block; margin-bottom: 9px; font-size: 13px; font-weight: 700; }
+.name-input-row { display: flex; gap: 10px; align-items: stretch; }
+.name-input-row input { flex: 1; min-width: 0; padding: 13px 15px; border: 1px solid var(--line); background: #fffdf8; color: var(--ink); font: 16px var(--sans); }
+.name-output { margin-top: 28px; padding: 28px 20px; border: 1px solid var(--line); background: var(--paper-dark, #eee9de); text-align: center; }
+.name-placeholder { margin: 0; color: var(--muted); font-size: 14px; }
+.name-result-signs { color: var(--ink); font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: clamp(42px, 9vw, 76px); line-height: 1.5; overflow-wrap: anywhere; }
+.name-result-reading { margin: 8px 0 0; color: var(--terra); font-size: 12px; font-weight: 700; letter-spacing: .15em; }
+.name-details { margin-top: 18px; }
+.name-detail-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; padding: 0; list-style: none; }
+.name-detail-list li { display: flex; align-items: center; gap: 13px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.name-detail-sign { color: var(--terra); font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: 34px; }
+.name-detail-list strong, .name-detail-list small { display: block; }
+.name-detail-list strong { font-size: 12px; letter-spacing: .08em; }
+.name-detail-list small { color: var(--muted); font-size: 12px; }
+.name-unmatched { color: var(--muted); font-size: 13px; }
+.name-explainer { padding-top: 28px; border-top: 1px solid var(--line); }
+.name-explainer h2 { font: 500 clamp(25px, 4vw, 34px)/1.2 var(--serif); }
+@media (max-width: 600px) { .name-input-row { flex-direction: column; } .name-detail-list { grid-template-columns: 1fr; } }
+
+
+/* A Day in Ancient Sumer */
+.day-intro, .day-journey {
+  max-width: 920px;
+  margin: 3rem auto;
+}
+.day-role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+.day-role {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .65rem;
+  min-height: 180px;
+  padding: 1.35rem;
+  text-align: left;
+  color: inherit;
+  background: #fffdf8;
+  border: 1px solid #d8d0c2;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  transition: border-color .2s ease, transform .2s ease, background .2s ease;
+}
+.day-role:hover, .day-role[aria-pressed="true"] {
+  border-color: #8c573c;
+  background: #f3eee4;
+  transform: translateY(-2px);
+}
+.day-role-icon { font-size: 2rem; line-height: 1.3; }
+.day-role strong { font-family: "Playfair Display", Georgia, serif; font-size: 1.25rem; }
+.day-role > span:last-child { color: #666357; font-size: .92rem; }
+.day-journey { padding-top: 1rem; }
+.day-journey-heading { margin-bottom: 1.5rem; }
+.day-scenes { display: grid; gap: 1rem; }
+.day-scene {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 1rem;
+  padding: 1.35rem 0;
+  border-top: 1px solid #d8d0c2;
+}
+.day-scene-number { color: #8c573c; font-family: "Playfair Display", Georgia, serif; font-size: 1.4rem; }
+.day-scene h3 { margin: 0 0 .55rem; font-family: "Playfair Display", Georgia, serif; }
+.day-scene p { margin: .45rem 0; line-height: 1.7; }
+.day-insight { padding: .8rem 1rem; background: #f3eee4; border-left: 3px solid #8c573c; font-size: .94rem; }
+.day-ending { margin: 1.5rem 0; padding: 1.2rem; background: #eae5d9; font-weight: 600; }
+@media (max-width: 700px) {
+  .day-role-grid { grid-template-columns: 1fr; }
+  .day-role { min-height: 0; }
+  .day-scene { grid-template-columns: 34px 1fr; gap: .6rem; }
+}
