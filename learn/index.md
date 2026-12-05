@@ -70,18 +70,20 @@ permalink: /learn/
   </div>
 </article>
 
-    <article class="lesson-card">
-      <span class="lesson-number">03</span>
-      <div class="lesson-info">
-        <p class="lesson-status">COMING SOON</p>
-        <h3>The Rise of the First Cities</h3>
-        <p>
-          Learn how settlements developed into cities, how
-          communities became more complex and why urban life
-          transformed the ancient world.
-        </p>
-      </div>
-    </article>
+<article class="lesson-card">
+  <span class="lesson-number">03</span>
+  <div class="lesson-info">
+    <p class="lesson-status">AVAILABLE</p>
+    <h3>The Rise of the First Cities</h3>
+    <p>
+      Discover how agriculture, food surpluses, temples, specialized
+      workers and trade contributed to the emergence of the first cities.
+    </p>
+    <a class="text-link" href="{{ '/learn/the-rise-of-the-first-cities/' | relative_url }}">
+      Start lesson →
+    </a>
+  </div>
+</article>
 
     <article class="lesson-card">
       <span class="lesson-number">04</span>
