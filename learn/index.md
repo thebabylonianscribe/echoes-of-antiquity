@@ -37,101 +37,132 @@ permalink: /learn/
     <span class="learning-level">BEGINNER</span>
   </div>
 
+  <section class="learning-progress" aria-labelledby="progress-title">
+    <div class="learning-progress-heading">
+      <div>
+        <p class="eyebrow">YOUR PROGRESS</p>
+        <h3 id="progress-title">Your learning journey</h3>
+      </div>
+      <p class="learning-progress-count" id="progress-count" aria-live="polite">
+        0 of 6 lessons explored
+      </p>
+    </div>
+
+    <div
+      class="progress-track"
+      id="progress-track"
+      role="progressbar"
+      aria-label="Learning path progress"
+      aria-valuemin="0"
+      aria-valuemax="6"
+      aria-valuenow="0"
+    >
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <div class="learning-progress-footer">
+      <p id="progress-message">Your progress will appear here as you explore the lessons.</p>
+      <button class="progress-reset" id="progress-reset" type="button">
+        Reset progress
+      </button>
+    </div>
+  </section>
+
   <div class="lesson-list">
 
-<article class="lesson-card">
-  <span class="lesson-number">01</span>
-  <div class="lesson-info">
-    <p class="lesson-status">AVAILABLE</p>
-    <h3>What Was Ancient Mesopotamia?</h3>
-    <p>
-      Discover the region, its rivers, its peoples and the societies
-      that shaped one of the ancient world's most influential regions.
-    </p>
-    <a class="text-link" href="{{ '/learn/what-was-ancient-mesopotamia/' | relative_url }}">
-      Start lesson →
-    </a>
-  </div>
-</article>
+    <article class="lesson-card" data-lesson-card="lesson-01">
+      <span class="lesson-number">01</span>
+      <div class="lesson-info">
+        <p class="lesson-status" data-lesson-status="lesson-01">NOT VISITED</p>
+        <h3>What Was Ancient Mesopotamia?</h3>
+        <p>
+          Discover the region, its rivers, its peoples and the societies
+          that shaped one of the ancient world's most influential regions.
+        </p>
+        <a class="text-link" href="{{ '/learn/what-was-ancient-mesopotamia/' | relative_url }}">
+          Start lesson →
+        </a>
+      </div>
+    </article>
 
-<article class="lesson-card">
-  <span class="lesson-number">02</span>
-  <div class="lesson-info">
-    <p class="lesson-status">AVAILABLE</p>
-    <h3>Geography of Mesopotamia</h3>
-    <p>
-      Explore the Tigris and Euphrates rivers, the landscapes of
-      Upper and Lower Mesopotamia, and the role of geography in
-      agriculture, trade and the growth of cities.
-    </p>
-    <a class="text-link" href="{{ '/learn/geography-of-mesopotamia/' | relative_url }}">
-      Start lesson →
-    </a>
-  </div>
-</article>
+    <article class="lesson-card" data-lesson-card="lesson-02">
+      <span class="lesson-number">02</span>
+      <div class="lesson-info">
+        <p class="lesson-status" data-lesson-status="lesson-02">NOT VISITED</p>
+        <h3>Geography of Mesopotamia</h3>
+        <p>
+          Explore the Tigris and Euphrates rivers, the landscapes of
+          Upper and Lower Mesopotamia, and the role of geography in
+          agriculture, trade and the growth of cities.
+        </p>
+        <a class="text-link" href="{{ '/learn/geography-of-mesopotamia/' | relative_url }}">
+          Start lesson →
+        </a>
+      </div>
+    </article>
 
-<article class="lesson-card">
-  <span class="lesson-number">03</span>
-  <div class="lesson-info">
-    <p class="lesson-status">AVAILABLE</p>
-    <h3>The Rise of the First Cities</h3>
-    <p>
-      Discover how agriculture, food surpluses, temples, specialized
-      workers and trade contributed to the emergence of the first cities.
-    </p>
-    <a class="text-link" href="{{ '/learn/the-rise-of-the-first-cities/' | relative_url }}">
-      Start lesson →
-    </a>
-  </div>
-</article>
+    <article class="lesson-card" data-lesson-card="lesson-03">
+      <span class="lesson-number">03</span>
+      <div class="lesson-info">
+        <p class="lesson-status" data-lesson-status="lesson-03">NOT VISITED</p>
+        <h3>The Rise of the First Cities</h3>
+        <p>
+          Discover how agriculture, food surpluses, temples, specialized
+          workers and trade contributed to the emergence of the first cities.
+        </p>
+        <a class="text-link" href="{{ '/learn/the-rise-of-the-first-cities/' | relative_url }}">
+          Start lesson →
+        </a>
+      </div>
+    </article>
 
-<article class="lesson-card">
-  <span class="lesson-number">04</span>
-  <div class="lesson-info">
-    <p class="lesson-status">AVAILABLE</p>
-    <h3>Sumerian Civilization</h3>
-    <p>
-      Explore the cities, government, religion, economy and
-      achievements of the Sumerians, one of the earliest
-      urban civilizations in history.
-    </p>
-    <a class="text-link" href="{{ '/learn/sumerian-civilization/' | relative_url }}">
-      Start lesson →
-    </a>
-  </div>
-</article>
+    <article class="lesson-card" data-lesson-card="lesson-04">
+      <span class="lesson-number">04</span>
+      <div class="lesson-info">
+        <p class="lesson-status" data-lesson-status="lesson-04">NOT VISITED</p>
+        <h3>Sumerian Civilization</h3>
+        <p>
+          Explore the cities, government, religion, economy and
+          achievements of the Sumerians, one of the earliest
+          urban civilizations in history.
+        </p>
+        <a class="text-link" href="{{ '/learn/sumerian-civilization/' | relative_url }}">
+          Start lesson →
+        </a>
+      </div>
+    </article>
 
-<article class="lesson-card">
-  <span class="lesson-number">05</span>
-  <div class="lesson-info">
-    <p class="lesson-status">AVAILABLE</p>
-    <h3>Cuneiform: The First Writing Systems</h3>
-    <p>
-      Discover how writing emerged in ancient Mesopotamia,
-      how scribes used clay tablets and how cuneiform
-      preserved languages, stories and knowledge.
-    </p>
-    <a class="text-link" href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">
-      Start lesson →
-    </a>
-  </div>
-</article>
+    <article class="lesson-card" data-lesson-card="lesson-05">
+      <span class="lesson-number">05</span>
+      <div class="lesson-info">
+        <p class="lesson-status" data-lesson-status="lesson-05">NOT VISITED</p>
+        <h3>Cuneiform: The First Writing Systems</h3>
+        <p>
+          Discover how writing emerged in ancient Mesopotamia,
+          how scribes used clay tablets and how cuneiform
+          preserved languages, stories and knowledge.
+        </p>
+        <a class="text-link" href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">
+          Start lesson →
+        </a>
+      </div>
+    </article>
 
-<article class="lesson-card">
-  <span class="lesson-number">06</span>
-  <div class="lesson-info">
-    <p class="lesson-status">AVAILABLE</p>
-    <h3>The Legacy of Mesopotamia</h3>
-    <p>
-      Explore the lasting contributions of Mesopotamian societies
-      to writing, law, mathematics, astronomy, literature and
-      the history of human civilization.
-    </p>
-    <a class="text-link" href="{{ '/learn/the-legacy-of-mesopotamia/' | relative_url }}">
-      Start lesson →
-    </a>
-  </div>
-</article>
+    <article class="lesson-card" data-lesson-card="lesson-06">
+      <span class="lesson-number">06</span>
+      <div class="lesson-info">
+        <p class="lesson-status" data-lesson-status="lesson-06">NOT VISITED</p>
+        <h3>The Legacy of Mesopotamia</h3>
+        <p>
+          Explore the lasting contributions of Mesopotamian societies
+          to writing, law, mathematics, astronomy, literature and
+          the history of human civilization.
+        </p>
+        <a class="text-link" href="{{ '/learn/the-legacy-of-mesopotamia/' | relative_url }}">
+          Start lesson →
+        </a>
+      </div>
+    </article>
 
   </div>
 </section>
