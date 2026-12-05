@@ -53,6 +53,20 @@ permalink: /experience/
 </section>
 
 <section class="experience-context">
+  <p class="eyebrow">ANOTHER INTERACTIVE EXPERIENCE</p>
+  <h2>Write Your Name in Cuneiform.</h2>
+  <p>Try a modern sound-matching activity using signs from our introductory Sumerian dataset.</p>
+  <a class="text-link" href="{{ '/experience/name-in-cuneiform/' | relative_url }}">Create your cuneiform-inspired name →</a>
+</section>
+
+<section class="experience-context">
+  <p class="eyebrow">INTERACTIVE STORY</p>
+  <h2>A Day in Ancient Sumer.</h2>
+  <p>Explore everyday life from the perspective of a farmer, a scribe apprentice or a craftworker.</p>
+  <a class="text-link" href="{{ '/experience/day-in-sumer/' | relative_url }}">Step into a Sumerian city →</a>
+</section>
+
+<section class="experience-context">
   <p class="eyebrow">WHY THESE RECORDS MATTER</p>
   <h2>Writing helped organize everyday life.</h2>
   <p>
