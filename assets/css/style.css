@@ -515,8 +515,9 @@ main {
   .article-content p {
     font-size: 14px;
   }
+}
 
-  /* ARTICLE LAYOUT */
+/* ARTICLE LAYOUT */
 
 .article-page {
   max-width: 820px;
@@ -1139,5 +1140,4 @@ main {
   .lesson-navigation {
     flex-direction: column;
   }
-}
 }
