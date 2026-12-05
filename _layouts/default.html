@@ -61,6 +61,103 @@
   {% if page.translator %}
   <script src="{{ '/assets/js/translator.js' | relative_url }}" defer></script>
   {% endif %}
+<script>
+(function () {
+  const storageKey = "echoesLearningProgress";
+  const lessons = {
+    "lesson-01": "/learn/what-was-ancient-mesopotamia/",
+    "lesson-02": "/learn/geography-of-mesopotamia/",
+    "lesson-03": "/learn/the-rise-of-the-first-cities/",
+    "lesson-04": "/learn/sumerian-civilization/",
+    "lesson-05": "/learn/cuneiform-the-first-writing-systems/",
+    "lesson-06": "/learn/the-legacy-of-mesopotamia/"
+  };
 
+  function readProgress() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey) || "[]");
+      return Array.isArray(saved)
+        ? saved.filter(id => Object.prototype.hasOwnProperty.call(lessons, id))
+        : [];
+    } catch (error) {
+      return [];
+    }
+  }
+
+  function saveProgress(progress) {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(progress));
+    } catch (error) {
+      // Progress remains available for the current page view.
+    }
+  }
+
+  const currentPath = window.location.pathname.replace(/\/+$/, "") + "/";
+
+  Object.entries(lessons).forEach(([id, path]) => {
+    if (currentPath.endsWith(path)) {
+      const progress = readProgress();
+
+      if (!progress.includes(id)) {
+        progress.push(id);
+        saveProgress(progress);
+      }
+    }
+  });
+
+  const countElement = document.getElementById("progress-count");
+
+  if (!countElement) return;
+
+  const fillElement = document.getElementById("progress-fill");
+  const trackElement = document.getElementById("progress-track");
+  const messageElement = document.getElementById("progress-message");
+  const resetButton = document.getElementById("progress-reset");
+
+  function updateProgress() {
+    const progress = readProgress();
+    const count = progress.length;
+    const percentage = (count / 6) * 100;
+
+    countElement.textContent = count + " of 6 lessons explored";
+    fillElement.style.width = percentage + "%";
+    trackElement.setAttribute("aria-valuenow", count);
+
+    if (count === 6) {
+      messageElement.textContent = "Learning path completed. Congratulations!";
+    } else if (count === 0) {
+      messageElement.textContent = "Your progress will appear here as you explore the lessons.";
+    } else {
+      messageElement.textContent = "Keep going. " + (6 - count) + " lessons remaining.";
+    }
+
+    document.querySelectorAll("[data-lesson-status]").forEach(element => {
+      const id = element.getAttribute("data-lesson-status");
+      const visited = progress.includes(id);
+
+      element.textContent = visited ? "VISITED" : "NOT VISITED";
+
+      const card = element.closest("[data-lesson-card]");
+
+      if (card) {
+        card.classList.toggle("lesson-visited", visited);
+      }
+    });
+  }
+
+  resetButton.addEventListener("click", function () {
+    const confirmed = window.confirm(
+      "Are you sure you want to reset your learning progress?"
+    );
+
+    if (!confirmed) return;
+
+    saveProgress([]);
+    updateProgress();
+  });
+
+  updateProgress();
+})();
+</script>
 </body>
 </html>
