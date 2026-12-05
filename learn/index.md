@@ -101,20 +101,21 @@ permalink: /learn/
   </div>
 </article>
 
-    <article class="lesson-card">
-      <span class="lesson-number">05</span>
-      <div class="lesson-info">
-        <p class="lesson-status">AVAILABLE</p>
-        <h3>Cuneiform: The First Writing Systems</h3>
-        <p>
-          Discover how people began recording information on clay
-          tablets and how cuneiform developed over time.
-        </p>
-        <a class="text-link" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
-          Discover the origins of writing →
-        </a>
-      </div>
-    </article>
+<article class="lesson-card">
+  <span class="lesson-number">05</span>
+  <div class="lesson-info">
+    <p class="lesson-status">AVAILABLE</p>
+    <h3>Cuneiform: The First Writing Systems</h3>
+    <p>
+      Discover how writing emerged in ancient Mesopotamia,
+      how scribes used clay tablets and how cuneiform
+      preserved languages, stories and knowledge.
+    </p>
+    <a class="text-link" href="{{ '/learn/cuneiform-the-first-writing-systems/' | relative_url }}">
+      Start lesson →
+    </a>
+  </div>
+</article>
 
     <article class="lesson-card">
       <span class="lesson-number">06</span>
