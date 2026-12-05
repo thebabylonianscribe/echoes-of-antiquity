@@ -117,17 +117,21 @@ permalink: /learn/
   </div>
 </article>
 
-    <article class="lesson-card">
-      <span class="lesson-number">06</span>
-      <div class="lesson-info">
-        <p class="lesson-status">COMING SOON</p>
-        <h3>The Legacy of Ancient Mesopotamia</h3>
-        <p>
-          Explore the ideas, traditions, stories and inventions
-          that continued to influence later civilizations.
-        </p>
-      </div>
-    </article>
+<article class="lesson-card">
+  <span class="lesson-number">06</span>
+  <div class="lesson-info">
+    <p class="lesson-status">AVAILABLE</p>
+    <h3>The Legacy of Mesopotamia</h3>
+    <p>
+      Explore the lasting contributions of Mesopotamian societies
+      to writing, law, mathematics, astronomy, literature and
+      the history of human civilization.
+    </p>
+    <a class="text-link" href="{{ '/learn/the-legacy-of-mesopotamia/' | relative_url }}">
+      Start lesson →
+    </a>
+  </div>
+</article>
 
   </div>
 </section>
