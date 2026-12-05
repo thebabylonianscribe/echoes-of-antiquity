@@ -54,17 +54,21 @@ permalink: /learn/
   </div>
 </article>
 
-    <article class="lesson-card">
-      <span class="lesson-number">02</span>
-      <div class="lesson-info">
-        <p class="lesson-status">COMING SOON</p>
-        <h3>The Geography of Mesopotamia</h3>
-        <p>
-          Explore the Tigris and Euphrates rivers, the surrounding
-          landscape, natural resources and the importance of water.
-        </p>
-      </div>
-    </article>
+<article class="lesson-card">
+  <span class="lesson-number">02</span>
+  <div class="lesson-info">
+    <p class="lesson-status">AVAILABLE</p>
+    <h3>Geography of Mesopotamia</h3>
+    <p>
+      Explore the Tigris and Euphrates rivers, the landscapes of
+      Upper and Lower Mesopotamia, and the role of geography in
+      agriculture, trade and the growth of cities.
+    </p>
+    <a class="text-link" href="{{ '/learn/geography-of-mesopotamia/' | relative_url }}">
+      Start lesson →
+    </a>
+  </div>
+</article>
 
     <article class="lesson-card">
       <span class="lesson-number">03</span>
