@@ -48,25 +48,34 @@ permalink: /learn/
       </p>
     </div>
 
-    <div
-      class="progress-track"
-      id="progress-track"
-      role="progressbar"
-      aria-label="Learning path progress"
-      aria-valuemin="0"
-      aria-valuemax="6"
-      aria-valuenow="0"
-    >
-      <div class="progress-fill" id="progress-fill"></div>
+   <section class="learning-progress" aria-labelledby="learning-progress-title">
+  <div class="learning-progress-heading">
+    <div>
+      <p class="eyebrow">Your progress</p>
+      <h3 id="learning-progress-title">Your learning journey</h3>
     </div>
+    <p class="learning-progress-count" id="progress-count">0 of 6 lessons explored</p>
+  </div>
 
-    <div class="learning-progress-footer">
-      <p id="progress-message">Your progress will appear here as you explore the lessons.</p>
-      <button class="progress-reset" id="progress-reset" type="button">
-        Reset progress
-      </button>
-    </div>
-  </section>
+  <div
+    class="progress-track"
+    id="progress-track"
+    role="progressbar"
+    aria-label="Learning progress"
+    aria-valuemin="0"
+    aria-valuemax="6"
+    aria-valuenow="0"
+  >
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <div class="learning-progress-footer">
+    <p id="progress-message">Your progress will appear here as you explore the lessons.</p>
+    <button type="button" class="progress-reset" id="progress-reset">
+      Reset progress
+    </button>
+  </div>
+</section>
 
   <div class="lesson-list">
 
