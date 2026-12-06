@@ -74,9 +74,19 @@
     }
 
     if (!matched.length) {
-      output.innerHTML =
-        '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
-    } else {
+    output.innerHTML =
+      '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
+  
+    details.innerHTML = `
+      <p class="name-unmatched">
+        <strong>Unmatched letters:</strong>
+        ${escapeHtml([...name].join(" · ").toUpperCase())}.
+        They are not represented by a matching reading in this small dataset.
+      </p>
+    `;
+  
+    return;
+  } else {
       output.innerHTML = `
         <div class="name-result-signs" lang="sux">
           ${matched.map(item => escapeHtml(item.sign.unicode)).join("　")}
