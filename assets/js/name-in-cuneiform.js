@@ -72,7 +72,11 @@
       const match = readings.find(item => name.startsWith(item.key, i));
 
       if (match) {
-        matched.push(match);
+        matched.push({
+          ...match,
+          position: i
+        });
+
         i += match.key.length;
       } else {
         remaining += name[i];
@@ -80,17 +84,43 @@
       }
     }
 
+    const highlightedName = (() => {
+      let result = "";
+      let cursor = 0;
+
+      matched.forEach(item => {
+        result += escapeHtml(
+          name.slice(cursor, item.position).toUpperCase()
+        );
+
+        result += `<mark>${escapeHtml(
+          name.slice(
+            item.position,
+            item.position + item.key.length
+          ).toUpperCase()
+        )}</mark>`;
+
+        cursor = item.position + item.key.length;
+      });
+
+      result += escapeHtml(name.slice(cursor).toUpperCase());
+
+      return result;
+    })();
+
     if (!matched.length) {
-    output.innerHTML =
-      '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
-  
-    details.innerHTML = `
-      <p class="name-unmatched">
-        <strong>Unmatched letters:</strong>
-        ${escapeHtml([...name].join(" · ").toUpperCase())}.
-        They are not represented by a matching reading in this small dataset.
-      </p>
-    `;
+      output.innerHTML =
+        '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
+
+      details.innerHTML = `
+        <p class="name-unmatched">
+          <strong>Unmatched letters:</strong>
+          ${escapeHtml([...name].join(" · ").toUpperCase())}.
+          They are not represented by a matching reading in this small dataset.
+        </p>
+      `;
+      return;
+    }
   
     return;
   } else {
