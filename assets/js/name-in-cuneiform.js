@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  console.log("Name in Cuneiform — version 2");
 
   const input = document.getElementById("name-input");
   const button = document.getElementById("name-generate");
