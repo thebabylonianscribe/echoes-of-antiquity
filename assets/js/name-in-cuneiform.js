@@ -49,7 +49,8 @@
       (sign.readings || []).forEach(reading => {
         const key = normalize(reading);
 
-        if (key && key.length <= 4) {
+        // Avoid isolated vowels and single-letter matches.
+        if (key.length >= 2 && key.length <= 4) {
           readings.push({ key, reading, sign });
         }
       });
@@ -74,8 +75,7 @@
     }
 
     if (!matched.length) {
-      output.innerHTML =
-        '<p class="name-placeholder">No matching sound sequence was found in this starter dataset.</p>';
+      output.innerHTML = '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
     } else {
       output.innerHTML = `
         <div class="name-result-signs" lang="sux">
