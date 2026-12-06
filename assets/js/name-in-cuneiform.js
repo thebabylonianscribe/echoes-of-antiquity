@@ -31,6 +31,8 @@
     const original = input.value.trim();
     const name = normalize(original);
 
+    
+
     if (!original) {
       output.innerHTML =
         '<p class="name-placeholder">Please enter a name first.</p>';
@@ -58,6 +60,10 @@
     });
 
     readings.sort((a, b) => b.key.length - a.key.length);
+
+    console.log("Original name:", original);
+    console.log("Normalized name:", name);
+    console.log("Available readings:", readings.map(item => item.key));
 
     const matched = [];
     let remaining = "";
