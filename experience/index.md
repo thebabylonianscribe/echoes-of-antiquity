@@ -28,7 +28,11 @@ permalink: /experience/
 <section class="vocabulary-panel" aria-labelledby="vocabulary-title">
   <p class="eyebrow">VOCABULARY GUIDE</p>
   <h2 id="vocabulary-title">Use these clues</h2>
-  <div class="vocabulary-grid">
+   <div
+    class="vocabulary-grid"
+    data-cuneiform-vocabulary
+    data-sign-ids="U+12217,U+12337,U+122BA,U+12000"
+  >
     <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒈗</span><div><strong>LUGAL</strong><span>king · ruler</span></div></div>
     <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒌷</span><div><strong>URU</strong><span>city · town</span></div></div>
     <div class="vocabulary-item"><span class="vocabulary-sign" lang="sux">𒊺</span><div><strong>ŠE</strong><span>barley · grain</span></div></div>
@@ -86,4 +90,5 @@ permalink: /experience/
   <a class="text-link" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">Discover why clay tablets mattered →</a>
 </section>
 
+<script src="{{ '/assets/js/cuneiform-learning.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/ancient-message.js' | relative_url }}" defer></script>
