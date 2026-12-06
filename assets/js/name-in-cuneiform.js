@@ -30,11 +30,9 @@
     const original = input.value.trim();
     const name = normalize(original);
 
-    
-
-    if (!original) {
+    if (!original || !name) {
       output.innerHTML =
-        '<p class="name-placeholder">Please enter a name first.</p>';
+        '<p class="name-placeholder">Please enter a valid name.</p>';
       details.textContent = "";
       input.focus();
       return;
@@ -64,7 +62,9 @@
     let remaining = "";
 
     for (let i = 0; i < name.length;) {
-      const match = readings.find(item => name.startsWith(item.key, i));
+      const match = readings.find(item =>
+        name.startsWith(item.key, i)
+      );
 
       if (match) {
         matched.push({
@@ -79,30 +79,6 @@
       }
     }
 
-    const highlightedName = (() => {
-      let result = "";
-      let cursor = 0;
-
-      matched.forEach(item => {
-        result += escapeHtml(
-          name.slice(cursor, item.position).toUpperCase()
-        );
-
-        result += `<mark>${escapeHtml(
-          name.slice(
-            item.position,
-            item.position + item.key.length
-          ).toUpperCase()
-        )}</mark>`;
-
-        cursor = item.position + item.key.length;
-      });
-
-      result += escapeHtml(name.slice(cursor).toUpperCase());
-
-      return result;
-    })();
-
     if (!matched.length) {
       output.innerHTML =
         '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
@@ -114,28 +90,55 @@
           They are not represented by a matching reading in this small dataset.
         </p>
       `;
+
       return;
     }
-  
-    return;
-  } else {
-      output.innerHTML = `
-        <div class="name-result-signs" lang="sux">
-          ${matched.map(item => escapeHtml(item.sign.unicode)).join("　")}
-        </div>
-        <p class="name-result-reading">
-          ${matched.map(item => escapeHtml(item.reading.toUpperCase())).join(" · ")}
-        </p>
-        <p class="name-match-context">
-          <strong>Matched sequence in your name:</strong>
-          ${highlightedName}
-        </p>
-        <p class="name-result-caution">
-          These are partial reading associations, not a spelling or
-          phonetic transcription of your name.
-        </p>
-      `;
-    }
+
+    let highlightedName = "";
+    let cursor = 0;
+
+    matched.forEach(item => {
+      highlightedName += escapeHtml(
+        name.slice(cursor, item.position).toUpperCase()
+      );
+
+      highlightedName += `<mark>${escapeHtml(
+        name.slice(
+          item.position,
+          item.position + item.key.length
+        ).toUpperCase()
+      )}</mark>`;
+
+      cursor = item.position + item.key.length;
+    });
+
+    highlightedName += escapeHtml(
+      name.slice(cursor).toUpperCase()
+    );
+
+    output.innerHTML = `
+      <div class="name-result-signs" lang="sux">
+        ${matched.map(item =>
+          escapeHtml(item.sign.unicode)
+        ).join("　")}
+      </div>
+
+      <p class="name-result-reading">
+        ${matched.map(item =>
+          escapeHtml(item.reading.toUpperCase())
+        ).join(" · ")}
+      </p>
+
+      <p class="name-match-context">
+        <strong>Matched sequence in your name:</strong>
+        ${highlightedName}
+      </p>
+
+      <p class="name-result-caution">
+        These are partial reading associations, not a spelling
+        or phonetic transcription of your name.
+      </p>
+    `;
 
     const parts = matched.map(item => `
       <li class="name-detail-item">
@@ -171,15 +174,12 @@
         </p>`
       : `<p class="name-unmatched">
           All letters were covered by available reading matches.
-          This does not make the result a historical spelling or a
-          phonetic transcription.
+          This does not make the result a historical spelling.
         </p>`;
 
     details.innerHTML = `
-      ${parts ? `
-        <p class="name-details-heading">Possible sign associations</p>
-        <ul class="name-detail-list">${parts}</ul>
-      ` : ""}
+      <p class="name-details-heading">Possible sign associations</p>
+      <ul class="name-detail-list">${parts}</ul>
       ${unmatched}
     `;
   }
@@ -192,6 +192,14 @@
     return;
   }
 
+  button.addEventListener("click", createResult);
+
+  input.addEventListener("keydown", event => {
+    if (event.key === "Enter") {
+      createResult();
+    }
+  });
+
   window.CuneiformLearning.ready.then(data => {
     if (!data) {
       details.textContent =
@@ -201,11 +209,5 @@
 
     signs = data.signs;
     button.disabled = false;
-  });
-
-  button.addEventListener("click", createResult);
-
-  input.addEventListener("keydown", event => {
-    if (event.key === "Enter") createResult();
   });
 })();
