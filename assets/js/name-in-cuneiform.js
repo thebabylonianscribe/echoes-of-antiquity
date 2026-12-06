@@ -131,6 +131,10 @@
         <p class="name-result-reading">
           ${matched.map(item => escapeHtml(item.reading.toUpperCase())).join(" · ")}
         </p>
+        <p class="name-match-context">
+          <strong>Matched sequence in your name:</strong>
+          ${highlightedName}
+        </p>
         <p class="name-result-caution">
           These are partial reading associations, not a spelling or
           phonetic transcription of your name.
