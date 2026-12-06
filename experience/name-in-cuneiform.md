@@ -31,4 +31,5 @@ permalink: /experience/name-in-cuneiform/
   <p>Sign readings and meanings depend on context. Use the <a class="text-link" href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a> to inspect the signs individually.</p>
 </section>
 
+<script src="{{ '/assets/js/cuneiform-learning.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}" defer></script>
