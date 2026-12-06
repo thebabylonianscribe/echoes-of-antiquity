@@ -31,32 +31,31 @@
     const name = normalize(original);
 
     if (!original) {
-      output.innerHTML = '<p class="name-placeholder">Please enter a name first.</p>';
+      output.innerHTML =
+        '<p class="name-placeholder">Please enter a name first.</p>';
       details.textContent = "";
       input.focus();
       return;
     }
 
     if (!signs.length) {
-      details.textContent = "The sign dataset is still loading. Please try again.";
+      details.textContent =
+        "The sign dataset is still loading. Please try again.";
       return;
     }
 
-    // Build sound matches from the central Explorer records.
     const readings = [];
 
     signs.forEach(sign => {
       (sign.readings || []).forEach(reading => {
         const key = normalize(reading);
 
-        // Avoid isolated vowels and single-letter matches.
         if (key.length >= 2 && key.length <= 4) {
           readings.push({ key, reading, sign });
         }
       });
     });
 
-    // Longest readings are matched first.
     readings.sort((a, b) => b.key.length - a.key.length);
 
     const matched = [];
@@ -75,7 +74,8 @@
     }
 
     if (!matched.length) {
-      output.innerHTML = '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
+      output.innerHTML =
+        '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
     } else {
       output.innerHTML = `
         <div class="name-result-signs" lang="sux">
@@ -84,20 +84,36 @@
         <p class="name-result-reading">
           ${matched.map(item => escapeHtml(item.reading.toUpperCase())).join(" · ")}
         </p>
+        <p class="name-result-caution">
+          These are partial reading associations, not a spelling or
+          phonetic transcription of your name.
+        </p>
       `;
     }
 
     const parts = matched.map(item => `
-      <li>
+      <li class="name-detail-item">
         <span class="name-detail-sign" lang="sux">
           ${escapeHtml(item.sign.unicode)}
         </span>
-        <span>
-          <strong>${escapeHtml(item.reading.toUpperCase())}</strong>
-          <small>${escapeHtml((item.sign.glosses || []).join(" · "))}</small>
-          <small>${escapeHtml(item.sign.note || "")}</small>
-          <small>${escapeHtml(item.sign.record_status || "")}</small>
-        </span>
+
+        <div class="name-detail-content">
+          <strong class="name-detail-reading">
+            ${escapeHtml(item.reading.toUpperCase())}
+          </strong>
+
+          <div class="name-detail-glosses">
+            ${escapeHtml((item.sign.glosses || []).join(" · "))}
+          </div>
+
+          <p class="name-detail-note">
+            ${escapeHtml(item.sign.note || "")}
+          </p>
+
+          <p class="name-detail-status">
+            ${escapeHtml(item.sign.record_status || "")}
+          </p>
+        </div>
       </li>
     `).join("");
 
@@ -108,24 +124,32 @@
           They are not represented by a matching reading in this small dataset.
         </p>`
       : `<p class="name-unmatched">
-          All letters were covered by available sound matches.
-          This still does not make the result a historical spelling.
+          All letters were covered by available reading matches.
+          This does not make the result a historical spelling or a
+          phonetic transcription.
         </p>`;
 
-    details.innerHTML =
-      `${parts ? `<ul class="name-detail-list">${parts}</ul>` : ""}${unmatched}`;
+    details.innerHTML = `
+      ${parts ? `
+        <p class="name-details-heading">Possible sign associations</p>
+        <ul class="name-detail-list">${parts}</ul>
+      ` : ""}
+      ${unmatched}
+    `;
   }
 
   button.disabled = true;
 
   if (!window.CuneiformLearning) {
-    details.textContent = "Cuneiform Learning could not be initialized. Please reload the page.";
+    details.textContent =
+      "Cuneiform Learning could not be initialized. Please reload the page.";
     return;
   }
 
   window.CuneiformLearning.ready.then(data => {
     if (!data) {
-      details.textContent = "The sign dataset could not be loaded. Please try again later.";
+      details.textContent =
+        "The sign dataset could not be loaded. Please try again later.";
       return;
     }
 
