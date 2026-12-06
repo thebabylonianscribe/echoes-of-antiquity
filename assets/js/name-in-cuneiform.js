@@ -1,6 +1,5 @@
 (() => {
   "use strict";
-  console.log("Name in Cuneiform — version 2");
 
   const input = document.getElementById("name-input");
   const button = document.getElementById("name-generate");
@@ -60,10 +59,6 @@
     });
 
     readings.sort((a, b) => b.key.length - a.key.length);
-
-    console.log("Original name:", original);
-    console.log("Normalized name:", name);
-    console.log("Available readings:", readings.map(item => item.key));
 
     const matched = [];
     let remaining = "";
