@@ -1564,3 +1564,15 @@ button.progress-reset:hover {
   .day-role { min-height: 0; }
   .day-scene { grid-template-columns: 34px 1fr; gap: .6rem; }
 }
+
+/* Royal Game of Ur interactive experience */
+.ur-intro, .ur-challenge { max-width: 820px; margin: 2.5rem auto; }
+.ur-intro h2 { margin-top: .35rem; }
+.ur-feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 2.5rem 0; }
+.ur-feature { padding: 1.4rem; border: 1px solid rgba(36,37,31,.16); background: rgba(255,255,255,.38); }
+.ur-feature h3 { margin: .5rem 0; }
+.ur-feature p { margin-bottom: 0; }
+.ur-feature-symbol { color: #8C573C; font-family: Georgia, serif; font-size: 2.3rem; line-height: 1.2; }
+.ur-challenge { padding: clamp(1.25rem, 4vw, 2.25rem); border: 1px solid rgba(36,37,31,.2); background: #fffdfa; }
+.ur-challenge[hidden], #ur-result[hidden] { display: none; }
+@media (max-width: 680px) { .ur-feature-grid { grid-template-columns: 1fr; } }
