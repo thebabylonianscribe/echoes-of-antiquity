@@ -66,6 +66,14 @@ permalink: /experience/
   <a class="text-link" href="{{ '/experience/day-in-sumer/' | relative_url }}">Step into a Sumerian city →</a>
 </section>
 
+
+<section class="experience-context">
+  <p class="eyebrow">ANCIENT BOARD GAME</p>
+  <h2>The Royal Game of Ur.</h2>
+  <p>Explore one of the world's oldest known board games and test your knowledge of its archaeological evidence.</p>
+  <a class="text-link" href="{{ '/experience/royal-game-of-ur/' | relative_url }}">Take the Royal Game of Ur challenge →</a>
+</section>
+
 <section class="experience-context">
   <p class="eyebrow">WHY THESE RECORDS MATTER</p>
   <h2>Writing helped organize everyday life.</h2>
