@@ -141,7 +141,7 @@
     "id": "U+121A0",
     "unicode": "𒆠",
     "names": {
-      "unicode": "CUNEIFORM SIGN KI",
+      "unicode": null,
       "conventional": [
         "KI"
       ]
@@ -164,7 +164,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (place; earth / ground) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "A sign with multiple logographic and grammatical uses."
+        "A sign with multiple logographic and grammatical uses.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -175,7 +176,7 @@
     "id": "U+12217",
     "unicode": "𒈗",
     "names": {
-      "unicode": "CUNEIFORM SIGN LUGAL",
+      "unicode": null,
       "conventional": [
         "LUGAL"
       ]
@@ -198,7 +199,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (king; ruler) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Historical titles vary by period and context."
+        "Historical titles vary by period and context.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -209,7 +211,7 @@
     "id": "U+12000",
     "unicode": "𒀀",
     "names": {
-      "unicode": "CUNEIFORM SIGN A",
+      "unicode": null,
       "conventional": [
         "A"
       ]
@@ -232,7 +234,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (water) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Introductory lexical association."
+        "Introductory lexical association.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -243,7 +246,7 @@
     "id": "U+1208D",
     "unicode": "𒂍",
     "names": {
-      "unicode": "CUNEIFORM SIGN E₂",
+      "unicode": null,
       "conventional": [
         "E₂"
       ]
@@ -276,7 +279,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (house; temple) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Reading and meaning depend on textual context."
+        "Reading and meaning depend on textual context.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -287,7 +291,7 @@
     "id": "U+12097",
     "unicode": "𒂗",
     "names": {
-      "unicode": "CUNEIFORM SIGN EN",
+      "unicode": null,
       "conventional": [
         "EN"
       ]
@@ -310,7 +314,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (lord; master) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "The sign can have different readings and functions."
+        "The sign can have different readings and functions.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -321,7 +326,7 @@
     "id": "U+122A9",
     "unicode": "𒊩",
     "names": {
-      "unicode": "CUNEIFORM SIGN SAL",
+      "unicode": null,
       "conventional": [
         "SAL"
       ]
@@ -344,7 +349,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (woman; female) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Grammatical and lexical uses depend on context."
+        "Grammatical and lexical uses depend on context.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -355,7 +361,7 @@
     "id": "U+12313",
     "unicode": "𒌓",
     "names": {
-      "unicode": "CUNEIFORM SIGN UD",
+      "unicode": null,
       "conventional": [
         "UD"
       ]
@@ -378,7 +384,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (day; sun) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Meanings are not interchangeable in every occurrence."
+        "Meanings are not interchangeable in every occurrence.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -389,7 +396,7 @@
     "id": "U+120BC",
     "unicode": "𒂼",
     "names": {
-      "unicode": "CUNEIFORM SIGN AMA",
+      "unicode": null,
       "conventional": [
         "AMA"
       ]
@@ -412,7 +419,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (mother) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Introductory gloss; usage depends on textual context."
+        "Introductory gloss; usage depends on textual context.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -423,7 +431,7 @@
     "id": "U+12111",
     "unicode": "𒄑",
     "names": {
-      "unicode": "CUNEIFORM SIGN GIŠ",
+      "unicode": null,
       "conventional": [
         "GIŠ"
       ]
@@ -456,7 +464,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (tree; wood) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "May also function as a determinative."
+        "May also function as a determinative.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -467,7 +476,7 @@
     "id": "U+121B3",
     "unicode": "𒆳",
     "names": {
-      "unicode": "CUNEIFORM SIGN KUR",
+      "unicode": null,
       "conventional": [
         "KUR"
       ]
@@ -490,7 +499,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (mountain; foreign land) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Meanings vary with context and textual period."
+        "Meanings vary with context and textual period.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -501,7 +511,7 @@
     "id": "U+1222C",
     "unicode": "𒈬",
     "names": {
-      "unicode": "CUNEIFORM SIGN MU",
+      "unicode": null,
       "conventional": [
         "MU"
       ]
@@ -524,7 +534,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (name; year) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "A sign with multiple lexical and grammatical uses."
+        "A sign with multiple lexical and grammatical uses.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -535,7 +546,7 @@
     "id": "U+12261",
     "unicode": "𒉡",
     "names": {
-      "unicode": "CUNEIFORM SIGN NU",
+      "unicode": null,
       "conventional": [
         "NU"
       ]
@@ -558,7 +569,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (not; no) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Negative element; grammatical function depends on context."
+        "Negative element; grammatical function depends on context.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -569,7 +581,7 @@
     "id": "U+122BA",
     "unicode": "𒊺",
     "names": {
-      "unicode": "CUNEIFORM SIGN ŠE",
+      "unicode": null,
       "conventional": [
         "ŠE"
       ]
@@ -592,7 +604,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (barley; grain) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "A common agricultural term in Mesopotamian texts."
+        "A common agricultural term in Mesopotamian texts.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -603,7 +616,7 @@
     "id": "U+122D7",
     "unicode": "𒋗",
     "names": {
-      "unicode": "CUNEIFORM SIGN ŠU",
+      "unicode": null,
       "conventional": [
         "ŠU"
       ]
@@ -626,7 +639,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (hand) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Also appears in expressions with broader meanings."
+        "Also appears in expressions with broader meanings.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -637,7 +651,7 @@
     "id": "U+12309",
     "unicode": "𒌉",
     "names": {
-      "unicode": "CUNEIFORM SIGN DUMU",
+      "unicode": null,
       "conventional": [
         "DUMU"
       ]
@@ -660,7 +674,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (child; son) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Kinship terminology should be interpreted in context."
+        "Kinship terminology should be interpreted in context.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
@@ -671,7 +686,7 @@
     "id": "U+12337",
     "unicode": "𒌷",
     "names": {
-      "unicode": "CUNEIFORM SIGN URU",
+      "unicode": null,
       "conventional": [
         "URU"
       ]
@@ -694,7 +709,8 @@
       "status": "provisional",
       "notes": [
         "Starter glosses from the previous dataset (city; town) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Commonly associated with urban settlements."
+        "Commonly associated with urban settlements.",
+        "Official Unicode character name not yet individually checked against the Unicode chart."
       ]
     },
     "source_ids": [
