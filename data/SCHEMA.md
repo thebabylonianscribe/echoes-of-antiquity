@@ -12,7 +12,7 @@ This directory contains reusable, static JSON datasets for the Echoes of Antiqui
 
 - `id`: Unicode code point in uppercase form, e.g. `U+1202D`.
 - `unicode`: the actual Unicode character.
-- `names.unicode`: official Unicode character name.
+- `names.unicode`: official Unicode character name; use `null` until checked against the Unicode chart. Never infer the official name from a conventional scholarly designation.
 - `names.conventional`: scholarly sign designations; do not confuse these with Unicode names.
 - `readings`: documented sign values. Each reading has an `id`, `form`, `language`, `type`, `meanings`, `source_ids`, `status`, and optional `note`.
 - `functions`: sign functions such as logogram, determinative, or syllabogram, with supporting source IDs.
