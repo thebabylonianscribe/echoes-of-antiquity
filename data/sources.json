@@ -1,0 +1,81 @@
+[
+  {
+    "source_id": "B1",
+    "type": "book",
+    "author": "John Alan Halloran",
+    "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+    "publication": "Logogram Publishing",
+    "year": 2006,
+    "identifier": "ISBN 0-9786429-0-2",
+    "notes": "Pilot record references pp. 3, 15 and 30; verify exact claims against the cited entries."
+  },
+  {
+    "source_id": "B2",
+    "type": "book",
+    "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+    "title": "The Literature of Ancient Sumer",
+    "publication": "Oxford University Press",
+    "year": 2004,
+    "identifier": "ISBN 0-19-926311-8",
+    "notes": "Pilot record references the introduction and the Lipit-Estar adab."
+  },
+  {
+    "source_id": "B3",
+    "type": "book",
+    "author": "Marie-Louise Thomsen",
+    "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+    "publication": "Akademisk Forlag",
+    "year": 1984,
+    "identifier": "ISBN 87-500-2565-4",
+    "notes": "Pilot record references pp. 49 and 53, including §§53 and 70."
+  },
+  {
+    "source_id": "D1a",
+    "type": "digital_lexicon",
+    "title": "ePSD2 — diŋir [DEITY]",
+    "publisher": "University of Pennsylvania / ORACC",
+    "url": "https://oracc.museum.upenn.edu/epsd2/sux/o0025832",
+    "entry_id": "o0025832"
+  },
+  {
+    "source_id": "D1b",
+    "type": "digital_lexicon",
+    "title": "ePSD2 — An [DN]",
+    "publisher": "University of Pennsylvania / ORACC",
+    "url": "https://oracc.museum.upenn.edu/epsd2/sux/o0043344",
+    "entry_id": "o0043344"
+  },
+  {
+    "source_id": "D1c",
+    "type": "digital_lexicon",
+    "title": "ePSD2 — an [sky]",
+    "publisher": "University of Pennsylvania / ORACC",
+    "url": "https://oracc.museum.upenn.edu/epsd2/sux/o0024125",
+    "entry_id": "o0024125"
+  },
+  {
+    "source_id": "D2",
+    "type": "digital_sign_list",
+    "title": "ORACC Sign List — AN",
+    "publisher": "ORACC",
+    "url": "https://oracc.museum.upenn.edu/osl/signlist/o0000099",
+    "entry_id": "o0000099"
+  },
+  {
+    "source_id": "D3",
+    "type": "artifact_catalogue",
+    "title": "CDLI artifact P215173",
+    "publisher": "Cuneiform Digital Library Initiative",
+    "url": "https://cdli.earth/artifacts/215173",
+    "artifact_id": "P215173"
+  },
+  {
+    "source_id": "U1",
+    "type": "unicode_standard",
+    "title": "The Unicode Standard — Cuneiform",
+    "publisher": "Unicode Consortium",
+    "year": 2022,
+    "url": "https://www.unicode.org/charts/PDF/U12000.pdf",
+    "notes": "Chart U12000, p. 11; supports character identity and Unicode character name, not lexical readings."
+  }
+]

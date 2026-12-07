@@ -107,7 +107,22 @@ function render() {
   tabs.forEach(tab => tab.addEventListener('click', () => setMode(tab.dataset.mode)));
   input.addEventListener('input', render);
   document.getElementById('clear-search').addEventListener('click', () => { input.value = ''; input.focus(); render(); });
-  Promise.all([fetch(`${window.SITE_BASEURL || ''}/data/sumerian-signs.json`).then(r => { if (!r.ok) throw new Error('sign data unavailable'); return r.json(); }), fetch(`${window.SITE_BASEURL || ''}/data/sumerian-words.json`).then(r => { if (!r.ok) throw new Error('word data unavailable'); return r.json(); })])
-    .then(([s, w]) => { signs = s; words = w; render(); })
+  Promise.all([
+    fetch(`${window.SITE_BASEURL || ''}/data/sumerian-signs.json`).then(r => { if (!r.ok) throw new Error('sign data unavailable'); return r.json(); }),
+    fetch(`${window.SITE_BASEURL || ''}/data/sumerian-words.json`).then(r => { if (!r.ok) throw new Error('word data unavailable'); return r.json(); })
+  ])
+    .then(([records, w]) => {
+      signs = records.map(sign => ({
+        ...sign,
+        name: (sign.names?.conventional || []).join(' / ') || sign.names?.unicode || sign.id,
+        readings: (sign.readings || []).map(item => item.form),
+        glosses: [...new Set((sign.readings || []).flatMap(item => item.meanings || []))],
+        language: [...new Set((sign.readings || []).map(item => item.language).filter(Boolean))].join(' / ') || 'Sumerian',
+        note: (sign.verification?.notes || []).join(' '),
+        record_status: sign.verification?.status || 'provisional'
+      }));
+      words = w;
+      render();
+    })
     .catch(() => { count.textContent = 'DATA UNAVAILABLE'; results.innerHTML = '<p class="empty-state">The local dataset could not be loaded. Check the site base URL and that the JSON files are published.</p>'; });
 })();
