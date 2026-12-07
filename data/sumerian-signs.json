@@ -1,190 +1,704 @@
-
 [
   {
     "id": "U+1202D",
     "unicode": "𒀭",
-    "name": "AN / DINGIR",
-    "readings": ["an", "dingir"],
-    "language": "Sumerian",
-    "glosses": ["heaven", "sky", "deity / divine determinative"],
-    "note": "The reading and function depend on context.",
-    "record_status": "starter-record; verify against cited editions before scholarly reuse",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN AN",
+      "conventional": [
+        "AN",
+        "DINGIR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "an-logographic",
+        "form": "an",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "sky",
+          "heaven"
+        ],
+        "source_ids": [
+          "B1",
+          "D1c",
+          "D2"
+        ],
+        "status": "partially_verified",
+        "note": "Nominal lexical meanings of an; context distinguishes the sky from the deity An."
+      },
+      {
+        "id": "dingir-logographic",
+        "form": "diĝir",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "god",
+          "deity"
+        ],
+        "source_ids": [
+          "B1",
+          "B3",
+          "D1a",
+          "D2"
+        ],
+        "status": "partially_verified",
+        "note": "Also represented in scholarly transliteration as digir or dingir."
+      },
+      {
+        "id": "an-syllabic",
+        "form": "an",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [],
+        "source_ids": [
+          "D2"
+        ],
+        "status": "partially_verified",
+        "note": "Syllabic value /an/ listed by ORACC OSL."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the Sumerian lexical values an and diĝir.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Unpronounced divine classifier before divine names; also used with deified rulers in the cited royal-hymn context.",
+        "source_ids": [
+          "B2",
+          "B3"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Represents the syllable /an/.",
+        "source_ids": [
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "digir-re-ne",
+        "context": "Written sequence mu.ru digir-re-ne-ka; Thomsen analyzes the form in connection with the animate plural suffix -ene.",
+        "text_or_document": "Gudea, Cylinder A, XXVI 17",
+        "period": "Neo-Sumerian (Lagash II)",
+        "source_ids": [
+          "B3"
+        ],
+        "status": "partially_verified"
+      },
+      {
+        "form": "d",
+        "context": "Divine determinative in examples including dNu.nam.nir and dNu.dim.mud; dLipit-Estar is cited in a royal-hymn context.",
+        "text_or_document": "Thomsen §53; Black et al., An adab to An for Lipit-Estar",
+        "period": "Isin-Larsa / Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "partially_verified"
+      },
+      {
+        "form": "i-da-dingir",
+        "context": "Personal-name transliteration associated with an Old Akkadian administrative tablet; graphic sign occurrence should be checked against the artifact documentation.",
+        "text_or_document": "CDLI P215173 (MAD 4, 011; AO 08960)",
+        "period": "Old Akkadian",
+        "source_ids": [
+          "D3"
+        ],
+        "status": "partially_verified"
+      }
+    ],
+    "verification": {
+      "status": "partially_verified",
+      "notes": [
+        "Akkadian ilu and iltu are reported as bilingual lexical-list equivalents, not Sumerian phonetic values; retain outside the core sign readings until the specific lexical-list references are independently documented.",
+        "The adjectival sense high/tall belongs to a lexical use of an and is not a general meaning of this sign.",
+        "Emesal dim3-me-er is a multi-sign spelling, not a value of this single sign."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D1b",
+      "D1c",
+      "D2",
+      "D3",
+      "U1"
+    ]
   },
   {
     "id": "U+121A0",
     "unicode": "𒆠",
-    "name": "KI",
-    "readings": ["ki"],
-    "language": "Sumerian",
-    "glosses": ["place", "earth / ground"],
-    "note": "A sign with multiple logographic and grammatical uses.",
-    "record_status": "starter-record; verify against cited editions before scholarly reuse",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN KI",
+      "conventional": [
+        "KI"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+121A0-1",
+        "form": "ki",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (place; earth / ground) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "A sign with multiple logographic and grammatical uses."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12217",
     "unicode": "𒈗",
-    "name": "LUGAL",
-    "readings": ["lugal"],
-    "language": "Sumerian",
-    "glosses": ["king", "ruler"],
-    "note": "Historical titles vary by period and context.",
-    "record_status": "starter-record; verify against cited editions before scholarly reuse",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN LUGAL",
+      "conventional": [
+        "LUGAL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12217-1",
+        "form": "lugal",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (king; ruler) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Historical titles vary by period and context."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12000",
     "unicode": "𒀀",
-    "name": "A",
-    "readings": ["a"],
-    "language": "Sumerian",
-    "glosses": ["water"],
-    "note": "Introductory lexical association.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN A",
+      "conventional": [
+        "A"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12000-1",
+        "form": "a",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (water) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Introductory lexical association."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+1208D",
     "unicode": "𒂍",
-    "name": "E₂",
-    "readings": ["e2", "é"],
-    "language": "Sumerian",
-    "glosses": ["house", "temple"],
-    "note": "Reading and meaning depend on textual context.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN E₂",
+      "conventional": [
+        "E₂"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+1208D-1",
+        "form": "e2",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      },
+      {
+        "id": "U+1208D-2",
+        "form": "é",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (house; temple) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Reading and meaning depend on textual context."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12097",
     "unicode": "𒂗",
-    "name": "EN",
-    "readings": ["en"],
-    "language": "Sumerian",
-    "glosses": ["lord", "master"],
-    "note": "The sign can have different readings and functions.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN EN",
+      "conventional": [
+        "EN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12097-1",
+        "form": "en",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (lord; master) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "The sign can have different readings and functions."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+122A9",
     "unicode": "𒊩",
-    "name": "SAL",
-    "readings": ["sal"],
-    "language": "Sumerian",
-    "glosses": ["woman", "female"],
-    "note": "Grammatical and lexical uses depend on context.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN SAL",
+      "conventional": [
+        "SAL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+122A9-1",
+        "form": "sal",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (woman; female) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Grammatical and lexical uses depend on context."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12313",
     "unicode": "𒌓",
-    "name": "UD",
-    "readings": ["ud"],
-    "language": "Sumerian",
-    "glosses": ["day", "sun"],
-    "note": "Meanings are not interchangeable in every occurrence.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN UD",
+      "conventional": [
+        "UD"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12313-1",
+        "form": "ud",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (day; sun) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Meanings are not interchangeable in every occurrence."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+120BC",
     "unicode": "𒂼",
-    "name": "AMA",
-    "readings": ["ama"],
-    "language": "Sumerian",
-    "glosses": ["mother"],
-    "note": "Introductory gloss; usage depends on textual context.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN AMA",
+      "conventional": [
+        "AMA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+120BC-1",
+        "form": "ama",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (mother) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Introductory gloss; usage depends on textual context."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12111",
     "unicode": "𒄑",
-    "name": "GIŠ",
-    "readings": ["ĝeš", "giš"],
-    "language": "Sumerian",
-    "glosses": ["tree", "wood"],
-    "note": "May also function as a determinative.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN GIŠ",
+      "conventional": [
+        "GIŠ"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12111-1",
+        "form": "ĝeš",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      },
+      {
+        "id": "U+12111-2",
+        "form": "giš",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (tree; wood) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "May also function as a determinative."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+121B3",
     "unicode": "𒆳",
-    "name": "KUR",
-    "readings": ["kur"],
-    "language": "Sumerian",
-    "glosses": ["mountain", "foreign land"],
-    "note": "Meanings vary with context and textual period.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN KUR",
+      "conventional": [
+        "KUR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+121B3-1",
+        "form": "kur",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (mountain; foreign land) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Meanings vary with context and textual period."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+1222C",
     "unicode": "𒈬",
-    "name": "MU",
-    "readings": ["mu"],
-    "language": "Sumerian",
-    "glosses": ["name", "year"],
-    "note": "A sign with multiple lexical and grammatical uses.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN MU",
+      "conventional": [
+        "MU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+1222C-1",
+        "form": "mu",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (name; year) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "A sign with multiple lexical and grammatical uses."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12261",
     "unicode": "𒉡",
-    "name": "NU",
-    "readings": ["nu"],
-    "language": "Sumerian",
-    "glosses": ["not", "no"],
-    "note": "Negative element; grammatical function depends on context.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN NU",
+      "conventional": [
+        "NU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12261-1",
+        "form": "nu",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (not; no) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Negative element; grammatical function depends on context."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+122BA",
     "unicode": "𒊺",
-    "name": "ŠE",
-    "readings": ["še"],
-    "language": "Sumerian",
-    "glosses": ["barley", "grain"],
-    "note": "A common agricultural term in Mesopotamian texts.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN ŠE",
+      "conventional": [
+        "ŠE"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+122BA-1",
+        "form": "še",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (barley; grain) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "A common agricultural term in Mesopotamian texts."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+122D7",
     "unicode": "𒋗",
-    "name": "ŠU",
-    "readings": ["šu"],
-    "language": "Sumerian",
-    "glosses": ["hand"],
-    "note": "Also appears in expressions with broader meanings.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN ŠU",
+      "conventional": [
+        "ŠU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+122D7-1",
+        "form": "šu",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (hand) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Also appears in expressions with broader meanings."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12309",
     "unicode": "𒌉",
-    "name": "DUMU",
-    "readings": ["dumu"],
-    "language": "Sumerian",
-    "glosses": ["child", "son"],
-    "note": "Kinship terminology should be interpreted in context.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN DUMU",
+      "conventional": [
+        "DUMU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12309-1",
+        "form": "dumu",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (child; son) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Kinship terminology should be interpreted in context."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   },
   {
     "id": "U+12337",
     "unicode": "𒌷",
-    "name": "URU",
-    "readings": ["uru"],
-    "language": "Sumerian",
-    "glosses": ["city", "town"],
-    "note": "Commonly associated with urban settlements.",
-    "record_status": "provisional; requires lexical verification",
-    "source_note": "Unicode identity is a lookup reference; lexical values require specialist verification."
+    "names": {
+      "unicode": "CUNEIFORM SIGN URU",
+      "conventional": [
+        "URU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "U+12337-1",
+        "form": "uru",
+        "language": "Sumerian",
+        "type": "unclassified",
+        "meanings": [],
+        "source_ids": [],
+        "status": "provisional",
+        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+      }
+    ],
+    "functions": [],
+    "attestations": [],
+    "verification": {
+      "status": "provisional",
+      "notes": [
+        "Starter glosses from the previous dataset (city; town) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
+        "Commonly associated with urban settlements."
+      ]
+    },
+    "source_ids": [
+      "U1"
+    ]
   }
 ]
