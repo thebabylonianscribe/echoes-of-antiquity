@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const baseUrl = (window.SITE_BASEURL || "").replace(/\\/$/, "");
+  const baseUrl = (window.SITE_BASEURL || "").replace(/\/$/, "");
   const data = { signs: [], words: [], sources: [] };
 
   function escapeHtml(value) {

@@ -90,5 +90,4 @@ permalink: /experience/
   <a class="text-link" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">Discover why clay tablets mattered →</a>
 </section>
 
-<script src="{{ '/assets/js/cuneiform-learning.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/ancient-message.js' | relative_url }}" defer></script>
