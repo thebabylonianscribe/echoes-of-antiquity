@@ -1,147 +1,308 @@
-
 [
   {
     "lemma": "an",
     "normalized": "an",
-    "readings": ["an"],
-    "glosses": ["heaven", "sky"],
-    "sign_ids": ["U+1202D"],
-    "note": "Introductory gloss only; grammatical and semantic function depends on context."
+    "readings": [
+      "an"
+    ],
+    "glosses": [
+      "heaven",
+      "sky"
+    ],
+    "sign_ids": [
+      "U+1202D"
+    ],
+    "note": "Introductory gloss only; grammatical and semantic function depends on context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "dingir",
     "normalized": "dingir",
-    "readings": ["dingir"],
-    "glosses": ["god", "deity"],
-    "sign_ids": ["U+1202D"],
-    "note": "Can also function as a divine determinative; it is not always pronounced as an independent word."
+    "readings": [
+      "dingir"
+    ],
+    "glosses": [
+      "god",
+      "deity"
+    ],
+    "sign_ids": [
+      "U+1202D"
+    ],
+    "note": "Can also function as a divine determinative; it is not always pronounced as an independent word.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "ki",
     "normalized": "ki",
-    "readings": ["ki"],
-    "glosses": ["place", "earth", "ground"],
-    "sign_ids": ["U+121A0"],
-    "note": "Meanings and grammatical uses depend on the construction."
+    "readings": [
+      "ki"
+    ],
+    "glosses": [
+      "place",
+      "earth",
+      "ground"
+    ],
+    "sign_ids": [
+      "U+121A0"
+    ],
+    "note": "Meanings and grammatical uses depend on the construction.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "lugal",
     "normalized": "lugal",
-    "readings": ["lugal"],
-    "glosses": ["king", "ruler"],
-    "sign_ids": ["U+12217"],
-    "note": "A conventional introductory gloss; usage varies historically."
+    "readings": [
+      "lugal"
+    ],
+    "glosses": [
+      "king",
+      "ruler"
+    ],
+    "sign_ids": [
+      "U+12217"
+    ],
+    "note": "A conventional introductory gloss; usage varies historically.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "a",
     "normalized": "a",
-    "readings": ["a"],
-    "glosses": ["water"],
-    "sign_ids": ["U+12000"],
-    "note": "Introductory gloss; lexical and grammatical uses require context."
+    "readings": [
+      "a"
+    ],
+    "glosses": [
+      "water"
+    ],
+    "sign_ids": [
+      "U+12000"
+    ],
+    "note": "Introductory gloss; lexical and grammatical uses require context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "e2",
     "normalized": "e2",
-    "readings": ["e2", "é"],
-    "glosses": ["house", "temple"],
-    "sign_ids": ["U+1208D"],
-    "note": "Introductory gloss; readings and contextual uses require verification."
+    "readings": [
+      "e2",
+      "é"
+    ],
+    "glosses": [
+      "house",
+      "temple"
+    ],
+    "sign_ids": [
+      "U+1208D"
+    ],
+    "note": "Introductory gloss; readings and contextual uses require verification.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "en",
     "normalized": "en",
-    "readings": ["en"],
-    "glosses": ["lord", "master"],
-    "sign_ids": ["U+12097"],
-    "note": "Introductory gloss; lexical and historical uses require context."
+    "readings": [
+      "en"
+    ],
+    "glosses": [
+      "lord",
+      "master"
+    ],
+    "sign_ids": [
+      "U+12097"
+    ],
+    "note": "Introductory gloss; lexical and historical uses require context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "sal",
     "normalized": "sal",
-    "readings": ["sal"],
-    "glosses": ["woman", "female"],
-    "sign_ids": ["U+122A9"],
-    "note": "Introductory gloss; grammatical and lexical uses depend on context."
+    "readings": [
+      "sal"
+    ],
+    "glosses": [
+      "woman",
+      "female"
+    ],
+    "sign_ids": [
+      "U+122A9"
+    ],
+    "note": "Introductory gloss; grammatical and lexical uses depend on context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "ud",
     "normalized": "ud",
-    "readings": ["ud"],
-    "glosses": ["day", "sun"],
-    "sign_ids": ["U+12313"],
-    "note": "Introductory gloss; meanings and uses depend on the construction."
+    "readings": [
+      "ud"
+    ],
+    "glosses": [
+      "day",
+      "sun"
+    ],
+    "sign_ids": [
+      "U+12313"
+    ],
+    "note": "Introductory gloss; meanings and uses depend on the construction.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "ama",
     "normalized": "ama",
-    "readings": ["ama"],
-    "glosses": ["mother"],
-    "sign_ids": ["U+120BC"],
-    "note": "Introductory gloss; usage depends on textual context."
+    "readings": [
+      "ama"
+    ],
+    "glosses": [
+      "mother"
+    ],
+    "sign_ids": [
+      "U+120BC"
+    ],
+    "note": "Introductory gloss; usage depends on textual context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "ĝeš",
     "normalized": "gesh",
-    "readings": ["ĝeš", "giš"],
-    "glosses": ["tree", "wood"],
-    "sign_ids": ["U+12111"],
-    "note": "May also function as a determinative."
+    "readings": [
+      "ĝeš",
+      "giš"
+    ],
+    "glosses": [
+      "tree",
+      "wood"
+    ],
+    "sign_ids": [
+      "U+12111"
+    ],
+    "note": "May also function as a determinative.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "kur",
     "normalized": "kur",
-    "readings": ["kur"],
-    "glosses": ["mountain", "foreign land"],
-    "sign_ids": ["U+121B3"],
-    "note": "Meanings vary with context and textual period."
+    "readings": [
+      "kur"
+    ],
+    "glosses": [
+      "mountain",
+      "foreign land"
+    ],
+    "sign_ids": [
+      "U+121B3"
+    ],
+    "note": "Meanings vary with context and textual period.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "mu",
     "normalized": "mu",
-    "readings": ["mu"],
-    "glosses": ["name", "year"],
-    "sign_ids": ["U+1222C"],
-    "note": "A sign with multiple lexical and grammatical uses."
+    "readings": [
+      "mu"
+    ],
+    "glosses": [
+      "name",
+      "year"
+    ],
+    "sign_ids": [
+      "U+1222C"
+    ],
+    "note": "A sign with multiple lexical and grammatical uses.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "nu",
     "normalized": "nu",
-    "readings": ["nu"],
-    "glosses": ["not", "no"],
-    "sign_ids": ["U+12261"],
-    "note": "Negative element; grammatical function depends on context."
+    "readings": [
+      "nu"
+    ],
+    "glosses": [
+      "not",
+      "no"
+    ],
+    "sign_ids": [
+      "U+12261"
+    ],
+    "note": "Negative element; grammatical function depends on context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "še",
     "normalized": "she",
-    "readings": ["še"],
-    "glosses": ["barley", "grain"],
-    "sign_ids": ["U+122BA"],
-    "note": "A common agricultural term in Mesopotamian texts."
+    "readings": [
+      "še"
+    ],
+    "glosses": [
+      "barley",
+      "grain"
+    ],
+    "sign_ids": [
+      "U+122BA"
+    ],
+    "note": "A common agricultural term in Mesopotamian texts.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "šu",
     "normalized": "shu",
-    "readings": ["šu"],
-    "glosses": ["hand"],
-    "sign_ids": ["U+122D7"],
-    "note": "Also appears in expressions with broader meanings."
+    "readings": [
+      "šu"
+    ],
+    "glosses": [
+      "hand"
+    ],
+    "sign_ids": [
+      "U+122D7"
+    ],
+    "note": "Also appears in expressions with broader meanings.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "dumu",
     "normalized": "dumu",
-    "readings": ["dumu"],
-    "glosses": ["child", "son"],
-    "sign_ids": ["U+12309"],
-    "note": "Kinship terminology should be interpreted in context."
+    "readings": [
+      "dumu"
+    ],
+    "glosses": [
+      "child",
+      "son"
+    ],
+    "sign_ids": [
+      "U+12309"
+    ],
+    "note": "Kinship terminology should be interpreted in context.",
+    "source_ids": [],
+    "record_status": "provisional"
   },
   {
     "lemma": "uru",
     "normalized": "uru",
-    "readings": ["uru"],
-    "glosses": ["city", "town"],
-    "sign_ids": ["U+12337"],
-    "note": "Commonly associated with urban settlements."
+    "readings": [
+      "uru"
+    ],
+    "glosses": [
+      "city",
+      "town"
+    ],
+    "sign_ids": [
+      "U+12337"
+    ],
+    "note": "Commonly associated with urban settlements.",
+    "source_ids": [],
+    "record_status": "provisional"
   }
 ]
