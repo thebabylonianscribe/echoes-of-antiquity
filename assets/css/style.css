@@ -1576,3 +1576,231 @@ button.progress-reset:hover {
 .ur-challenge { padding: clamp(1.25rem, 4vw, 2.25rem); border: 1px solid rgba(36,37,31,.2); background: #fffdfa; }
 .ur-challenge[hidden], #ur-result[hidden] { display: none; }
 @media (max-width: 680px) { .ur-feature-grid { grid-template-columns: 1fr; } }
+
+
+/* =========================================
+   CUNEIFORM EXPLORER — RESEARCH RESULTS
+   ========================================= */
+
+.result-card {
+  display: grid;
+  grid-template-columns: 105px minmax(0, 1fr);
+  gap: 28px;
+  margin: 32px 0 65px;
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.result-glyph {
+  position: sticky;
+  top: 25px;
+  align-self: start;
+  color: var(--terra);
+  font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
+  font-size: 76px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.result-content {
+  min-width: 0;
+}
+
+.result-title {
+  margin: 0 0 5px;
+  font: 500 clamp(29px, 4vw, 38px)/1.2 var(--serif);
+}
+
+.result-gloss {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font: 18px/1.5 var(--serif);
+}
+
+.result-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 12px;
+  margin: 0 0 32px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+/* RESEARCH SECTIONS */
+
+.research-details {
+  border-top: 1px solid var(--line);
+}
+
+.research-section {
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.research-section h3 {
+  margin: 0 0 17px;
+  color: var(--terra);
+  font: 700 10px/1.4 var(--sans);
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+.research-section ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.research-section li {
+  margin: 0;
+  padding: 0;
+}
+
+.research-entry {
+  padding: 0 0 17px;
+  margin: 0 0 17px;
+  border-bottom: 1px solid rgba(217, 211, 199, .65);
+}
+
+.research-entry:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+.research-entry strong {
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--ink);
+  font: 600 16px/1.5 var(--serif);
+}
+
+.research-entry p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* READING CLASSIFICATION */
+
+.research-type {
+  display: inline-block;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  color: var(--olive);
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .055em;
+  vertical-align: middle;
+}
+
+.research-entry .research-note {
+  margin-top: 9px;
+  padding-left: 12px;
+  border-left: 2px solid var(--terra);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ACADEMIC SOURCES */
+
+.research-section:last-of-type ul {
+  padding-left: 17px;
+  list-style: disc;
+}
+
+.research-section:last-of-type li {
+  margin: 7px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.research-unicode {
+  padding-top: 17px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+/* EMPTY SEARCH STATE */
+
+.empty-state {
+  max-width: 600px;
+  margin: 35px 0;
+  padding: 22px;
+  border-left: 3px solid var(--terra);
+  background: rgba(140, 87, 60, .045);
+  color: var(--muted);
+  font: 16px/1.7 var(--serif);
+}
+
+/* TABLET */
+
+@media (max-width: 760px) {
+  .result-card {
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 17px;
+    margin-top: 24px;
+    padding: 25px 0;
+  }
+
+  .result-glyph {
+    position: static;
+    font-size: 58px;
+  }
+
+  .result-title {
+    font-size: 29px;
+  }
+
+  .result-gloss {
+    font-size: 16px;
+  }
+
+  .result-meta-line {
+    margin-bottom: 24px;
+    font-size: 9px;
+  }
+
+  .research-section {
+    padding: 20px 0;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .result-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .result-glyph {
+    justify-self: start;
+    font-size: 62px;
+    text-align: left;
+  }
+
+  .result-title {
+    font-size: 27px;
+  }
+
+  .research-entry strong {
+    font-size: 15px;
+  }
+
+  .research-entry p {
+    font-size: 12px;
+  }
+
+  .research-type {
+    margin-top: 4px;
+  }
+}
