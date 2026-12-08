@@ -1593,8 +1593,7 @@ button.progress-reset:hover {
 }
 
 .result-glyph {
-  position: sticky;
-  top: 25px;
+  position: static;
   align-self: start;
   color: var(--terra);
   font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
