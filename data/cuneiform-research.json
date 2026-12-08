@@ -1,0 +1,527 @@
+{
+  "dataset": "echoes-of-antiquity-cuneiform-research",
+  "schema_version": "1.0",
+  "language": "Sumerian",
+  "description": "Structured research records for four cuneiform signs, based on the critical audit supplied by the user. Source claims not independently rechecked in this session are marked accordingly.",
+  "records": [
+    {
+      "sign_id": "U+12217",
+      "sign": "𒈗",
+      "name": "LUGAL",
+      "unicode": {
+        "code_point": "U+12217",
+        "unicode_name": "CUNEIFORM SIGN LUGAL"
+      },
+      "readings": [
+        {
+          "form": "lugal",
+          "language": "Sumerian",
+          "type": "logographic",
+          "gloss": [
+            "king",
+            "sovereign",
+            "lord",
+            "master",
+            "owner"
+          ],
+          "sources": [
+            "Halloran 2006, p. 163"
+          ]
+        },
+        {
+          "form": "šar₃",
+          "language": "Sumerian context",
+          "type": "logographic_adjectival",
+          "gloss": [
+            "royal",
+            "of royal quality"
+          ],
+          "example": "tug₂ guz-za-su₃-a-sar₃",
+          "sources": [
+            "Halloran 2006, p. 209"
+          ],
+          "note": "Reported by Halloran as sar₃ [LUGAL]. Keep distinct from Akkadian šarru(m). The historical derivation/borrowing relationship requires separate confirmation."
+        },
+        {
+          "form": "/lugal/",
+          "language": "Sumerian",
+          "type": "phonetic_transliteration",
+          "sources": [
+            "Thomsen 1984, p. 175, §176"
+          ]
+        }
+      ],
+      "meanings": [
+        {
+          "lemma": "lugal",
+          "language": "Sumerian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "king",
+            "master",
+            "owner"
+          ],
+          "etymology": "Traditionally analyzed as lu₂ ('man/person') + gal ('big/great').",
+          "sources": [
+            "Halloran 2006, p. 163"
+          ]
+        },
+        {
+          "lemma": "šar₃",
+          "language": "Sumerian context",
+          "part_of_speech": "adjectival",
+          "gloss": [
+            "royal",
+            "best/royal quality of cloth"
+          ],
+          "sources": [
+            "Halloran 2006, p. 209"
+          ]
+        },
+        {
+          "lemma": "šarru(m)",
+          "language": "Akkadian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "king"
+          ],
+          "relationship": "Akkadian lexical equivalent, not a Sumerian reading of LUGAL.",
+          "sources": []
+        }
+      ],
+      "functions": [
+        {
+          "type": "logogram",
+          "description": "Writes the Sumerian noun lugal ('king/lord')."
+        },
+        {
+          "type": "adjectival_logographic_use",
+          "description": "Reported use for šar₃ ('royal') in qualifying expressions."
+        }
+      ],
+      "attestations": [
+        {
+          "form": "lugal-a-ni-ir",
+          "translation": "for his king",
+          "source": "Thomsen 1984, p. 175, §176"
+        },
+        {
+          "form": "tug₂ guz-za-su₃-a-sar₃",
+          "translation": "guz-za cloth of royal quality",
+          "source": "Halloran 2006, p. 209"
+        }
+      ],
+      "verification_notes": [
+        "The supplied audit identifies ORACC OSL o0000099 as AN (U+1202D), not LUGAL. Do not assign that ID to this record.",
+        "The correct ORACC OSL identifier for LUGAL remains unverified.",
+        "Do not state as established that šar₃ is borrowed from Akkadian without further evidence."
+      ],
+      "record_status": "partially_verified"
+    },
+    {
+      "sign_id": "U+12337",
+      "sign": "𒌷",
+      "name": "URU",
+      "unicode": {
+        "code_point": "U+12337",
+        "unicode_name": "CUNEIFORM SIGN URU"
+      },
+      "readings": [
+        {
+          "form": "uru",
+          "language": "Sumerian",
+          "type": "logographic",
+          "gloss": [
+            "city",
+            "town",
+            "village",
+            "district"
+          ],
+          "sources": [
+            "Halloran 2006, p. 303"
+          ]
+        },
+        {
+          "form": "iri",
+          "language": "Sumerian",
+          "type": "lexical/dialectal_variant",
+          "gloss": [
+            "city",
+            "town",
+            "village",
+            "district"
+          ],
+          "sources": [
+            "Halloran 2006, p. 303"
+          ]
+        },
+        {
+          "form": "eri",
+          "language": "Sumerian",
+          "type": "lexical/dialectal_variant",
+          "gloss": [
+            "city",
+            "town",
+            "village",
+            "district"
+          ],
+          "sources": [
+            "Halloran 2006, p. 303"
+          ]
+        },
+        {
+          "form": "ri₂",
+          "language": "Sumerian",
+          "type": "variant_reported_in_lexicon",
+          "gloss": [
+            "city",
+            "town",
+            "village",
+            "district"
+          ],
+          "sources": [
+            "Halloran 2006, p. 303"
+          ],
+          "note": "Precise assignment to the URU sign should be checked against a sign list."
+        }
+      ],
+      "meanings": [
+        {
+          "lemma": "uru",
+          "language": "Sumerian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "city",
+            "town",
+            "village",
+            "district"
+          ],
+          "sources": [
+            "Halloran 2006, p. 303"
+          ]
+        },
+        {
+          "lemma": "ālu(m)",
+          "language": "Akkadian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "city"
+          ],
+          "relationship": "Akkadian lexical equivalent, not a Sumerian reading of URU.",
+          "sources": []
+        }
+      ],
+      "functions": [
+        {
+          "type": "logogram",
+          "description": "Writes the Sumerian city-word uru."
+        },
+        {
+          "type": "locative_context",
+          "description": "In uru-a, uru is the noun and -a is the locative postposition; -a is not part of the lexical meaning of URU.",
+          "source": "Thomsen 1984, §182"
+        }
+      ],
+      "attestations": [
+        {
+          "form": "uru-a",
+          "translation": "in the city",
+          "grammatical_note": "Locative -a follows the noun uru.",
+          "source": "Thomsen 1984, §182"
+        },
+        {
+          "form": "dumu-uru(-k)",
+          "translation": "citizen; literally 'child/son of the city' (as reported in the supplied audit)",
+          "source": null,
+          "note": "Needs a dedicated lexical citation before being treated as a verified example."
+        }
+      ],
+      "verification_notes": [
+        "uru₄ and uru₁₁ ('to till, sow, plant, cultivate') are assigned in the supplied audit to APIN (U+12033), not URU (U+12337); they are excluded here.",
+        "Halloran's reported entry also includes uru₅ and iri₁₁; their exact sign assignment is not promoted here without sign-list confirmation."
+      ],
+      "record_status": "partially_verified"
+    },
+    {
+      "sign_id": "U+122BA",
+      "sign": "𒊺",
+      "name": "ŠE",
+      "unicode": {
+        "code_point": "U+122BA",
+        "unicode_name": "CUNEIFORM SIGN SHE"
+      },
+      "readings": [
+        {
+          "form": "še",
+          "language": "Sumerian",
+          "type": "logographic",
+          "gloss": [
+            "barley",
+            "grain",
+            "cereal"
+          ],
+          "sources": [
+            "Halloran 2006, še/se entry"
+          ]
+        },
+        {
+          "form": "/še/",
+          "language": "Sumerian",
+          "type": "phonetic_syllabic",
+          "sources": [
+            "Halloran 2006, še/se entry"
+          ]
+        }
+      ],
+      "meanings": [
+        {
+          "lemma": "še",
+          "language": "Sumerian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "barley",
+            "grain",
+            "cereal"
+          ],
+          "sources": [
+            "Halloran 2006, še/se entry"
+          ]
+        },
+        {
+          "lemma": "uṭṭatu(m)",
+          "language": "Akkadian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "barley"
+          ],
+          "relationship": "Akkadian lexical equivalent, not a Sumerian reading of ŠE.",
+          "sources": []
+        },
+        {
+          "lemma": "še'u",
+          "language": "Akkadian (reported form)",
+          "part_of_speech": "noun",
+          "gloss": [
+            "barley"
+          ],
+          "relationship": "Akkadian equivalent reported in the supplied audit; exact form/source require confirmation.",
+          "sources": []
+        }
+      ],
+      "functions": [
+        {
+          "type": "logogram",
+          "description": "Writes the Sumerian noun še ('barley/grain')."
+        },
+        {
+          "type": "administrative_commodity_notation",
+          "description": "Occurs in administrative accounting entries for grain, with quantities and capacity units such as gur.",
+          "source": "CDLI P215173"
+        }
+      ],
+      "attestations": [
+        {
+          "artifact_id": "CDLI P215173",
+          "museum_number": "Louvre AO 08960",
+          "publication": "MAD 4, 011",
+          "side": "reverse",
+          "line": 4,
+          "transliteration": "1(gesz₂@c) 4(u@c) sze gur sag-gal₂",
+          "translation": "100 gur of barley of the sag-gal₂ measure (provisional)",
+          "source": "CDLI P215173",
+          "note": "Transcription and interpretation reproduced from the supplied audit; recheck against the live CDLI record/edition before publication."
+        },
+        {
+          "artifact_id": "CDLI P215173",
+          "museum_number": "Louvre AO 08960",
+          "publication": "MAD 4, 011",
+          "side": "reverse",
+          "line": 7,
+          "transliteration": "2(u@c) sze gur sag-gal₂",
+          "translation": "20 gur of barley of the sag-gal₂ measure (provisional)",
+          "source": "CDLI P215173",
+          "note": "Transcription and interpretation reproduced from the supplied audit; recheck against the live CDLI record/edition before publication."
+        }
+      ],
+      "metrology": [
+        {
+          "unit": "še",
+          "relationship": "1/180 gin₂",
+          "measure_type": "reported metrological/accounting equivalence",
+          "approximate_mass_grams": 0.0463,
+          "source": "Halloran 2006, še/se entry",
+          "note": "Keep distinct from the separately reported barleycorn length measure and from volume measures. Do not use as a universal conversion without checking the original metrological context."
+        }
+      ],
+      "verification_notes": [
+        "The supplied audit gives inconsistent page references for Halloran's še entry (p. 207 and p. 242); this record cites the entry rather than silently choosing one page.",
+        "The 1/180 gin₂ equivalence is retained as reported, but its metrological category and conversion context need source-level confirmation."
+      ],
+      "record_status": "partially_verified"
+    },
+    {
+      "sign_id": "U+12000",
+      "sign": "𒀀",
+      "name": "A",
+      "unicode": {
+        "code_point": "U+12000",
+        "unicode_name": "CUNEIFORM SIGN A"
+      },
+      "readings": [
+        {
+          "form": "a",
+          "language": "Sumerian",
+          "type": "logographic_lexical_value",
+          "gloss": [
+            "water",
+            "watercourse",
+            "canal",
+            "seminal fluid",
+            "offspring",
+            "tears",
+            "flood"
+          ],
+          "sources": [
+            "Halloran 2006, p. 4"
+          ]
+        },
+        {
+          "form": "duru₅",
+          "language": "Sumerian context",
+          "type": "logographic_adjectival_value",
+          "gloss": [
+            "irrigated",
+            "moist",
+            "fresh",
+            "supple"
+          ],
+          "sources": [
+            "Halloran 2006, p. 59"
+          ]
+        },
+        {
+          "form": "dur₅",
+          "language": "Sumerian context",
+          "type": "variant_form",
+          "gloss": [
+            "irrigated",
+            "moist",
+            "fresh",
+            "supple"
+          ],
+          "sources": [
+            "Halloran 2006, p. 59"
+          ]
+        },
+        {
+          "form": "/a/",
+          "language": "Sumerian",
+          "type": "phonetic_syllabic",
+          "sources": [
+            "Halloran 2006, pp. 7–8"
+          ]
+        }
+      ],
+      "meanings": [
+        {
+          "lemma": "a",
+          "language": "Sumerian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "water",
+            "watercourse",
+            "canal",
+            "seminal fluid",
+            "offspring",
+            "father",
+            "tears",
+            "flood"
+          ],
+          "sources": [
+            "Halloran 2006, p. 4"
+          ]
+        },
+        {
+          "lemma": "duru₅/dur₅",
+          "language": "Sumerian",
+          "part_of_speech": "adjective",
+          "gloss": [
+            "irrigated",
+            "moist",
+            "fresh",
+            "supple",
+            "soil-quality descriptor"
+          ],
+          "sources": [
+            "Halloran 2006, p. 59"
+          ]
+        },
+        {
+          "lemma": "mû",
+          "language": "Akkadian",
+          "part_of_speech": "noun",
+          "gloss": [
+            "water"
+          ],
+          "relationship": "Akkadian lexical equivalent, not a Sumerian reading of A.",
+          "sources": []
+        }
+      ],
+      "functions": [
+        {
+          "type": "logogram",
+          "description": "Writes the Sumerian lexical item a ('water' and related senses)."
+        },
+        {
+          "type": "phonetic_spelling_of_grammatical_morpheme",
+          "morpheme": "-a",
+          "description": "Subordinating/nominalizing suffix written with A for its phonetic value /a/; its grammatical function is not derived from the lexical meaning 'water'.",
+          "source": "Halloran 2006, pp. 7–8"
+        },
+        {
+          "type": "phonetic_spelling_of_grammatical_morpheme",
+          "morpheme": "-a",
+          "description": "Locative postposition ('in/on/where') written with A for /a/; it is a grammatical morpheme, not the noun 'water'.",
+          "source": "Halloran 2006, pp. 7–8; Thomsen 1984, §182"
+        },
+        {
+          "type": "phonetic_spelling_of_grammatical_morpheme",
+          "morpheme": "a-",
+          "description": "Verbal conjugation prefix reported by Halloran; keep distinct from the lexical noun a. The precise grammatical characterization should be checked against a specialist grammar.",
+          "source": "Halloran 2006, pp. 7–8"
+        },
+        {
+          "type": "adjectival_logographic_use",
+          "description": "A is reported as the sign used for duru₅/dur₅ ('moist/irrigated').",
+          "source": "Halloran 2006, p. 59"
+        }
+      ],
+      "attestations": [
+        {
+          "form": "lugal e₂ in-du₃-a-ra mu-na-an-sum-mu-uš",
+          "translation": "they have given it to the king who has built the house",
+          "grammatical_note": "The -a in in-du₃-a is treated in the supplied audit as a relative/subordinating marker written phonetically with A.",
+          "source": "Thomsen 1984, p. 241, §483"
+        },
+        {
+          "form": "uru-a",
+          "translation": "in the city",
+          "grammatical_note": "Locative postposition -a written phonetically with A.",
+          "source": "Thomsen 1984, p. 176, §182"
+        }
+      ],
+      "verification_notes": [
+        "The lexical noun a, adjectival/logographic duru₅/dur₅, and grammatical morphemes written /a/ are separate data categories.",
+        "The precise scope and function of the prefix a- should be checked against a specialist grammar before being presented as a universal rule."
+      ],
+      "record_status": "partially_verified"
+    }
+  ],
+  "global_notes": [
+    "This JSON structures the user's supplied audit; the cited pages and online records have not been independently rechecked in this file-generation step.",
+    "All records are marked partially_verified pending direct source and sign-list verification.",
+    "Akkadian lexical equivalents are kept separate from Sumerian sign readings.",
+    "Grammatical morphemes written with a sign's phonetic value are stored under functions, not as lexical meanings of the sign.",
+    "No unverified ORACC OSL identifier is assigned to any of the four records."
+  ]
+}
