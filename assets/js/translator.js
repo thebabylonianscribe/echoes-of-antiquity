@@ -46,10 +46,14 @@
     }[c]));
   }
 
+  function humanize(value) {
+    return String(value || '')
+      .replace(/_/g, ' ')
+      .replace(/\b\w/g, letter => letter.toUpperCase());
+  }
+
   function list(items, formatter) {
-    if (!Array.isArray(items) || !items.length) {
-      return '';
-    }
+    if (!Array.isArray(items) || !items.length) return '';
 
     return `<ul>${items.map(item =>
       `<li>${formatter(item)}</li>`
@@ -67,6 +71,22 @@
     `;
   }
 
+  function readingType(type) {
+    const labels = {
+      logographic: 'Logographic value',
+      logographic_adjectival: 'Adjectival logographic use',
+      logographic_lexical_value: 'Lexical logographic value',
+      logographic_adjectival_value: 'Adjectival logographic value',
+      phonetic_transliteration: 'Phonetic transliteration',
+      phonetic_syllabic: 'Phonetic syllabic value',
+      lexical_dialectal_variant: 'Lexical / dialectal variant',
+      variant_reported_in_lexicon: 'Reported lexical variant',
+      variant_form: 'Variant form'
+    };
+
+    return labels[type] || humanize(type);
+  }
+
   function renderResearch(sign) {
     const record = research[sign.id];
 
@@ -78,72 +98,152 @@
       `;
     }
 
+    // READINGS
+
     const readings = list(record.readings, item => `
-      <strong>${escapeHtml(item.form)}</strong>
-      <span class="research-type">
-        ${escapeHtml(item.type || '')}
-      </span>
-      ${item.gloss?.length
-        ? `<span> — ${escapeHtml(item.gloss.join(', '))}</span>`
-        : ''}
+      <div class="research-entry">
+        <strong>${escapeHtml(item.form)}</strong>
+
+        <span class="research-type">
+          ${escapeHtml(readingType(item.type))}
+        </span>
+
+        ${item.gloss?.length
+          ? `<p>${escapeHtml(item.gloss.join(', '))}</p>`
+          : ''}
+
+        ${item.note
+          ? `<p class="research-note">${escapeHtml(item.note)}</p>`
+          : ''}
+      </div>
     `);
+
+    // MEANINGS
 
     const meanings = list(record.meanings, item => `
-      <strong>${escapeHtml(item.lemma)}</strong>
-      <span class="research-type">
-        ${escapeHtml(item.part_of_speech || '')}
-      </span>
-      ${item.gloss?.length
-        ? `<span> — ${escapeHtml(item.gloss.join(', '))}</span>`
-        : ''}
-      ${item.relationship
-        ? `<p>${escapeHtml(item.relationship)}</p>`
-        : ''}
+      <div class="research-entry">
+        <strong>${escapeHtml(item.lemma)}</strong>
+
+        <span class="research-type">
+          ${escapeHtml(humanize(item.part_of_speech))}
+        </span>
+
+        ${item.gloss?.length
+          ? `<p>${escapeHtml(item.gloss.join(', '))}</p>`
+          : ''}
+
+        ${item.relationship
+          ? `<p class="research-note">${escapeHtml(item.relationship)}</p>`
+          : ''}
+
+        ${item.etymology
+          ? `<p class="research-note">${escapeHtml(item.etymology)}</p>`
+          : ''}
+      </div>
     `);
 
+    // FUNCTIONS
+
     const functions = list(record.functions, item => `
-      <strong>${escapeHtml(
-        item.morpheme || item.type || 'Function'
-      )}</strong>
-      <p>${escapeHtml(item.description || '')}</p>
+      <div class="research-entry">
+        <strong>
+          ${escapeHtml(item.morpheme || humanize(item.type))}
+        </strong>
+
+        <p>${escapeHtml(item.description || '')}</p>
+      </div>
     `);
+
+    // ATTESTATIONS
+
+    const attestations = list(record.attestations, item => `
+      <div class="research-entry">
+        <strong>
+          ${escapeHtml(item.form || item.transliteration || '')}
+        </strong>
+
+        ${item.translation
+          ? `<p>${escapeHtml(item.translation)}</p>`
+          : ''}
+
+        ${item.grammatical_note
+          ? `<p class="research-note">${escapeHtml(item.grammatical_note)}</p>`
+          : ''}
+
+        ${item.note
+          ? `<p class="research-note">${escapeHtml(item.note)}</p>`
+          : ''}
+
+        ${item.artifact_id
+          ? `<p class="research-type">${escapeHtml(item.artifact_id)}</p>`
+          : ''}
+
+        ${item.line
+          ? `<p class="research-type">Line ${escapeHtml(item.line)}</p>`
+          : ''}
+      </div>
+    `);
+
+    // METROLOGY
+
+    const metrology = list(record.metrology, item => `
+      <div class="research-entry">
+        <strong>${escapeHtml(item.unit)}</strong>
+
+        <p>
+          Reported equivalence:
+          ${escapeHtml(item.relationship)}
+        </p>
+
+        ${item.approximate_mass_grams != null
+          ? `<p>Approximate mass: ${escapeHtml(item.approximate_mass_grams)} g</p>`
+          : ''}
+
+        ${item.measure_type
+          ? `<p class="research-type">${escapeHtml(humanize(item.measure_type))}</p>`
+          : ''}
+
+        ${item.note
+          ? `<p class="research-note">${escapeHtml(item.note)}</p>`
+          : ''}
+      </div>
+    `);
+
+    // ACADEMIC NOTES
 
     const notes = list(
       record.verification_notes,
       item => escapeHtml(item)
     );
 
-    const attestations = list(record.attestations, item => `
-      <strong>${escapeHtml(
-        item.form || item.transliteration || ''
-      )}</strong>
-      ${item.translation
-        ? `<p>${escapeHtml(item.translation)}</p>`
-        : ''}
-      ${item.grammatical_note
-        ? `<p>${escapeHtml(item.grammatical_note)}</p>`
-        : ''}
-    `);
+    // SOURCES: collect references from every relevant section.
 
     const sourceSet = new Set();
 
-    [
-      ...(record.readings || []),
-      ...(record.meanings || []),
-      ...(record.functions || [])
-    ].forEach(item => {
-      (item.sources || []).forEach(source => sourceSet.add(source));
-      if (item.source) sourceSet.add(item.source);
-    });
+    function collectSources(items) {
+      if (!Array.isArray(items)) return;
 
-    (record.attestations || []).forEach(item => {
-      if (item.source) sourceSet.add(item.source);
-    });
+      items.forEach(item => {
+        (item.sources || []).forEach(source => {
+          if (source) sourceSet.add(source);
+        });
+
+        if (item.source) sourceSet.add(item.source);
+      });
+    }
+
+    collectSources(record.readings);
+    collectSources(record.meanings);
+    collectSources(record.functions);
+    collectSources(record.attestations);
+    collectSources(record.metrology);
 
     const sources = list(
       [...sourceSet],
       item => escapeHtml(item)
     );
+
+    const unicode = record.unicode || {};
 
     return `
       <div class="research-details">
@@ -156,13 +256,15 @@
 
         ${section('ATTESTATIONS', attestations)}
 
+        ${section('METROLOGY', metrology)}
+
         ${section('ACADEMIC NOTES', notes)}
 
         ${section('SOURCES', sources)}
 
         <div class="research-unicode">
-          ${escapeHtml(record.unicode.code_point)}
-          · ${escapeHtml(record.unicode.unicode_name)}
+          ${escapeHtml(unicode.code_point || record.sign_id)}
+          · ${escapeHtml(unicode.unicode_name || '')}
         </div>
 
       </div>
@@ -173,6 +275,7 @@
     const record = research[sign.id];
 
     const title = sign.name;
+
     const status = record?.record_status ||
       sign.record_status || 'provisional';
 
