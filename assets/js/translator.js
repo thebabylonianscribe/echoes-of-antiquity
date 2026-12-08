@@ -62,6 +62,7 @@
     </article>`;
   }
 
+  
   function render() {
     const rawQuery = input.value.trim();
     const query = normalize(rawQuery);
@@ -73,55 +74,55 @@
       return;
     }
 
-    let html = '';
+    const fieldsFor = sign => [
+      sign.name,
+      sign.id,
+      ...sign.readings,
+      ...sign.glosses
+    ].map(normalize).filter(Boolean);
+
+    let matchedSigns = [];
 
     if (mode === 'to-signs') {
-      const matches = words.filter(w =>
-        query && (
-          normalize(w.lemma).includes(query) ||
-          w.readings.some(r => normalize(r).includes(query)) ||
-          w.glosses.some(g => normalize(g).includes(query))
-        )
+      // First look for exact matches across the entire dataset.
+      matchedSigns = signs.filter(sign =>
+        fieldsFor(sign).includes(query)
       );
 
-      const ids = new Set(matches.flatMap(w => w.sign_ids));
-
-      const matchedSigns = signs.filter(s =>
-        ids.has(s.id) ||
-        (query && (
-          normalize(s.name).includes(query) ||
-          s.readings.some(r => normalize(r).includes(query)) ||
-          s.glosses.some(g => normalize(g).includes(query))
-        ))
-      );
-
-      html = matchedSigns.map(s => {
-        const word = matches.find(w => w.sign_ids.includes(s.id));
-        return signCard(s, word);
-      }).join('');
+      // Only if there are no exact matches, offer prefix matches.
+      if (matchedSigns.length === 0) {
+        matchedSigns = signs.filter(sign =>
+          fieldsFor(sign).some(value => value.startsWith(query))
+        );
+      }
     } else {
-      const matchedSigns = signs.filter(s => {
+      matchedSigns = signs.filter(sign => {
         const glyphMatch =
           glyphQuery &&
-          normalizeGlyph(s.unicode).includes(glyphQuery);
+          normalizeGlyph(sign.unicode) === glyphQuery;
 
-        const textMatch = query && (
-          normalize(s.name).includes(query) ||
-          s.readings.some(r => normalize(r).includes(query)) ||
-          s.glosses.some(g => normalize(g).includes(query))
-        );
+        const fields = fieldsFor(sign);
+        const exactMatch = fields.includes(query);
 
-        return glyphMatch || textMatch;
+        return glyphMatch || exactMatch;
       });
 
-      html = matchedSigns.map(s => signCard(s, null)).join('');
+      // Prefix fallback for text searches.
+      if (matchedSigns.length === 0 && query) {
+        matchedSigns = signs.filter(sign =>
+          fieldsFor(sign).some(value => value.startsWith(query))
+        );
+      }
     }
+
+    const html = matchedSigns
+      .map(sign => signCard(sign, null))
+      .join('');
 
     results.innerHTML = html ||
       '<p class="empty-state">No matching entry in the current dataset. Try AN, DINGIR, KI, LUGAL, URU, ŠE or A.</p>';
 
-    const total = (html.match(/result-card/g) || []).length;
-    count.textContent = `${total} ${total === 1 ? 'RESULT' : 'RESULTS'}`;
+    count.textContent = `${matchedSigns.length} ${matchedSigns.length === 1 ? 'RESULT' : 'RESULTS'}`;
   }
 
   function setMode(next) {
