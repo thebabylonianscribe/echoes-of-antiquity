@@ -11,10 +11,12 @@
   let mode = 'to-signs';
   let signs = [];
   let words = [];
+  let research = {};
 
   function normalize(value) {
     return String(value || '').toLowerCase().normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[\u0302]/g, '')
       .replace(/ĝ/g, 'g')
       .replace(/ŋ/g, 'ng')
       .replace(/š/g, 'sh')
@@ -35,7 +37,7 @@
   }
 
   function escapeHtml(value) {
-    return String(value).replace(/[&<>"']/g, c => ({
+    return String(value ?? '').replace(/[&<>"']/g, c => ({
       '&': '&amp;',
       '<': '&lt;',
       '>': '&gt;',
@@ -44,32 +46,182 @@
     }[c]));
   }
 
-  function signCard(sign, word) {
-    const title = word ? word.lemma : sign.name;
-    const reading = sign.readings.join(' · ');
-    const glosses = (word ? word.glosses : sign.glosses).join(' · ');
-    const note = word ? word.note : sign.note;
+  function list(items, formatter) {
+    if (!Array.isArray(items) || !items.length) {
+      return '';
+    }
 
-    return `<article class="result-card">
-      <div class="result-glyph" lang="sux">${escapeHtml(sign.unicode)}</div>
-      <div>
-        <h2 class="result-title">${escapeHtml(title)}</h2>
-        <div class="result-reading">${escapeHtml(reading)}</div>
-        <p class="result-gloss">${escapeHtml(glosses)}</p>
-        <p class="result-note">${escapeHtml(note)}</p>
-        <div class="result-meta-line">${escapeHtml(sign.id)} · ${escapeHtml(sign.language)} · ${escapeHtml(sign.record_status)}</div>
-      </div>
-    </article>`;
+    return `<ul>${items.map(item =>
+      `<li>${formatter(item)}</li>`
+    ).join('')}</ul>`;
   }
 
-  
+  function section(title, content) {
+    if (!content) return '';
+
+    return `
+      <section class="research-section">
+        <h3>${escapeHtml(title)}</h3>
+        ${content}
+      </section>
+    `;
+  }
+
+  function renderResearch(sign) {
+    const record = research[sign.id];
+
+    if (!record) {
+      return `
+        <p class="result-note">
+          No extended research record available.
+        </p>
+      `;
+    }
+
+    const readings = list(record.readings, item => `
+      <strong>${escapeHtml(item.form)}</strong>
+      <span class="research-type">
+        ${escapeHtml(item.type || '')}
+      </span>
+      ${item.gloss?.length
+        ? `<span> — ${escapeHtml(item.gloss.join(', '))}</span>`
+        : ''}
+    `);
+
+    const meanings = list(record.meanings, item => `
+      <strong>${escapeHtml(item.lemma)}</strong>
+      <span class="research-type">
+        ${escapeHtml(item.part_of_speech || '')}
+      </span>
+      ${item.gloss?.length
+        ? `<span> — ${escapeHtml(item.gloss.join(', '))}</span>`
+        : ''}
+      ${item.relationship
+        ? `<p>${escapeHtml(item.relationship)}</p>`
+        : ''}
+    `);
+
+    const functions = list(record.functions, item => `
+      <strong>${escapeHtml(
+        item.morpheme || item.type || 'Function'
+      )}</strong>
+      <p>${escapeHtml(item.description || '')}</p>
+    `);
+
+    const notes = list(
+      record.verification_notes,
+      item => escapeHtml(item)
+    );
+
+    const attestations = list(record.attestations, item => `
+      <strong>${escapeHtml(
+        item.form || item.transliteration || ''
+      )}</strong>
+      ${item.translation
+        ? `<p>${escapeHtml(item.translation)}</p>`
+        : ''}
+      ${item.grammatical_note
+        ? `<p>${escapeHtml(item.grammatical_note)}</p>`
+        : ''}
+    `);
+
+    const sourceSet = new Set();
+
+    [
+      ...(record.readings || []),
+      ...(record.meanings || []),
+      ...(record.functions || [])
+    ].forEach(item => {
+      (item.sources || []).forEach(source => sourceSet.add(source));
+      if (item.source) sourceSet.add(item.source);
+    });
+
+    (record.attestations || []).forEach(item => {
+      if (item.source) sourceSet.add(item.source);
+    });
+
+    const sources = list(
+      [...sourceSet],
+      item => escapeHtml(item)
+    );
+
+    return `
+      <div class="research-details">
+
+        ${section('READINGS', readings)}
+
+        ${section('MEANINGS', meanings)}
+
+        ${section('FUNCTIONS', functions)}
+
+        ${section('ATTESTATIONS', attestations)}
+
+        ${section('ACADEMIC NOTES', notes)}
+
+        ${section('SOURCES', sources)}
+
+        <div class="research-unicode">
+          ${escapeHtml(record.unicode.code_point)}
+          · ${escapeHtml(record.unicode.unicode_name)}
+        </div>
+
+      </div>
+    `;
+  }
+
+  function signCard(sign) {
+    const record = research[sign.id];
+
+    const title = sign.name;
+    const status = record?.record_status ||
+      sign.record_status || 'provisional';
+
+    const summary = record
+      ? (record.meanings || [])
+          .filter(item => item.language === 'Sumerian')
+          .flatMap(item => item.gloss || [])
+          .slice(0, 5)
+      : sign.glosses;
+
+    return `
+      <article class="result-card">
+
+        <div class="result-glyph" lang="sux">
+          ${escapeHtml(sign.unicode)}
+        </div>
+
+        <div class="result-content">
+
+          <h2 class="result-title">
+            ${escapeHtml(title)}
+          </h2>
+
+          <p class="result-gloss">
+            ${escapeHtml([...new Set(summary)].join(' · '))}
+          </p>
+
+          <div class="result-meta-line">
+            ${escapeHtml(sign.id)}
+            · ${escapeHtml(sign.language)}
+            · ${escapeHtml(status)}
+          </div>
+
+          ${renderResearch(sign)}
+
+        </div>
+      </article>
+    `;
+  }
+
   function render() {
     const rawQuery = input.value.trim();
     const query = normalize(rawQuery);
     const glyphQuery = normalizeGlyph(rawQuery);
 
     if (!rawQuery) {
-      results.innerHTML = '<p class="empty-state">Enter a sign, reading or word to begin.</p>';
+      results.innerHTML =
+        '<p class="empty-state">Enter a sign, reading or word to begin.</p>';
+
       count.textContent = '0 RESULTS';
       return;
     }
@@ -84,12 +236,10 @@
     let matchedSigns = [];
 
     if (mode === 'to-signs') {
-      // First look for exact matches across the entire dataset.
       matchedSigns = signs.filter(sign =>
         fieldsFor(sign).includes(query)
       );
 
-      // Only if there are no exact matches, offer prefix matches.
       if (matchedSigns.length === 0) {
         matchedSigns = signs.filter(sign =>
           fieldsFor(sign).some(value => value.startsWith(query))
@@ -107,7 +257,6 @@
         return glyphMatch || exactMatch;
       });
 
-      // Prefix fallback for text searches.
       if (matchedSigns.length === 0 && query) {
         matchedSigns = signs.filter(sign =>
           fieldsFor(sign).some(value => value.startsWith(query))
@@ -115,14 +264,12 @@
       }
     }
 
-    const html = matchedSigns
-      .map(sign => signCard(sign, null))
-      .join('');
+    results.innerHTML = matchedSigns.length
+      ? matchedSigns.map(sign => signCard(sign)).join('')
+      : '<p class="empty-state">No matching entry in the current dataset. Try AN, DINGIR, KI, LUGAL, URU, ŠE or A.</p>';
 
-    results.innerHTML = html ||
-      '<p class="empty-state">No matching entry in the current dataset. Try AN, DINGIR, KI, LUGAL, URU, ŠE or A.</p>';
-
-    count.textContent = `${matchedSigns.length} ${matchedSigns.length === 1 ? 'RESULT' : 'RESULTS'}`;
+    count.textContent =
+      `${matchedSigns.length} ${matchedSigns.length === 1 ? 'RESULT' : 'RESULTS'}`;
   }
 
   function setMode(next) {
@@ -135,20 +282,30 @@
     });
 
     if (mode === 'to-signs') {
-      label.textContent = 'Enter a Sumerian word or transliteration';
+      label.textContent =
+        'Enter a Sumerian word or transliteration';
+
       input.placeholder = 'e.g. dingir, lugal, uru, še';
-      hint.textContent = 'Search with academic or simplified transliteration; common spelling variants are matched.';
+
+      hint.textContent =
+        'Search with academic or simplified transliteration; common spelling variants are matched.';
     } else {
-      label.textContent = 'Enter a cuneiform sign, reading or sign name';
+      label.textContent =
+        'Enter a cuneiform sign, reading or sign name';
+
       input.placeholder = 'e.g. 𒀭, AN, DINGIR, LUGAL';
-      hint.textContent = 'Paste a Unicode cuneiform sign, or search by its conventional name or reading.';
+
+      hint.textContent =
+        'Paste a Unicode cuneiform sign, or search by its conventional name or reading.';
     }
 
     render();
   }
 
   tabs.forEach(tab =>
-    tab.addEventListener('click', () => setMode(tab.dataset.mode))
+    tab.addEventListener('click', () =>
+      setMode(tab.dataset.mode)
+    )
   );
 
   input.addEventListener('input', render);
@@ -174,32 +331,60 @@
       .then(r => {
         if (!r.ok) throw new Error('word data unavailable');
         return r.json();
+      }),
+
+    fetch(`${window.SITE_BASEURL || ''}/data/cuneiform-research.json`)
+      .then(r => {
+        if (!r.ok) throw new Error('research data unavailable');
+        return r.json();
       })
   ])
-    .then(([records, w]) => {
+    .then(([records, w, researchData]) => {
+
       signs = records.map(sign => ({
         ...sign,
+
         name: (sign.names?.conventional || []).join(' / ') ||
           sign.names?.unicode ||
           sign.id,
+
         readings: (sign.readings || []).map(item => item.form),
+
         glosses: [...new Set(
-          (sign.readings || []).flatMap(item => item.meanings || [])
+          (sign.readings || []).flatMap(item =>
+            item.meanings || []
+          )
         )],
+
         language: [...new Set(
           (sign.readings || [])
             .map(item => item.language)
             .filter(Boolean)
         )].join(' / ') || 'Sumerian',
+
         note: (sign.verification?.notes || []).join(' '),
+
         record_status: sign.verification?.status || 'provisional'
       }));
 
       words = w;
+
+      research = Object.fromEntries(
+        (researchData.records || []).map(record => [
+          record.sign_id,
+          record
+        ])
+      );
+
       render();
     })
-    .catch(() => {
+    .catch(error => {
+      console.error('Cuneiform Explorer data error:', error);
+
       count.textContent = 'DATA UNAVAILABLE';
-      results.innerHTML = '<p class="empty-state">The local dataset could not be loaded. Check the site base URL and that the JSON files are published.</p>';
+
+      results.innerHTML =
+        '<p class="empty-state">The local datasets could not be loaded. Check that all three JSON files are published and valid.</p>';
     });
+
 })();
