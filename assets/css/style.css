@@ -1818,26 +1818,25 @@ button.progress-reset:hover {
     margin-top: 4px;
   }
 }
+/* CUNEIFORM EXPLORER — RESPONSIVE EDITORIAL LAYOUT
+   Append this block to the END of assets/css/style.css.
+   It intentionally overrides only the Explorer result styles. */
 
-
-
-/* assets/css/style.css */
 #results {
   width: 100%;
   max-width: 100%;
   min-width: 0;
 }
 
-/* --- CARD PRINCIPAL --- */
 #results .result-card {
   display: grid;
-  grid-template-columns: minmax(80px, 104px) minmax(0, 1fr);
+  grid-template-columns: minmax(88px, 112px) minmax(0, 1fr);
   align-items: start;
-  gap: clamp(20px, 3vw, 36px);
+  gap: clamp(22px, 3vw, 42px);
   width: 100%;
   max-width: 100%;
-  margin: 32px 0 56px;
-  padding: 30px 0 38px;
+  margin: 34px 0 58px;
+  padding: 34px 0 42px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -1850,36 +1849,34 @@ button.progress-reset:hover {
   margin: 0;
   color: var(--terra);
   font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
-  font-size: clamp(50px, 5.5vw, 74px);
-  line-height: 1.2;
+  font-size: clamp(54px, 6vw, 78px);
+  line-height: 1.25;
   text-align: center;
 }
 
 #results .result-content {
   min-width: 0;
   width: 100%;
-  /* SEM max-width arbitrário — usa toda a coluna 1fr */
+  max-width: 850px;
 }
 
 #results .result-title {
-  margin: 0 0 6px;
-  font: 500 clamp(28px, 3.2vw, 38px)/1.15 var(--serif);
+  margin: 0 0 7px;
+  font: 500 clamp(29px, 3.4vw, 39px)/1.18 var(--serif);
   overflow-wrap: anywhere;
 }
 
 #results .result-gloss {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   color: var(--muted);
-  font: 17px/1.5 var(--serif);
+  font: 18px/1.55 var(--serif);
 }
 
 #results .result-meta-line {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px 10px;
-  margin: 0 0 22px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--line);
+  gap: 5px 12px;
+  margin: 0 0 28px;
   color: var(--muted);
   font-size: 10px;
   line-height: 1.6;
@@ -1887,31 +1884,29 @@ button.progress-reset:hover {
   text-transform: uppercase;
 }
 
-/* --- ÁREA DE DETALHES ACADÊMICOS (largura total do cartão) --- */
 #results .research-details {
   width: 100%;
   min-width: 0;
-  margin-top: 4px;
+  border-top: 1px solid var(--line);
 }
 
 #results .research-section {
   min-width: 0;
-  padding: 20px 0;
+  padding: 22px 0;
   border-bottom: 1px solid var(--line);
 }
 
 #results .research-section h3 {
-  margin: 0 0 14px;
+  margin: 0 0 15px;
   color: var(--terra);
   font: 700 10px/1.5 var(--sans);
   letter-spacing: .16em;
   text-transform: uppercase;
 }
 
-/* Listas de entradas estruturadas (READINGS, MEANINGS, etc.) */
 #results .research-section ul {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);   /* UMA coluna real */
+  grid-template-columns: minmax(0, 1fr);
   gap: 0;
   margin: 0;
   padding: 0;
@@ -1926,9 +1921,9 @@ button.progress-reset:hover {
 
 #results .research-entry {
   min-width: 0;
-  margin: 0 0 15px;
-  padding: 0 0 15px;
-  border-bottom: 1px solid rgba(217, 211, 199, .55);
+  margin: 0 0 17px;
+  padding: 0 0 17px;
+  border-bottom: 1px solid rgba(217, 211, 199, .65);
   overflow-wrap: anywhere;
 }
 
@@ -1941,52 +1936,50 @@ button.progress-reset:hover {
 #results .research-entry-heading {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px 10px;
+  align-items: center;
+  gap: 7px 10px;
   min-width: 0;
-  margin-bottom: 4px;
 }
 
 #results .research-entry strong {
   display: inline;
   margin: 0;
   color: var(--ink);
-  font: 600 15px/1.45 var(--serif);
+  font: 600 16px/1.5 var(--serif);
   overflow-wrap: anywhere;
 }
 
-/* Badges de tipo — não forçam quebra, encolhem se preciso */
 #results .research-type {
   display: inline-block;
-  flex-shrink: 0;
-  padding: 2px 7px;
+  max-width: 100%;
+  padding: 3px 8px;
   border: 1px solid var(--line);
   color: var(--olive);
-  font: 600 8px/1.4 var(--sans);
-  letter-spacing: .04em;
-  white-space: nowrap;
+  font: 600 9px/1.5 var(--sans);
+  letter-spacing: .035em;
+  white-space: normal;
   vertical-align: middle;
 }
 
 #results .research-entry p,
 #results .research-section li {
   color: var(--muted);
-  font-size: 12.5px;
-  line-height: 1.7;
+  font-size: 13px;
+  line-height: 1.75;
   overflow-wrap: anywhere;
   word-break: normal;
 }
 
 #results .research-entry p {
-  margin: 4px 0 0;
+  margin: 6px 0 0;
 }
 
 #results .research-entry .research-note {
-  margin-top: 8px;
-  padding-left: 10px;
+  margin-top: 9px;
+  padding-left: 12px;
   border-left: 2px solid var(--terra);
-  font-size: 11.5px;
-  line-height: 1.7;
+  font-size: 12px;
+  line-height: 1.75;
 }
 
 #results .research-citation {
@@ -1994,25 +1987,29 @@ button.progress-reset:hover {
   font-style: italic;
 }
 
-/* --- NOTAS ACADÊMICAS E FONTES — listas simples, largura total --- */
-#results .research-notes-section ul,
+#results .research-notes-section ul {
+  display: block;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+#results .research-notes-section li {
+  margin: 7px 0;
+  padding: 0;
+}
+
 #results .research-sources-section ul {
   display: block;
   padding-left: 18px;
   list-style: disc;
 }
 
-#results .research-notes-section li,
 #results .research-sources-section li {
   margin: 6px 0;
-  padding: 0;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
 }
 
 #results .research-unicode {
-  padding-top: 15px;
+  padding-top: 17px;
   color: var(--muted);
   font-size: 10px;
   line-height: 1.6;
@@ -2020,98 +2017,82 @@ button.progress-reset:hover {
   overflow-wrap: anywhere;
 }
 
-/* --- ESTADO VAZIO --- */
 #results .empty-state {
   width: 100%;
   max-width: 680px;
-  margin: 30px 0;
-  padding: 20px 22px;
+  margin: 32px 0;
+  padding: 22px 24px;
   border-left: 3px solid var(--terra);
   background: rgba(140, 87, 60, .045);
   color: var(--muted);
   font: 16px/1.7 var(--serif);
 }
 
-/* ========== RESPONSIVO ========== */
-
-/* Tablet (≤ 760px) — glifo menor, gap menor */
 @media (max-width: 760px) {
   #results .result-card {
-    grid-template-columns: 68px minmax(0, 1fr);
-    gap: 16px;
-    margin: 22px 0 38px;
-    padding: 22px 0 28px;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 18px;
+    margin: 25px 0 42px;
+    padding: 25px 0 30px;
   }
 
   #results .result-glyph {
-    font-size: 50px;
+    font-size: 54px;
   }
 
   #results .result-meta-line {
-    margin-bottom: 18px;
-    padding-bottom: 16px;
+    margin-bottom: 22px;
   }
 
   #results .research-section {
-    padding: 18px 0;
+    padding: 19px 0;
   }
 }
 
-/* Mobile (≤ 520px) — coluna única, glifo à esquerda */
 @media (max-width: 520px) {
   #results .result-card {
     grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
-    margin-top: 18px;
-    padding: 20px 0 26px;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 22px 0 28px;
   }
 
   #results .result-glyph {
     width: auto;
     justify-self: start;
-    font-size: 54px;
-    line-height: 1.1;
+    font-size: 58px;
+    line-height: 1.15;
     text-align: left;
   }
 
   #results .result-title {
-    font-size: 28px;
+    font-size: 29px;
   }
 
   #results .result-gloss {
-    font-size: 15.5px;
+    font-size: 16px;
   }
 
   #results .research-section {
-    padding: 16px 0;
+    padding: 18px 0;
   }
 
   #results .research-entry strong {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   #results .research-entry p,
   #results .research-section li {
-    font-size: 11.5px;
-    line-height: 1.65;
+    font-size: 12px;
+    line-height: 1.7;
   }
 
   #results .research-type {
-    font-size: 7.5px;
+    font-size: 8px;
   }
 
   #results .empty-state {
-    padding: 16px 18px;
+    padding: 18px;
     font-size: 15px;
-  }
-}
-
-/* Mobile muito pequeno (≤ 380px) — ajustes finos */
-@media (max-width: 380px) {
-  #results .result-glyph {
-    font-size: 48px;
-  }
-  #results .result-title {
-    font-size: 26px;
   }
 }
