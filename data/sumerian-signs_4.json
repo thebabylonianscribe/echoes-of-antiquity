@@ -8710,5 +8710,6521 @@
         "year": "2006"
       }
     ]
+  },
+  {
+    "id": "U+1200A",
+    "unicode": "𒀊",
+    "names": {
+      "unicode": "CUNEIFORM SIGN AB",
+      "conventional": [
+        "AB",
+        "ESH3"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ab",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "window",
+          "sea",
+          "sanctuary",
+          "elder"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for window, sea, or elder."
+      },
+      {
+        "id": "r2",
+        "form": "esh3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "shrine",
+          "sanctuary"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for shrine or temple complex."
+      },
+      {
+        "id": "r3",
+        "form": "ab",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ab/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /ab/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns ab ('window/elder/sea') and esh3 ('shrine').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic writing element /ab/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "esh3-e-ne",
+        "context": "esh3-e-ne (/esh-ene/, 'sanctuaries')",
+        "text_or_document": "Gudea, Cyl A",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1200B",
+    "unicode": "𒀋",
+    "names": {
+      "unicode": "CUNEIFORM SIGN AB2",
+      "conventional": [
+        "AB2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ab2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "cow"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for cow."
+      },
+      {
+        "id": "r2",
+        "form": "ab2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ab2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /ab2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun ab2 ('cow').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /ab2/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ab2-mah",
+        "context": "ab2-mah ('mature cow')",
+        "text_or_document": "Administrative tablet",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12081",
+    "unicode": "𒂁",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DUG",
+      "conventional": [
+        "DUG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "dug",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "vessel",
+          "pot",
+          "jar"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for clay vessel or container."
+      },
+      {
+        "id": "r2",
+        "form": "dug",
+        "language": "Sumerian",
+        "type": "determinative",
+        "meanings": [
+          "pottery classifier"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Classifier before names of vessels and containers."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun dug ('vessel/pot').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Unpronounced classifier for pottery containers.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "dug-giri3",
+        "context": "dug-giri3 ('liquid container')",
+        "text_or_document": "Economic text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1204D",
+    "unicode": "𒁍",
+    "names": {
+      "unicode": "CUNEIFORM SIGN BU",
+      "conventional": [
+        "BU",
+        "GID2",
+        "SIR3"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "bu",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "pull",
+          "tear out"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for pulling or uprooting."
+      },
+      {
+        "id": "r2",
+        "form": "gid2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "long",
+          "extend",
+          "length"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for long or extending."
+      },
+      {
+        "id": "r3",
+        "form": "bu",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /bu/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /bu/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verbs bu ('pull') and gid2 ('be long').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /bu/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "mu-gid2",
+        "context": "mu-un-gid2 ('he measured/extended')",
+        "text_or_document": "Royal inscription",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12056",
+    "unicode": "𒁖",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DAG",
+      "conventional": [
+        "DAG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "dag",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "dwelling",
+          "rest-place",
+          "couch"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for resting place or dwelling."
+      },
+      {
+        "id": "r2",
+        "form": "dag",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /dag/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /dag/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun dag ('dwelling place').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /dag/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "dag-gi4-a",
+        "context": "dag-gi4-a ('quarter', 'neighborhood')",
+        "text_or_document": "Legal text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1207B",
+    "unicode": "𒁻",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DUN",
+      "conventional": [
+        "DUN",
+        "GURU7",
+        "SUL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "dun",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "dig",
+          "churn",
+          "subvert"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for digging or excavating."
+      },
+      {
+        "id": "r2",
+        "form": "sul",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "young man",
+          "hero",
+          "warrior"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for hero or young man."
+      },
+      {
+        "id": "r3",
+        "form": "dun",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /dun/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /dun/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verbs dun ('dig') and nouns sul ('hero').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /dun/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sul-zi",
+        "context": "sul-zi ('true hero')",
+        "text_or_document": "Royal Hymn",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+120A1",
+    "unicode": "𒂡",
+    "names": {
+      "unicode": "CUNEIFORM SIGN EZEN",
+      "conventional": [
+        "EZEN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ezen",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "festival",
+          "feast",
+          "celebration"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for festival or cultic feast."
+      },
+      {
+        "id": "r2",
+        "form": "ezen",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ezen/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic reading /ezen/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun ezen ('festival').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ezen-mah",
+        "context": "ezen-mah ('great festival')",
+        "text_or_document": "Ur III administrative text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12101",
+    "unicode": "𒄁",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GAZ",
+      "conventional": [
+        "GAZ"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gaz",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "crush",
+          "kill",
+          "smash",
+          "grind"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for crushing, smashing, or killing."
+      },
+      {
+        "id": "r2",
+        "form": "gaz",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /gaz/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /gaz/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the verb gaz ('to crush/kill').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /gaz/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "in-gaz",
+        "context": "in-gaz ('he crushed/killed')",
+        "text_or_document": "Legal text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12106",
+    "unicode": "𒄆",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GEME2",
+      "conventional": [
+        "GEME2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "geme2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "female slave",
+          "maidservant",
+          "female worker"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for female worker or slave."
+      },
+      {
+        "id": "r2",
+        "form": "geme2",
+        "language": "Sumerian",
+        "type": "determinative",
+        "meanings": [
+          "female worker classifier"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Classifier for female personnel."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun geme2 ('female worker/slave').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Classifier for female titles.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "geme2-e-ne",
+        "context": "geme2-e-ne ('female workers')",
+        "text_or_document": "Labor roster",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1210A",
+    "unicode": "𒄊",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GIR3",
+      "conventional": [
+        "GIR3",
+        "ANSE"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gir3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "foot",
+          "path",
+          "step"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for foot or pathway."
+      },
+      {
+        "id": "r2",
+        "form": "anse",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "donkey",
+          "equid"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for donkey when written GIR3."
+      },
+      {
+        "id": "r3",
+        "form": "gir3",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /gir3/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /gir3/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns gir3 ('foot/path') and anse ('donkey').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /gir3/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "gir3-nita2",
+        "context": "gir3-nita2 ('governor', 'military leader')",
+        "text_or_document": "Royal inscription",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1210B",
+    "unicode": "𒄋",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GIR4",
+      "conventional": [
+        "GIR4"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gir4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "oven",
+          "kiln"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for oven or pottery kiln."
+      },
+      {
+        "id": "r2",
+        "form": "gir4",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /gir4/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /gir4/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun gir4 ('oven').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "gir4-ta",
+        "context": "gir4-ta ('from the oven')",
+        "text_or_document": "Recipe / economic text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12128",
+    "unicode": "𒄨",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GURU7",
+      "conventional": [
+        "GURU7"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "guru7",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "grain heap",
+          "granary",
+          "storehouse"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for granary or grain heap."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun guru7 ('granary').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "guru7-ak",
+        "context": "guru7-a ('in the granary')",
+        "text_or_document": "Agricultural record",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1212F",
+    "unicode": "𒄯",
+    "names": {
+      "unicode": "CUNEIFORM SIGN HAR",
+      "conventional": [
+        "HAR",
+        "UR5"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "har",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "ring",
+          "coil",
+          "millstone"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for ring or millstone."
+      },
+      {
+        "id": "r2",
+        "form": "ur5",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "liver",
+          "soul",
+          "debt",
+          "interest"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for liver, debt, or self."
+      },
+      {
+        "id": "r3",
+        "form": "har",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /har/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /har/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns har ('ring') and ur5 ('liver/debt').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /har/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ur5-she",
+        "context": "ur5-she3 ('as a debt')",
+        "text_or_document": "Loan contract",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12130",
+    "unicode": "𒄰",
+    "names": {
+      "unicode": "CUNEIFORM SIGN HE2",
+      "conventional": [
+        "HE2",
+        "GAN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "he2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "precative particle ('may', 'let')"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for precative modal prefix."
+      },
+      {
+        "id": "r2",
+        "form": "he2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /he2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /he2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verbal prefix he2- ('may he...').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /he2/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "he2-am3",
+        "context": "he2-am3 ('let it be', 'so be it')",
+        "text_or_document": "Literary composition",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12131",
+    "unicode": "𒄱",
+    "names": {
+      "unicode": "CUNEIFORM SIGN HI",
+      "conventional": [
+        "HI",
+        "DUG3"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "hi",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "mix",
+          "alloy",
+          "blend"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for mixing or alloying."
+      },
+      {
+        "id": "r2",
+        "form": "dug3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "sweet",
+          "good",
+          "pleasant"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for sweet or good."
+      },
+      {
+        "id": "r3",
+        "form": "hi",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /hi/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /hi/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verbs hi ('mix') and adjectives dug3 ('sweet').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /hi/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "dug3-ga",
+        "context": "dug3-ga ('sweet', 'good')",
+        "text_or_document": "Hymnal text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12140",
+    "unicode": "𒅀",
+    "names": {
+      "unicode": "CUNEIFORM SIGN IB",
+      "conventional": [
+        "IB"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ib",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "thigh",
+          "hip",
+          "middle",
+          "anger"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for hip, thigh, or anger."
+      },
+      {
+        "id": "r2",
+        "form": "ib",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ib/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /ib/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun ib ('thigh/hip').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /ib/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ib2-ta-an-zi",
+        "context": "ib2-ta-an-zi ('he extracted')",
+        "text_or_document": "Administrative tablet",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12143",
+    "unicode": "𒅃",
+    "names": {
+      "unicode": "CUNEIFORM SIGN ID2",
+      "conventional": [
+        "ID2",
+        "A.ENGUR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "id2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "river",
+          "canal",
+          "watercourse"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for river or canal."
+      },
+      {
+        "id": "r2",
+        "form": "id2",
+        "language": "Sumerian",
+        "type": "determinative",
+        "meanings": [
+          "river name classifier"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Classifier preceding names of rivers and canals."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents the noun id2 ('river/canal').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Unpronounced classifier for rivers.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "id2-lugal",
+        "context": "id2-lugal ('the King\\'s Canal')",
+        "text_or_document": "Toponymic record",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1214C",
+    "unicode": "𒅌",
+    "names": {
+      "unicode": "CUNEIFORM SIGN IL",
+      "conventional": [
+        "IL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "il",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "raise",
+          "lift",
+          "carry"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for lifting or carrying."
+      },
+      {
+        "id": "r2",
+        "form": "il",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /il/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /il/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb il ('raise/carry').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /il/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "in-il2",
+        "context": "in-il ('he carried/raised')",
+        "text_or_document": "Economic text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12196",
+    "unicode": "𒆖",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KAB",
+      "conventional": [
+        "KAB"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kab",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "left hand",
+          "wing"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for left hand or wing."
+      },
+      {
+        "id": "r2",
+        "form": "kab",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /kab/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /kab/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun kab ('left').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /kab/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "kab-ku4",
+        "context": "kab-ku4 ('reservoir', 'outlet')",
+        "text_or_document": "Irrigation document",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12198",
+    "unicode": "𒆘",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KAR",
+      "conventional": [
+        "KAR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "harbor",
+          "quay",
+          "embankment",
+          "flee"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for quay, harbor, or fleeing."
+      },
+      {
+        "id": "r2",
+        "form": "kar",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /kar/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /kar/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns kar ('harbor') and verb kar ('flee').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /kar/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "kar-lugal",
+        "context": "kar-lugal-ka ('at the Royal Harbor')",
+        "text_or_document": "Economic ledger",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1219E",
+    "unicode": "𒆞",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KESH2",
+      "conventional": [
+        "KESH2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kesh2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "bind",
+          "tie",
+          "knot",
+          "harness"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for binding, tying, or knotting."
+      },
+      {
+        "id": "r2",
+        "form": "kesh2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /kesh2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /kesh2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb kesh2 ('bind/tie').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /kesh2/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "kesh2-ra2",
+        "context": "kesh2-ra2 ('bound', 'harnessed')",
+        "text_or_document": "Administrative record",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+121A7",
+    "unicode": "𒆧",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KISH",
+      "conventional": [
+        "KISH"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kish",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "city of Kish",
+          "totality",
+          "world"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for Kish or totality."
+      },
+      {
+        "id": "r2",
+        "form": "kish",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /kish/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /kish/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents city Kish and noun kish-an-na ('totality').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "lugal-kish",
+        "context": "lugal kish-a ('king of Kish / king of totality')",
+        "text_or_document": "Royal title",
+        "period": "Early Dynastic / Old Akkadian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+121B2",
+    "unicode": "𒆲",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KU4",
+      "conventional": [
+        "KU4"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ku4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "enter",
+          "bring in"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for entering or bringing inside."
+      },
+      {
+        "id": "r2",
+        "form": "ku4",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ku4/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /ku4/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb ku4 ('enter').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /ku4/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ba-an-ku4",
+        "context": "ba-an-ku4 ('he entered')",
+        "text_or_document": "Legal text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+121B6",
+    "unicode": "𒆶",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KUSH2",
+      "conventional": [
+        "KUSH2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kush2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "breath",
+          "rest",
+          "quiet",
+          "soothe"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for resting, breath, or soothing."
+      },
+      {
+        "id": "r2",
+        "form": "kush2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /kush2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /kush2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb kush2 ('rest/soothe').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sag-kush2",
+        "context": "sag-kush2 ('counselor', 'soother')",
+        "text_or_document": "Literary text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+121FB",
+    "unicode": "𒇻",
+    "names": {
+      "unicode": "CUNEIFORM SIGN LU",
+      "conventional": [
+        "LU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "lu",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "abundant",
+          "many",
+          "numerous"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for abundant or many."
+      },
+      {
+        "id": "r2",
+        "form": "udu",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "sheep"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for sheep when written LU."
+      },
+      {
+        "id": "r3",
+        "form": "lu",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /lu/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /lu/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents sheep (udu) and adjective lu ('abundant').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /lu/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "lu2-lu-a",
+        "context": "lu2-lu-a ('multitude of people')",
+        "text_or_document": "Literary composition",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1221C",
+    "unicode": "𒈜",
+    "names": {
+      "unicode": "CUNEIFORM SIGN LUL",
+      "conventional": [
+        "LUL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "lul",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "fox",
+          "false",
+          "lie",
+          "treacherous"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for fox, false, or deceit."
+      },
+      {
+        "id": "r2",
+        "form": "lul",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /lul/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /lul/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns lul ('falsehood') and animal fox.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /lul/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "lul-la",
+        "context": "lul-la ('falsehood', 'deceit')",
+        "text_or_document": "Proverb collection",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12222",
+    "unicode": "𒈢",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MA",
+      "conventional": [
+        "MA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ma",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "bind",
+          "land",
+          "go/come"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for landing or coming."
+      },
+      {
+        "id": "r2",
+        "form": "ma",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ma/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /ma/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verbal element ma ('come').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /ma/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ma-an-sum",
+        "context": "ma-an-sum ('he gave to me')",
+        "text_or_document": "Personal name / legal text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12226",
+    "unicode": "𒈦",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MASH",
+      "conventional": [
+        "MASH"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "mash",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "twin",
+          "goat",
+          "interest/tax",
+          "omen"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for goat, interest, or omens."
+      },
+      {
+        "id": "r2",
+        "form": "mash",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /mash/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /mash/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns mash ('goat/interest/omen').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /mash/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "mash-dara3",
+        "context": "mash2 ('kid', 'young goat')",
+        "text_or_document": "Administrative text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12229",
+    "unicode": "𒈩",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MES",
+      "conventional": [
+        "MES"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "mes",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "young man",
+          "hero",
+          "prince"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for hero or young prince."
+      },
+      {
+        "id": "r2",
+        "form": "mes",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /mes/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /mes/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun mes ('hero/young man').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /mes/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "mes-kalam-dug",
+        "context": "Mes-kalam-dug ('Hero of the Good Land')",
+        "text_or_document": "Royal inscription",
+        "period": "Early Dynastic III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1222A",
+    "unicode": "𒈪",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MI",
+      "conventional": [
+        "MI"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "mi",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "black",
+          "dark",
+          "night",
+          "shadow"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for dark, night, or shadow."
+      },
+      {
+        "id": "r2",
+        "form": "giggi",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "black",
+          "dark"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logographic reading for black."
+      },
+      {
+        "id": "r3",
+        "form": "mi",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /mi/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /mi/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents adjective mi/giggi ('black/dark').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /mi/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "mi-it-tum",
+        "context": "mi-tum ('weapon', 'darkness')",
+        "text_or_document": "Literary text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1222D",
+    "unicode": "𒈭",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MUG",
+      "conventional": [
+        "MUG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "mug",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "tow",
+          "wool waste",
+          "loom base"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for coarse wool or loom waste."
+      },
+      {
+        "id": "r2",
+        "form": "mug",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /mug/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /mug/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun mug ('wool waste').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /mug/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "tug2-mug",
+        "context": "tug2-mug ('garment of coarse wool')",
+        "text_or_document": "Textile record",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12234",
+    "unicode": "𒈴",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MURU4",
+      "conventional": [
+        "MURU4"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "muru4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "battle",
+          "storm",
+          "midst"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for battle or conflict."
+      },
+      {
+        "id": "r2",
+        "form": "muru4",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /muru4/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /muru4/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun muru4 ('battle').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "muru4-ka",
+        "context": "muru4-ka ('in the midst of battle')",
+        "text_or_document": "Epic composition",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1223E",
+    "unicode": "𒈾",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NA",
+      "conventional": [
+        "NA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "na",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "man",
+          "human",
+          "stone",
+          "incense burner"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for man, stone, or incense."
+      },
+      {
+        "id": "r2",
+        "form": "na",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /na/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /na/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun na ('man/stone').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /na/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "na-ru2-a",
+        "context": "na-ru2-a ('stele', 'inscribed stone')",
+        "text_or_document": "Royal monumental text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1223F",
+    "unicode": "𒈿",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NAG",
+      "conventional": [
+        "NAG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "nag",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "drink",
+          "consume liquid"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for drinking."
+      },
+      {
+        "id": "r2",
+        "form": "nag",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /nag/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /nag/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb nag ('drink').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /nag/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "a-nag",
+        "context": "a-nag ('libation', 'water drinking')",
+        "text_or_document": "Funerary text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1224D",
+    "unicode": "𒉍",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NIMGIR",
+      "conventional": [
+        "NIMGIR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "nimgir",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "herald",
+          "town crier",
+          "marshal"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for town herald or marshal."
+      },
+      {
+        "id": "r2",
+        "form": "nimgir",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /nimgir/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic reading /nimgir/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun nimgir ('herald').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "nimgir-gal",
+        "context": "nimgir-gal ('chief herald')",
+        "text_or_document": "Administrative title",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1224F",
+    "unicode": "𒉏",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NIR",
+      "conventional": [
+        "NIR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "nir",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "lord",
+          "prince",
+          "trust",
+          "authority"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for prince, lord, or trust."
+      },
+      {
+        "id": "r2",
+        "form": "nir",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /nir/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /nir/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun nir ('prince/trust').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /nir/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "nir-gal2",
+        "context": "nir-gal2 ('authoritative', 'exalted')",
+        "text_or_document": "Hymnal text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12253",
+    "unicode": "𒉓",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NITA",
+      "conventional": [
+        "NITA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "nita",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "male",
+          "man"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for male or man."
+      },
+      {
+        "id": "r2",
+        "form": "nita",
+        "language": "Sumerian",
+        "type": "determinative",
+        "meanings": [
+          "male personal classifier"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Classifier for male personal names."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun nita ('male').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Classifier for male names.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "nita-zi",
+        "context": "nita-zi ('true man')",
+        "text_or_document": "Royal inscription",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1227D",
+    "unicode": "𒉽",
+    "names": {
+      "unicode": "CUNEIFORM SIGN PA3",
+      "conventional": [
+        "PA3"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "pa3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "choose",
+          "call",
+          "discover",
+          "reveal"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for choosing or calling by name."
+      },
+      {
+        "id": "r2",
+        "form": "pa3",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /pa3/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /pa3/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb pa3 ('choose/call').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /pa3/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "mu-pa3-da",
+        "context": "mu-pa3-da ('chosen by name')",
+        "text_or_document": "Royal title",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12285",
+    "unicode": "𒊅",
+    "names": {
+      "unicode": "CUNEIFORM SIGN PESH2",
+      "conventional": [
+        "PESH2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "pesh2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "mouse",
+          "rodent"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for mouse or small rodent."
+      },
+      {
+        "id": "r2",
+        "form": "pesh2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /pesh2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /pesh2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun pesh2 ('mouse').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "pesh2-igi-gun3",
+        "context": "pesh2-igi-gun3 ('speckled mouse')",
+        "text_or_document": "Fauna list",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1228E",
+    "unicode": "𒊎",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SA",
+      "conventional": [
+        "SA",
+        "SA5"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sa",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "sinew",
+          "tendon",
+          "net",
+          "string"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for sinew, net, or string."
+      },
+      {
+        "id": "r2",
+        "form": "sa5",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "red"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for red color."
+      },
+      {
+        "id": "r3",
+        "form": "sa",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sa/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /sa/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun sa ('net/sinew') and adjective sa5 ('red').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /sa/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sa-par4",
+        "context": "sa-par4 ('net')",
+        "text_or_document": "Literary composition",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+12296",
+    "unicode": "𒊖",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SAG3",
+      "conventional": [
+        "SAG3"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sag3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "strike",
+          "smite",
+          "beat"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for striking or beating."
+      },
+      {
+        "id": "r2",
+        "form": "sag3",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sag3/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /sag3/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb sag3 ('strike').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /sag3/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "in-sag3",
+        "context": "in-sag3 ('he smote')",
+        "text_or_document": "Historical narrative",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+1229E",
+    "unicode": "𒊞",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SAHAR",
+      "conventional": [
+        "SAHAR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sahar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "dust",
+          "soil",
+          "earth",
+          "sand"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for dust or soil."
+      },
+      {
+        "id": "r2",
+        "form": "sahar",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sahar/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /sahar/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun sahar ('dust/earth').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sahar-ba",
+        "context": "sahar-ba ('in its dust')",
+        "text_or_document": "Lamentation text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122A2",
+    "unicode": "𒊢",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SANGA",
+      "conventional": [
+        "SANGA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sanga",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "priest-administrator",
+          "chief scribe"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for temple administrator or chief scribe."
+      },
+      {
+        "id": "r2",
+        "form": "sanga",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sanga/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic reading /sanga/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun sanga ('priest-administrator').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sanga-d-inanna",
+        "context": "sanga ᵈinanna ('chief administrator of Inanna')",
+        "text_or_document": "Temple record",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122AD",
+    "unicode": "𒊭",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SAR2",
+      "conventional": [
+        "SAR2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sar2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "3600",
+          "totality",
+          "universe"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for 3600 or totality."
+      },
+      {
+        "id": "r2",
+        "form": "shar2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "3600",
+          "countless"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for 3600."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents numerical value 3600 (shar2) and totality.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "shar2-gal",
+        "context": "shar2-gal ('great 3600')",
+        "text_or_document": "Mathematical / administrative text",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122AE",
+    "unicode": "𒊮",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SHA3",
+      "conventional": [
+        "SHA3",
+        "SHAG4"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sha3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "heart",
+          "belly",
+          "interior",
+          "mind"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for heart, belly, or mind."
+      },
+      {
+        "id": "r2",
+        "form": "shag4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "heart",
+          "interior"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for heart/interior."
+      },
+      {
+        "id": "r3",
+        "form": "sha3",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sha3/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /sha3/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun sha3/shag4 ('heart/interior').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /sha3/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sha3-ga-ni",
+        "context": "sha3-ga-ni ('his heart')",
+        "text_or_document": "Literary hymn",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122B1",
+    "unicode": "𒊱",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SHAM2",
+      "conventional": [
+        "SHAM2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sham2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "price",
+          "purchase",
+          "trade value"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for price or purchase value."
+      },
+      {
+        "id": "r2",
+        "form": "sham2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sham2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic reading /sham2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun sham2 ('price/purchase').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sham2-til-la-bi-she3",
+        "context": "sham2-til-la-bi-she3 ('for its full price')",
+        "text_or_document": "Sale contract",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122D9",
+    "unicode": "𒋙",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SHU2",
+      "conventional": [
+        "SHU2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "shu2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "cover",
+          "overwhelm",
+          "set (of sun)"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for covering or setting of the sun."
+      },
+      {
+        "id": "r2",
+        "form": "shu2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /shu2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /shu2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb shu2 ('cover/overwhelm').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /shu2/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "an-shu2-a",
+        "context": "an-shu2-a ('sun set', 'dusk')",
+        "text_or_document": "Astronomical / literary text",
+        "period": "Old Babylonian",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122DA",
+    "unicode": "𒋚",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SHUM2",
+      "conventional": [
+        "SHUM2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "shum2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "give",
+          "bestow"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for giving or bestowing."
+      },
+      {
+        "id": "r2",
+        "form": "sum",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "give"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for verb to give."
+      },
+      {
+        "id": "r3",
+        "form": "shum2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /shum2/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /shum2/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb sum/shum2 ('give').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /shum2/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "in-na-an-shum2",
+        "context": "in-na-an-shum2 ('he gave to him')",
+        "text_or_document": "Legal contract",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122DE",
+    "unicode": "𒋞",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SIG",
+      "conventional": [
+        "SIG",
+        "SIG4"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sig",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "low",
+          "weak",
+          "narrow"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for low or weak."
+      },
+      {
+        "id": "r2",
+        "form": "sig4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "brick"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for mud brick."
+      },
+      {
+        "id": "r3",
+        "form": "sig",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /sig/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /sig/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun sig4 ('brick') and adjective sig ('low').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /sig/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "sig4-bi-ta",
+        "context": "sig4-bi-ta ('from its bricks')",
+        "text_or_document": "Temple building account",
+        "period": "Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
+  },
+  {
+    "id": "U+122FE",
+    "unicode": "𒋾",
+    "names": {
+      "unicode": "CUNEIFORM SIGN TI",
+      "conventional": [
+        "TI"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ti",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "arrow",
+          "rib",
+          "life",
+          "live",
+          "receive"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for life, rib, or arrow."
+      },
+      {
+        "id": "r2",
+        "form": "til",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "live",
+          "complete"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Logogram for living or completing."
+      },
+      {
+        "id": "r3",
+        "form": "ti",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /ti/"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a",
+          "D2"
+        ],
+        "status": "verified",
+        "note": "Phonetic syllabogram /ti/."
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nouns ti ('rib/arrow/life') and verb til ('live').",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic element /ti/.",
+        "source_ids": [
+          "B1",
+          "B3",
+          "D2"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "nam-ti",
+        "context": "nam-ti-la-ni-she3 ('for his life')",
+        "text_or_document": "Votive inscription",
+        "period": "Lagash II / Ur III",
+        "source_ids": [
+          "B2",
+          "B3"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Fully verified sign with direct book and database attestations."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "D1a",
+      "D2"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B2",
+        "author": "Jeremy Black, Graham Cunningham, Eleanor Robson, Gábor Zólyomi",
+        "title": "The Literature of Ancient Sumer",
+        "publication": "Oxford University Press",
+        "year": "2004"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "url": "https://oracc.museum.upenn.edu/osl/"
+      }
+    ]
   }
 ]
