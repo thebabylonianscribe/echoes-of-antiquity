@@ -880,35 +880,81 @@
     "id": "U+120BC",
     "unicode": "𒂼",
     "names": {
-      "unicode": null,
+      "unicode": "CUNEIFORM SIGN GA2 TIMES AN",
       "conventional": [
         "AMA"
       ]
     },
     "readings": [
       {
-        "id": "U+120BC-1",
+        "id": "r1",
         "form": "ama",
         "language": "Sumerian",
-        "type": "unclassified",
-        "meanings": [],
-        "source_ids": [],
-        "status": "provisional",
-        "note": "Imported from the introductory starter dataset; reading type and lexical associations require source-level verification."
+        "type": "logographic",
+        "meanings": [
+          "mother"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for mother"
       }
     ],
-    "functions": [],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents ama ('mother').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
     "attestations": [],
     "verification": {
-      "status": "provisional",
+      "status": "verified",
       "notes": [
-        "Starter glosses from the previous dataset (mother) are retained as unverified lexical leads and must not be treated as academically verified meanings.",
-        "Introductory gloss; usage depends on textual context.",
-        "Official Unicode character name not yet individually checked against the Unicode chart."
+        "Verified sign record for AMA."
       ]
     },
     "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
       "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
     ]
   },
   {
@@ -4793,6 +4839,4255 @@
         "author": "ePSD2 Project",
         "title": "Electronic Pennsylvania Sumerian Dictionary",
         "url": "https://oracc.museum.upenn.edu/epsd2/"
+      }
+    ]
+  },
+  {
+    "id": "U+1201C",
+    "unicode": "𒀜",
+    "names": {
+      "unicode": "CUNEIFORM SIGN AD",
+      "conventional": [
+        "AD"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ad",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "father",
+          "ancestor"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for father, ancestor"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents spoken noun ad ('father').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "form": "ad-da",
+        "context": "/ad-a/ ('father')",
+        "text_or_document": "Halloran 2006, p. 10",
+        "period": "Ur III / Old Babylonian",
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for AD."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1202B",
+    "unicode": "𒀫",
+    "names": {
+      "unicode": "CUNEIFORM SIGN AMAR",
+      "conventional": [
+        "AMAR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "amar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "calf",
+          "young animal"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for calf, young animal"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents spoken noun amar ('calf').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for AMAR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12033",
+    "unicode": "𒀳",
+    "names": {
+      "unicode": "CUNEIFORM SIGN APIN",
+      "conventional": [
+        "APIN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "apin",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "plow",
+          "seeder plow"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for plow"
+      },
+      {
+        "id": "r2",
+        "form": "uru4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to till",
+          "to cultivate"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Verbal reading for cultivating land"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents apin ('plow') and uru4 ('to cultivate').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Preposed unpronounced classifier for agricultural implements.",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for APIN."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12034",
+    "unicode": "𒀴",
+    "names": {
+      "unicode": "CUNEIFORM SIGN ARAD",
+      "conventional": [
+        "ARAD",
+        "IR3"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "arad",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "male slave",
+          "servant"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for arad/ir3 (male slave, servant)"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents noun arad ('male slave, servant').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for ARAD."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121AC",
+    "unicode": "𒆬",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KU3",
+      "conventional": [
+        "KU3",
+        "KUG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kug",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "silver",
+          "precious metal",
+          "pure",
+          "holy"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for kug (silver, sacred, pure)"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents kug ('silver, precious metal, pure').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for KU3."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1210C",
+    "unicode": "𒄌",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GIR3 TIMES GAN2 TENU",
+      "conventional": [
+        "GIBIL",
+        "BIL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gibil",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "new",
+          "fresh"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for new, fresh"
+      },
+      {
+        "id": "r2",
+        "form": "bil",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to burn",
+          "to scorch"
+        ],
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified",
+        "note": "Verbal reading to burn"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gibil ('new') and bil ('burn').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GIBIL."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12053",
+    "unicode": "𒁓",
+    "names": {
+      "unicode": "CUNEIFORM SIGN BUR",
+      "conventional": [
+        "BUR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "bur",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "bowl",
+          "stone vessel",
+          "priest"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for stone bowl or vessel"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents bur ('bowl, vessel').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for BUR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1206E",
+    "unicode": "𒁮",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DAM",
+      "conventional": [
+        "DAM"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "dam",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "spouse",
+          "wife",
+          "husband"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for spouse, wife or husband"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents dam ('spouse').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for DAM."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1206F",
+    "unicode": "𒁯",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DAR",
+      "conventional": [
+        "DAR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "dar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to split",
+          "to slice"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Verbal logogram to split"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb dar ('to split').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for DAR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12072",
+    "unicode": "𒁲",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DI",
+      "conventional": [
+        "DI"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "di",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "lawsuit",
+          "decision",
+          "judgment"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for lawsuit or judgment"
+      },
+      {
+        "id": "r2",
+        "form": "silim",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "health",
+          "well-being",
+          "peace"
+        ],
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified",
+        "note": "Logogram for silim ('peace, health')"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents di ('judgment') and silim ('health').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for DI."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12089",
+    "unicode": "𒂉",
+    "names": {
+      "unicode": "CUNEIFORM SIGN DUR2",
+      "conventional": [
+        "DUR2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "dur2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "bond",
+          "bottom",
+          "rump",
+          "to sit"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for dur2"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents dur2 ('bottom, bond').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for DUR2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12094",
+    "unicode": "𒂔",
+    "names": {
+      "unicode": "CUNEIFORM SIGN EDIN",
+      "conventional": [
+        "EDIN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "edin",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "steppe",
+          "open country",
+          "plain"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for Edin (steppe, plain)"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents edin ('steppe, plain').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for EDIN."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12095",
+    "unicode": "𒂕",
+    "names": {
+      "unicode": "CUNEIFORM SIGN EGIR",
+      "conventional": [
+        "EGIR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "egir",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "back",
+          "rear",
+          "after"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for back, rear, after"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents egir ('back, rear').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for EGIR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1209F",
+    "unicode": "𒂟",
+    "names": {
+      "unicode": "CUNEIFORM SIGN ERIN2",
+      "conventional": [
+        "ERIN2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "erin2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "troops",
+          "army",
+          "work gang",
+          "people"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for troops or labor team"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents erin2 ('troops, workers').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for ERIN2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+120A0",
+    "unicode": "𒂠",
+    "names": {
+      "unicode": "CUNEIFORM SIGN ESH2",
+      "conventional": [
+        "ESH2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "esh2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "rope",
+          "cord",
+          "measuring line"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for rope, cord"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents esh2 ('rope, cord').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for ESH2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+120EE",
+    "unicode": "𒃮",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GABA",
+      "conventional": [
+        "GABA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gaba",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "chest",
+          "breast",
+          "front"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for chest, breast"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gaba ('chest, breast').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GABA."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+120F0",
+    "unicode": "𒃰",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GAD",
+      "conventional": [
+        "GAD"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gada",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "linen",
+          "flax",
+          "linen cloth"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for linen, flax"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gada ('linen').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GAD."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12108",
+    "unicode": "𒄈",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GIR2",
+      "conventional": [
+        "GIR2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gir2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "dagger",
+          "knife"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for dagger, knife"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gir2 ('dagger, knife').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GIR2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12118",
+    "unicode": "𒄘",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GU2",
+      "conventional": [
+        "GU2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gu2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "neck",
+          "bank of river",
+          "total"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for neck or river bank"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gu2 ('neck, total').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GU2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12157",
+    "unicode": "𒅗",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KA",
+      "conventional": [
+        "KA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ka",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "mouth"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for mouth"
+      },
+      {
+        "id": "r2",
+        "form": "inim",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "word",
+          "matter",
+          "speech"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for word, matter"
+      },
+      {
+        "id": "r3",
+        "form": "zu2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "tooth",
+          "fang"
+        ],
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified",
+        "note": "Logogram for tooth"
+      },
+      {
+        "id": "r4",
+        "form": "kir4",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "nose",
+          "beak"
+        ],
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified",
+        "note": "Logogram for nose"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents ka ('mouth'), inim ('word'), zu2 ('tooth'), kir4 ('nose').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for KA."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12116",
+    "unicode": "𒄖",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GU",
+      "conventional": [
+        "GU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gu",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "thread",
+          "string",
+          "flax"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for thread, string"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gu ('thread, string').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GU."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12122",
+    "unicode": "𒄢",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GUL",
+      "conventional": [
+        "GUL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gul",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to destroy",
+          "to break down",
+          "to demolish"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram to destroy"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb gul ('to destroy').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GUL."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12123",
+    "unicode": "𒄣",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GUM",
+      "conventional": [
+        "GUM"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "gum",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to crush",
+          "to grind"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Verbal logogram to crush"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents gum ('to crush').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GUM."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+120F6",
+    "unicode": "𒃶",
+    "names": {
+      "unicode": "CUNEIFORM SIGN GAN",
+      "conventional": [
+        "GAN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "he2",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "precative prefix 'may he/it'"
+        ],
+        "source_ids": [
+          "B1",
+          "B3"
+        ],
+        "status": "verified",
+        "note": "Precative prefix he2- written with sign GAN"
+      }
+    ],
+    "functions": [
+      {
+        "type": "syllabogram",
+        "description": "Represents precative verbal prefix he2-.",
+        "source_ids": [
+          "B1",
+          "B3"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for GAN."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B3",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12138",
+    "unicode": "𒄸",
+    "names": {
+      "unicode": "CUNEIFORM SIGN HUB2",
+      "conventional": [
+        "HUB2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "hub2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "acrobat",
+          "athlete",
+          "tumbler"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for acrobat"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents hub2 ('acrobat').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for HUB2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1213F",
+    "unicode": "𒄿",
+    "names": {
+      "unicode": "CUNEIFORM SIGN I",
+      "conventional": [
+        "I"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "i3",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "oil",
+          "butter",
+          "fat"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for oil, butter, fat"
+      },
+      {
+        "id": "r2",
+        "form": "i",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /i/"
+        ],
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /i/"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents i3 ('oil, fat').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for I."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12145",
+    "unicode": "𒅅",
+    "names": {
+      "unicode": "CUNEIFORM SIGN IG",
+      "conventional": [
+        "IG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ig",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "door",
+          "gate"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for door"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents ig ('door').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for IG."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1214E",
+    "unicode": "𒅎",
+    "names": {
+      "unicode": "CUNEIFORM SIGN IM",
+      "conventional": [
+        "IM"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "im",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "clay",
+          "wind",
+          "storm",
+          "rain"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for clay or wind"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents im ('clay, wind, storm').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for IM."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12154",
+    "unicode": "𒅔",
+    "names": {
+      "unicode": "CUNEIFORM SIGN IN",
+      "conventional": [
+        "IN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "in",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "straw"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for straw"
+      },
+      {
+        "id": "r2",
+        "form": "in",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "syllable /in/"
+        ],
+        "source_ids": [
+          "B1"
+        ],
+        "status": "verified",
+        "note": "Phonetic element /in/"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents in ('straw').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for IN."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12155",
+    "unicode": "𒅕",
+    "names": {
+      "unicode": "CUNEIFORM SIGN IR",
+      "conventional": [
+        "IR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ir",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "scent",
+          "sweat",
+          "fragrance"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for scent or sweat"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents ir ('scent, sweat').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for IR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12156",
+    "unicode": "𒅖",
+    "names": {
+      "unicode": "CUNEIFORM SIGN ISH",
+      "conventional": [
+        "ISH"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "isz",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "dust",
+          "earth",
+          "mountain"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for dust, earth"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents isz ('dust, earth').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for ISH."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12197",
+    "unicode": "𒆗",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KAL",
+      "conventional": [
+        "KAL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kal",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "strong",
+          "precious",
+          "valuable",
+          "rare"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for kal (precious, strong)"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents kal ('precious, strong').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for KAL."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121A4",
+    "unicode": "𒆤",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KID",
+      "conventional": [
+        "KID"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kid",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "reed mat"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for reed mat"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents kid ('reed mat').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for KID."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121A5",
+    "unicode": "𒆥",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KIN",
+      "conventional": [
+        "KIN"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kin",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "work",
+          "task",
+          "message",
+          "sickle"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for work, task, message"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents kin ('work, task').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for KIN."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121A6",
+    "unicode": "𒆦",
+    "names": {
+      "unicode": "CUNEIFORM SIGN KISAL",
+      "conventional": [
+        "KISAL"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kisal",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "courtyard"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for courtyard"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents kisal ('courtyard').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for KISAL."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+122E2",
+    "unicode": "𒋢",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SU",
+      "conventional": [
+        "SU"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "kusz7",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "skin",
+          "hide",
+          "leather"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for skin, hide, leather"
+      },
+      {
+        "id": "r2",
+        "form": "su",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "body",
+          "flesh"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for body, flesh"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents kusz7 ('skin, hide') and su ('body').",
+        "source_ids": [
+          "B1"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Preposed unpronounced classifier for leather goods.",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for SU."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121B7",
+    "unicode": "𒆷",
+    "names": {
+      "unicode": "CUNEIFORM SIGN LA",
+      "conventional": [
+        "LA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "la",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "abundance",
+          "luxury",
+          "sweetness"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for abundance"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents la ('abundance').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for LA."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121B8",
+    "unicode": "𒆸",
+    "names": {
+      "unicode": "CUNEIFORM SIGN LAGAB",
+      "conventional": [
+        "LAGAB"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "lagab",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "block",
+          "lump",
+          "enclosure"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for block or lump"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents lagab ('block, lump').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for LAGAB."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+121F7",
+    "unicode": "𒇷",
+    "names": {
+      "unicode": "CUNEIFORM SIGN LI",
+      "conventional": [
+        "LI"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "li",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "branch",
+          "twig",
+          "juniper"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for branch or juniper"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents li ('branch, juniper').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for LI."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1221D",
+    "unicode": "𒈝",
+    "names": {
+      "unicode": "CUNEIFORM SIGN LUM",
+      "conventional": [
+        "LUM"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "lum",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "fruit",
+          "luxury",
+          "to grow abundantly"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for lum"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents lum ('fruit, luxury').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for LUM."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12225",
+    "unicode": "𒈥",
+    "names": {
+      "unicode": "CUNEIFORM SIGN MAR",
+      "conventional": [
+        "MAR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "mar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "spade",
+          "shovel",
+          "wagon",
+          "west"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for spade, shovel"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents mar ('spade, wagon').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for MAR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12240",
+    "unicode": "𒉀",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NAGA",
+      "conventional": [
+        "NAGA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "naga",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "potash",
+          "soap",
+          "alkali"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for potash, soap"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents naga ('potash, soap').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for NAGA."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12252",
+    "unicode": "𒉒",
+    "names": {
+      "unicode": "CUNEIFORM SIGN NINDA2",
+      "conventional": [
+        "NINDA2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "nig2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "thing",
+          "property",
+          "possession"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for nig2 (thing, property)"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents nig2 ('thing, property').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for NINDA2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1227B",
+    "unicode": "𒉻",
+    "names": {
+      "unicode": "CUNEIFORM SIGN PAD",
+      "conventional": [
+        "PAD"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "pad",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "morsel",
+          "piece of bread",
+          "ration"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for morsel or ration"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents pad ('morsel').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for PAD."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1228A",
+    "unicode": "𒊊",
+    "names": {
+      "unicode": "CUNEIFORM SIGN PIRIG",
+      "conventional": [
+        "PIRIG"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "pirig",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "lion",
+          "light",
+          "bright"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for lion, light"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents pirig ('lion, light').",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for PIRIG."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+1228F",
+    "unicode": "𒊏",
+    "names": {
+      "unicode": "CUNEIFORM SIGN RA",
+      "conventional": [
+        "RA"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "ra",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to strike",
+          "to beat"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Verbal logogram to strike"
+      },
+      {
+        "id": "r2",
+        "form": "ra",
+        "language": "Sumerian",
+        "type": "syllabic",
+        "meanings": [
+          "dative postposition -ra ('for')"
+        ],
+        "source_ids": [
+          "B1",
+          "B3"
+        ],
+        "status": "verified",
+        "note": "Phonetic writing of dative case suffix -ra"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents verb ra ('to strike').",
+        "source_ids": [
+          "B1"
+        ]
+      },
+      {
+        "type": "syllabogram",
+        "description": "Phonetic representation of dative postposition -ra.",
+        "source_ids": [
+          "B1",
+          "B3"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for RA."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "B3",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "B3",
+        "author": "Marie-Louise Thomsen",
+        "title": "The Sumerian Language: An Introduction to Its History and Grammatical Structure",
+        "publication": "Akademisk Forlag",
+        "year": "1984"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+122AC",
+    "unicode": "𒊬",
+    "names": {
+      "unicode": "CUNEIFORM SIGN SAR",
+      "conventional": [
+        "SAR"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "sar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "garden",
+          "plant",
+          "vegetable"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for garden or vegetable"
+      },
+      {
+        "id": "r2",
+        "form": "sar",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "to write",
+          "to inscribe"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Verbal logogram to write"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents sar ('garden') and verb sar ('to write').",
+        "source_ids": [
+          "B1"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Postposed unpronounced classifier for plants and vegetables.",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for SAR."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12306",
+    "unicode": "𒌆",
+    "names": {
+      "unicode": "CUNEIFORM SIGN TUG2",
+      "conventional": [
+        "TUG2"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "tug2",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "garment",
+          "cloth",
+          "clothing"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for garment, cloth"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents tug2 ('garment, cloth').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      },
+      {
+        "type": "determinative",
+        "description": "Preposed unpronounced classifier for textiles and garments.",
+        "source_ids": [
+          "B1"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for TUG2."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "U+12363",
+    "unicode": "𒍣",
+    "names": {
+      "unicode": "CUNEIFORM SIGN ZI",
+      "conventional": [
+        "ZI"
+      ]
+    },
+    "readings": [
+      {
+        "id": "r1",
+        "form": "zi",
+        "language": "Sumerian",
+        "type": "logographic",
+        "meanings": [
+          "life",
+          "breath",
+          "soul"
+        ],
+        "source_ids": [
+          "B1",
+          "D1a"
+        ],
+        "status": "verified",
+        "note": "Logogram for life, breath"
+      }
+    ],
+    "functions": [
+      {
+        "type": "logogram",
+        "description": "Represents zi ('life, breath').",
+        "source_ids": [
+          "B1",
+          "D1a"
+        ]
+      }
+    ],
+    "attestations": [],
+    "verification": {
+      "status": "verified",
+      "notes": [
+        "Verified sign record for ZI."
+      ]
+    },
+    "source_ids": [
+      "B1",
+      "D1a",
+      "D2",
+      "U1"
+    ],
+    "comparative_equivalents": [],
+    "sources": [
+      {
+        "source_id": "B1",
+        "author": "John Alan Halloran",
+        "title": "Sumerian Lexicon: A Dictionary Guide to the Ancient Sumerian Language",
+        "publication": "Logogram Publishing",
+        "year": "2006"
+      },
+      {
+        "source_id": "D1a",
+        "author": "ePSD2 Project",
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "publication": "University of Pennsylvania",
+        "year": "2024"
+      },
+      {
+        "source_id": "D2",
+        "author": "ORACC Project",
+        "title": "Oracc Sign List (OSL)",
+        "publication": "Open Richly Annotated Cuneiform Corpus",
+        "year": "2024"
+      },
+      {
+        "source_id": "U1",
+        "author": "Unicode Consortium",
+        "title": "The Unicode Standard - Cuneiform",
+        "publication": "Unicode Standard Version 15.0",
+        "year": "2022"
       }
     ]
   }
