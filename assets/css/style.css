@@ -1867,3 +1867,91 @@ button.progress-reset:hover {
     font-size: 32px;
   }
 }
+/* =========================================
+   VOCABULARY GUIDE — READABILITY REFINEMENT
+   ========================================= */
+
+.vocabulary-panel {
+  max-width: 860px;
+}
+
+.vocabulary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--line);
+}
+
+.vocabulary-item {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  column-gap: 24px;
+  row-gap: 10px;
+  padding: 24px 16px;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+
+.vocabulary-sign {
+  grid-column: 1;
+  grid-row: 1;
+  width: 88px;
+  color: var(--terra);
+  font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
+  font-size: 46px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+/* Tudo o que não for o glifo ganha largura total da coluna principal */
+.vocabulary-item > :not(.vocabulary-sign) {
+  grid-column: 2;
+  min-width: 0;
+  max-width: 68ch;
+}
+
+.vocabulary-item strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink);
+  font-size: 13px;
+  letter-spacing: .1em;
+}
+
+.vocabulary-item span:not(.vocabulary-sign) {
+  display: block;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+/* Nota longa de auditoria com menor peso visual para não cansar a leitura */
+.vocabulary-item p {
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(217, 211, 199, .85);
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  .vocabulary-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px 8px;
+  }
+
+  .vocabulary-sign {
+    grid-column: 1;
+    grid-row: auto;
+    width: auto;
+    text-align: left;
+    font-size: 40px;
+  }
+
+  .vocabulary-item > :not(.vocabulary-sign) {
+    grid-column: 1;
+  }
+}
