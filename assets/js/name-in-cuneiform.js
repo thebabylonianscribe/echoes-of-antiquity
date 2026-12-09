@@ -82,7 +82,7 @@
 
         const key = normalize(item.form);
 
-        if (key.length < 2 || key.length > 4) return;
+        if (key.length < 2 || key.length > 5) return;
 
         const candidate = {
           key,
