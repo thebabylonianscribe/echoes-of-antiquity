@@ -1818,3 +1818,281 @@ button.progress-reset:hover {
     margin-top: 4px;
   }
 }
+/* CUNEIFORM EXPLORER — RESPONSIVE EDITORIAL LAYOUT
+   Append this block to the END of assets/css/style.css.
+   It intentionally overrides only the Explorer result styles. */
+
+#results {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+#results .result-card {
+  display: grid;
+  grid-template-columns: minmax(88px, 112px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(22px, 3vw, 42px);
+  width: 100%;
+  max-width: 100%;
+  margin: 34px 0 58px;
+  padding: 34px 0 42px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+#results .result-glyph {
+  position: static;
+  align-self: start;
+  display: block;
+  width: 100%;
+  margin: 0;
+  color: var(--terra);
+  font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
+  font-size: clamp(54px, 6vw, 78px);
+  line-height: 1.25;
+  text-align: center;
+}
+
+#results .result-content {
+  min-width: 0;
+  width: 100%;
+  max-width: 850px;
+}
+
+#results .result-title {
+  margin: 0 0 7px;
+  font: 500 clamp(29px, 3.4vw, 39px)/1.18 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+#results .result-gloss {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font: 18px/1.55 var(--serif);
+}
+
+#results .result-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+#results .research-details {
+  width: 100%;
+  min-width: 0;
+  border-top: 1px solid var(--line);
+}
+
+#results .research-section {
+  min-width: 0;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+#results .research-section h3 {
+  margin: 0 0 15px;
+  color: var(--terra);
+  font: 700 10px/1.5 var(--sans);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+#results .research-section ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#results .research-section li {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+#results .research-entry {
+  min-width: 0;
+  margin: 0 0 17px;
+  padding: 0 0 17px;
+  border-bottom: 1px solid rgba(217, 211, 199, .65);
+  overflow-wrap: anywhere;
+}
+
+#results .research-entry:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+#results .research-entry-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 10px;
+  min-width: 0;
+}
+
+#results .research-entry strong {
+  display: inline;
+  margin: 0;
+  color: var(--ink);
+  font: 600 16px/1.5 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+#results .research-type {
+  display: inline-block;
+  max-width: 100%;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  color: var(--olive);
+  font: 600 9px/1.5 var(--sans);
+  letter-spacing: .035em;
+  white-space: normal;
+  vertical-align: middle;
+}
+
+#results .research-entry p,
+#results .research-section li {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+#results .research-entry p {
+  margin: 6px 0 0;
+}
+
+#results .research-entry .research-note {
+  margin-top: 9px;
+  padding-left: 12px;
+  border-left: 2px solid var(--terra);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+#results .research-citation {
+  font-size: 11px !important;
+  font-style: italic;
+}
+
+#results .research-notes-section ul {
+  display: block;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+#results .research-notes-section li {
+  margin: 7px 0;
+  padding: 0;
+}
+
+#results .research-sources-section ul {
+  display: block;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+#results .research-sources-section li {
+  margin: 6px 0;
+}
+
+#results .research-unicode {
+  padding-top: 17px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: .07em;
+  overflow-wrap: anywhere;
+}
+
+#results .empty-state {
+  width: 100%;
+  max-width: 680px;
+  margin: 32px 0;
+  padding: 22px 24px;
+  border-left: 3px solid var(--terra);
+  background: rgba(140, 87, 60, .045);
+  color: var(--muted);
+  font: 16px/1.7 var(--serif);
+}
+
+@media (max-width: 760px) {
+  #results .result-card {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 18px;
+    margin: 25px 0 42px;
+    padding: 25px 0 30px;
+  }
+
+  #results .result-glyph {
+    font-size: 54px;
+  }
+
+  #results .result-meta-line {
+    margin-bottom: 22px;
+  }
+
+  #results .research-section {
+    padding: 19px 0;
+  }
+}
+
+@media (max-width: 520px) {
+  #results .result-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+    padding: 22px 0 28px;
+  }
+
+  #results .result-glyph {
+    width: auto;
+    justify-self: start;
+    font-size: 58px;
+    line-height: 1.15;
+    text-align: left;
+  }
+
+  #results .result-title {
+    font-size: 29px;
+  }
+
+  #results .result-gloss {
+    font-size: 16px;
+  }
+
+  #results .research-section {
+    padding: 18px 0;
+  }
+
+  #results .research-entry strong {
+    font-size: 15px;
+  }
+
+  #results .research-entry p,
+  #results .research-section li {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  #results .research-type {
+    font-size: 8px;
+  }
+
+  #results .empty-state {
+    padding: 18px;
+    font-size: 15px;
+  }
+}
