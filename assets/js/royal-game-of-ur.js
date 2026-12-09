@@ -1,7 +1,7 @@
 (() => {
   const questions = [
     { q: 'Where were famous Royal Game of Ur boards discovered?', options: ['In royal burials at Ur', 'Inside the Great Pyramid', 'At the palace of Knossos', 'In a Roman villa'], answer: 0, note: 'Several boards were found in royal burials at Ur in southern Mesopotamia.' },
-    { q: 'How many squares does the familiar board have?', options: ['12', '20', ' thirty', '64'], answer: 1, note: 'The familiar board has twenty squares in an unusual arrangement.' },
+    { q: 'How many squares does the familiar board have?', options: ['12', '20', '30', '64'], answer: 1, note: 'The familiar board has twenty squares in an unusual arrangement.' },
     { q: 'What shape were the dice used in the game?', options: ['Cubes', 'Spheres', 'Tetrahedra', 'Cylinders'], answer: 2, note: 'The small dice were tetrahedral, with four corners.' },
     { q: 'What is the name given to the flower-like marked squares?', options: ['Rosettes', 'Ziggurats', 'Cartouches', 'Colophons'], answer: 0, note: 'Rosettes are distinctive designs on some squares and are important in modern rule reconstructions.' },
     { q: 'Why do modern versions describe the rules as a reconstruction?', options: ['No board has survived', 'The game was never played', 'Evidence comes from objects and a later rules tablet, and details remain debated', 'The rules were written in Greek'], answer: 2, note: 'Archaeological boards and a later Babylonian tablet provide evidence, but scholars still debate aspects of the rules.' }
