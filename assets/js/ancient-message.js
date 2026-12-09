@@ -12,9 +12,8 @@
   const panel = $("challenge");
   const result = $("challenge-result");
 
-  if (!title || !options || !next) return;
+  if (!title || !options || !next || !panel || !result) return;
 
-  // Questions reference the central Explorer records by ID.
   const questionConfig = [
     {
       target: "U+12217",
@@ -43,100 +42,161 @@
   let score = 0;
   let answered = false;
 
-  function buildQuestions() {
-    const getSign = id => window.CuneiformLearning.getSign(id);
+  function getPrimaryReading(sign) {
+    return sign.readings?.find(item =>
+      item.language === "Sumerian" &&
+      item.type === "logographic"
+    ) || sign.readings?.find(item =>
+      item.language === "Sumerian"
+    ) || sign.readings?.[0];
+  }
+
+  function getPrimaryMeanings(sign) {
+    const reading = getPrimaryReading(sign);
+    return reading?.meanings || [];
+  }
+
+  function getSignName(sign) {
+    return sign.names?.conventional?.[0] ||
+      sign.names?.unicode ||
+      sign.id;
+  }
+
+  function getResearchNotes(record) {
+    return record?.verification_notes || [];
+  }
+
+  function buildExplanation(sign, record) {
+    const reading = getPrimaryReading(sign);
+    const meanings = getPrimaryMeanings(sign);
+
+    let text =
+      `${sign.unicode} ${getSignName(sign)}: ` +
+      `the introductory lexical reading is ${reading?.form || "not specified"}.`;
+
+    if (meanings.length) {
+      text += ` Its introductory meanings include ${meanings.join(", ")}.`;
+    }
+
+    const note = reading?.note;
+    if (note) {
+      text += ` ${note}`;
+    }
+
+    const researchNotes = getResearchNotes(record);
+    if (researchNotes.length) {
+      text += ` Research note: ${researchNotes[0]}`;
+    }
+
+    return text;
+  }
+
+  function buildQuestions(signs, research) {
+    const getSign = id => signs.find(sign => sign.id === id);
 
     return questionConfig.map(config => {
       const target = getSign(config.target);
-
       if (!target) {
         throw new Error(`Missing cuneiform record: ${config.target}`);
       }
 
       const choices = config.options.map(id => {
         const sign = getSign(id);
-
         if (!sign) {
           throw new Error(`Missing cuneiform record: ${id}`);
         }
 
         return {
           id,
-          unicode: sign.unicode
+          unicode: sign.unicode,
+          name: getSignName(sign)
         };
       });
+
+      const reading = getPrimaryReading(target);
+      const meanings = getPrimaryMeanings(target);
+      const primaryMeaning = meanings[0] || "its introductory value";
 
       let question;
 
       if (config.type === "reading") {
-        question = `Which sign is read ${target.name}?`;
+        question = `Which sign has the introductory reading ${reading?.form || getSignName(target)}?`;
       } else if (config.type === "meaning") {
-        question = `Which sign is associated with ${target.glosses.slice(0, 2).join(" or ")}?`;
+        question = `Which sign has the introductory meaning “${primaryMeaning}”?`;
       } else {
-        question = `Which sign is read ${target.readings[0].toUpperCase()} and glossed as ${target.glosses[0]}?`;
+        question =
+          `Which sign has the introductory reading ${reading?.form || getSignName(target)} ` +
+          `and the meaning “${primaryMeaning}”?`;
       }
-
-      const explanation =
-        `${target.unicode} is ${target.name}, read ${target.readings.join(" or ")}, ` +
-        `with introductory glosses including ${target.glosses.join(" and ")}. ` +
-        target.note;
 
       return {
         question,
         options: choices,
         answer: config.options.indexOf(config.target),
-        explanation
+        explanation: buildExplanation(
+          target,
+          research[config.target]
+        )
       };
     });
   }
 
   function render() {
-    const q = questions[current];
+    const question = questions[current];
     answered = false;
 
-    counter.textContent = `Question ${current + 1} of ${questions.length}`;
-    fill.style.width = `${current / questions.length * 100}%`;
+    counter.textContent =
+      `Question ${current + 1} of ${questions.length}`;
 
-    title.textContent = q.question;
-    feedback.textContent = "Choose the matching cuneiform sign.";
+    fill.style.width =
+      `${current / questions.length * 100}%`;
+
+    title.textContent = question.question;
+    feedback.textContent =
+      "Choose the matching cuneiform sign.";
     feedback.className = "challenge-feedback";
 
     next.disabled = true;
-    next.textContent = current === questions.length - 1
-      ? "See my result →"
-      : "Next question →";
+    next.textContent =
+      current === questions.length - 1
+        ? "See my result →"
+        : "Next question →";
 
     options.replaceChildren();
 
-    q.options.forEach((sign, i) => {
+    question.options.forEach((sign, index) => {
       const button = document.createElement("button");
 
       button.type = "button";
       button.className = "challenge-option sign-option";
       button.textContent = sign.unicode;
       button.lang = "sux";
-      button.setAttribute("aria-label", `Cuneiform option ${i + 1}`);
+      button.setAttribute(
+        "aria-label",
+        `Option ${index + 1}: ${sign.name}`
+      );
 
       button.addEventListener("click", () => {
         if (answered) return;
 
         answered = true;
 
-        const correct = i === q.answer;
+        const correct = index === question.answer;
         if (correct) score++;
 
-        [...options.children].forEach((element, index) => {
+        [...options.children].forEach((element, optionIndex) => {
           element.disabled = true;
 
-          if (index === q.answer) {
+          if (optionIndex === question.answer) {
             element.classList.add("is-correct");
-          } else if (index === i) {
+          } else if (optionIndex === index) {
             element.classList.add("is-incorrect");
           }
         });
 
         feedback.textContent =
-          `${correct ? "Correct. " : "Not quite. "}${q.explanation}`;
+          `${correct ? "Correct. " : "Not quite. "}` +
+          question.explanation;
 
         feedback.classList.add(
           correct ? "is-correct" : "is-incorrect"
@@ -165,7 +225,7 @@
       `${score} out of ${questions.length} correct`;
 
     $("result-message").textContent =
-      "You identified individual sign values using the vocabulary guide. Remember: real cuneiform texts require attention to language, grammar, period and context.";
+      "You identified introductory lexical values for four Sumerian signs. Remember that cuneiform signs can have multiple readings and functions. Their interpretation depends on language, period, grammar and context.";
 
     result.scrollIntoView({
       behavior: "smooth",
@@ -184,41 +244,59 @@
     }
   });
 
-  $("challenge-restart").addEventListener("click", () => {
-    current = 0;
-    score = 0;
-    result.hidden = true;
-    panel.hidden = false;
+  const restart = $("challenge-restart");
 
-    render();
+  if (restart) {
+    restart.addEventListener("click", () => {
+      current = 0;
+      score = 0;
+      result.hidden = true;
+      panel.hidden = false;
 
-    panel.scrollIntoView({
-      behavior: "smooth",
-      block: "start"
+      render();
+
+      panel.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
     });
-  });
-
-  // Wait until the Explorer datasets are available.
-  if (!window.CuneiformLearning) {
-    feedback.textContent = "Cuneiform Learning could not be initialized. Please reload the page.";
-    next.disabled = true;
-    return;
   }
 
-  window.CuneiformLearning.ready.then(data => {
-    if (!data) {
-      feedback.textContent = "Cuneiform data could not be loaded. Please reload the page.";
-      next.disabled = true;
-      return;
+  async function loadData() {
+    const base = window.SITE_BASEURL || "";
+
+    const [signResponse, researchResponse] = await Promise.all([
+      fetch(`${base}/data/sumerian-signs.json`),
+      fetch(`${base}/data/cuneiform-research.json`)
+    ]);
+
+    if (!signResponse.ok || !researchResponse.ok) {
+      throw new Error("Cuneiform datasets could not be loaded.");
     }
 
-    try {
-      questions = buildQuestions();
-      render();
-    } catch (error) {
-      console.error("Ancient Message Challenge:", error);
-      feedback.textContent = "Some cuneiform records are unavailable.";
-      next.disabled = true;
-    }
+    const [signs, researchData] = await Promise.all([
+      signResponse.json(),
+      researchResponse.json()
+    ]);
+
+    const research = Object.fromEntries(
+      (researchData.records || []).map(record => [
+        record.sign_id,
+        record
+      ])
+    );
+
+    questions = buildQuestions(signs, research);
+    render();
+  }
+
+  next.disabled = true;
+  feedback.textContent = "Loading the cuneiform learning data…";
+
+  loadData().catch(error => {
+    console.error("Ancient Message Challenge:", error);
+    feedback.textContent =
+      "Cuneiform data could not be loaded. Please reload the page.";
+    next.disabled = true;
   });
 })();
