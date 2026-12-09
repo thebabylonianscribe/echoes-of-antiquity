@@ -10,6 +10,15 @@
     })[character]);
   }
 
+  function formatStatusLabel(status) {
+    const map = {
+      verified: "Verified introductory entry",
+      partially_verified: "Introductory entry · under source review",
+      provisional: "Provisional introductory entry"
+    };
+    return map[status] || "Introductory entry";
+  }
+
   function toLegacySign(sign) {
     const readings = (sign.readings || []).map(item => item.form);
     const meanings = [...new Set((sign.readings || []).flatMap(item => item.meanings || []))];
@@ -62,15 +71,27 @@
     const selectedSigns = signIds.map(getSign).filter(Boolean);
     if (!selectedSigns.length) return;
 
-    container.innerHTML = selectedSigns.map(sign => `
-      <article class="vocabulary-item">
-        <div class="vocabulary-sign" lang="sux">${escapeHtml(sign.unicode)}</div>
-        <strong>${escapeHtml(sign.name)}</strong>
-        <span>${escapeHtml(sign.readings.join(" · "))} · ${escapeHtml(sign.glosses.join(" · "))}</span>
-        <p class="vocabulary-note">${escapeHtml(sign.note)}</p>
-        <small class="vocabulary-status">${escapeHtml(sign.record_status)}</small>
-      </article>
-    `).join("");
+    container.innerHTML = selectedSigns.map(sign => {
+      const statusText = formatStatusLabel(sign.record_status);
+      const noteBlock = sign.note
+        ? `<details class="vocabulary-audit">
+             <summary>Source &amp; verification note</summary>
+             <p class="vocabulary-note">${escapeHtml(sign.note)}</p>
+           </details>`
+        : "";
+
+      return `
+        <article class="vocabulary-item">
+          <div class="vocabulary-sign" lang="sux">${escapeHtml(sign.unicode)}</div>
+          <div>
+            <strong>${escapeHtml(sign.name)}</strong>
+            <span>${escapeHtml(sign.readings.join(" · "))} · ${escapeHtml(sign.glosses.join(" · "))}</span>
+            <small class="vocabulary-status">${escapeHtml(statusText)}</small>
+            ${noteBlock}
+          </div>
+        </article>
+      `;
+    }).join("");
   }
 
   window.CuneiformLearning = { ready, getSign, getWord, renderVocabulary };
