@@ -258,6 +258,21 @@ main {
   font-size: 11px;
 }
 
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.footer-nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: var(--terra);
+}
+
 /* OTHER PAGES */
 
 .page-heading {
