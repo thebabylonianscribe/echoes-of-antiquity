@@ -6,8 +6,20 @@
 
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
 
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  {% assign meta_description = page.description | default: site.description %}
+  <meta name="description" content="{{ meta_description | strip_html | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta name="theme-color" content="#f6f3ec">
+
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}">
+  <meta property="og:description" content="{{ meta_description | strip_html | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.layout == 'article' %}article{% else %}website{% endif %}">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}">
+  <meta name="twitter:description" content="{{ meta_description | strip_html | escape }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,7 +69,13 @@
   <footer class="site-footer">
     <span>Echoes of Antiquity</span>
     <span>Curiosity, with context.</span>
-    <a href="{{ '/about/' | relative_url }}">Editorial approach</a>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="{{ '/discover/' | relative_url }}">Discover</a>
+      <a href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a>
+      <a href="{{ '/experience/' | relative_url }}">Experience</a>
+      <a href="{{ '/learn/' | relative_url }}">Learn</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+    </nav>
   </footer>
 
   {% if page.translator %}
