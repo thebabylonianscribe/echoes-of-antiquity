@@ -54,6 +54,10 @@ permalink: /experience/
   <p class="eyebrow">CHALLENGE COMPLETE</p><h2 id="result-title">Well done.</h2>
   <p id="result-score" class="result-score"></p><p id="result-message"></p>
   <button id="challenge-restart" class="challenge-next" type="button">Try again</button>
+  <a class="text-link"
+   href="{{ '/translator/' | relative_url }}">
+  Explore the Cuneiform Explorer →
+</a>
 </section>
 
 <section class="experience-context">
