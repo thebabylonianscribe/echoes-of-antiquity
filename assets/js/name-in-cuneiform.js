@@ -8,101 +8,153 @@
 
   if (!input || !button || !output || !details) return;
 
-  const normalize = value => String(value || "")
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z]/g, "");
+  const base = (window.SITE_BASEURL || "").replace(/\/$/, "");
 
-  const escapeHtml = value => String(value).replace(/[&<>"']/g, c =>
-    ({
+  let signs = [];
+  let research = {};
+  let readings = [];
+
+  function normalize(value) {
+    return String(value || "")
+      .toLowerCase()
+      .replace(/ĝ/g, "g")
+      .replace(/ŋ/g, "ng")
+      .replace(/š/g, "s")
+      .replace(/ṣ/g, "s")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[₀-₉]/g, "")
+      .replace(/[^a-z]/g, "");
+  }
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, c => ({
       "&": "&amp;",
       "<": "&lt;",
       ">": "&gt;",
       '"': "&quot;",
       "'": "&#39;"
-    })[c]
-  );
+    })[c]);
+  }
 
-  let signs = [];
+  function getSignName(sign) {
+    return sign.names?.conventional?.[0] ||
+      sign.names?.unicode ||
+      sign.id;
+  }
 
-  function createResult() {
-    const original = input.value.trim();
-    const name = normalize(original);
+  function getGlosses(sign, record) {
+    const researchMeanings = (record?.meanings || [])
+      .filter(item => item.language === "Sumerian")
+      .flatMap(item => item.gloss || []);
 
-    if (!original || !name) {
-      output.innerHTML =
-        '<p class="name-placeholder">Please enter a valid name.</p>';
-      details.textContent = "";
-      input.focus();
-      return;
+    if (researchMeanings.length) {
+      return [...new Set(researchMeanings)].slice(0, 5);
     }
 
-    if (!signs.length) {
-      details.textContent =
-        "The sign dataset is still loading. Please try again.";
-      return;
-    }
+    return [...new Set(
+      (sign.readings || []).flatMap(item => item.meanings || [])
+    )].slice(0, 5);
+  }
 
-    const readings = [];
+  function getReadingPriority(type) {
+    const priorities = {
+      logographic: 1,
+      logographic_lexical_value: 1,
+      logographic_adjectival: 2,
+      logographic_adjectival_value: 2,
+      phonetic_syllabic: 3,
+      phonetic_transliteration: 4,
+      lexical_dialectal_variant: 5,
+      variant_form: 6,
+      variant_reported_in_lexicon: 7
+    };
+
+    return priorities[type] ?? 8;
+  }
+
+  function prepareReadings() {
+    const unique = new Map();
 
     signs.forEach(sign => {
-      (sign.readings || []).forEach(reading => {
-        const key = normalize(reading);
+      (sign.readings || []).forEach(item => {
+        if (item.language !== "Sumerian" || !item.form) return;
 
-        if (key.length >= 2 && key.length <= 4) {
-          readings.push({ key, reading, sign });
+        const key = normalize(item.form);
+
+        if (key.length < 2 || key.length > 4) return;
+
+        const candidate = {
+          key,
+          form: item.form,
+          type: item.type || "unclassified",
+          sign
+        };
+
+        const uniqueKey = `${sign.id}:${key}`;
+        const existing = unique.get(uniqueKey);
+
+        if (
+          !existing ||
+          getReadingPriority(candidate.type) <
+          getReadingPriority(existing.type)
+        ) {
+          unique.set(uniqueKey, candidate);
         }
       });
     });
 
-    readings.sort((a, b) => b.key.length - a.key.length);
+    readings = [...unique.values()].sort((a, b) =>
+      b.key.length - a.key.length ||
+      getReadingPriority(a.type) - getReadingPriority(b.type)
+    );
+  }
 
+  function findMatches(name) {
     const matched = [];
-    let remaining = "";
+    const unmatched = [];
 
-    for (let i = 0; i < name.length;) {
-      const match = readings.find(item =>
-        name.startsWith(item.key, i)
+    for (let position = 0; position < name.length;) {
+      const candidates = readings.filter(item =>
+        name.startsWith(item.key, position)
       );
 
-      if (match) {
-        matched.push({
-          ...match,
-          position: i
-        });
-
-        i += match.key.length;
-      } else {
-        remaining += name[i];
-        i++;
+      if (!candidates.length) {
+        unmatched.push(name[position]);
+        position++;
+        continue;
       }
+
+      const longestLength = candidates[0].key.length;
+      const longest = candidates.filter(
+        item => item.key.length === longestLength
+      );
+
+      const selected = longest[0];
+
+      matched.push({
+        ...selected,
+        position,
+        alternatives: longest
+          .filter(item => item.sign.id !== selected.sign.id)
+      });
+
+      position += selected.key.length;
     }
 
-    if (!matched.length) {
-      output.innerHTML =
-        '<p class="name-placeholder">No matching multi-letter sound sequence was found in this introductory dataset.</p>';
+    return { matched, unmatched };
+  }
 
-      details.innerHTML = `
-        <p class="name-unmatched">
-          <strong>Unmatched letters:</strong>
-          ${escapeHtml([...name].join(" · ").toUpperCase())}.
-          They are not represented by a matching reading in this small dataset.
-        </p>
-      `;
-
-      return;
-    }
-
-    let highlightedName = "";
+  function renderHighlightedName(name, matched) {
+    let html = "";
     let cursor = 0;
 
     matched.forEach(item => {
-      highlightedName += escapeHtml(
+      html += escapeHtml(
         name.slice(cursor, item.position).toUpperCase()
       );
 
-      highlightedName += `<mark>${escapeHtml(
+      html += `<mark>${escapeHtml(
         name.slice(
           item.position,
           item.position + item.key.length
@@ -112,9 +164,122 @@
       cursor = item.position + item.key.length;
     });
 
-    highlightedName += escapeHtml(
-      name.slice(cursor).toUpperCase()
-    );
+    html += escapeHtml(name.slice(cursor).toUpperCase());
+
+    return html;
+  }
+
+  function renderDetails(matched, unmatched) {
+    const parts = matched.map(item => {
+      const sign = item.sign;
+      const record = research[sign.id];
+      const glosses = getGlosses(sign, record);
+      const status =
+        record?.record_status ||
+        sign.verification?.status ||
+        "provisional";
+
+      const notes = sign.verification?.notes || [];
+      const researchNotes = record?.verification_notes || [];
+      const note = notes[0] || researchNotes[0] || "";
+
+      const alternatives = item.alternatives.length
+        ? `<p class="name-detail-note">
+            Other signs in the dataset share this normalized reading:
+            ${item.alternatives.map(option =>
+              escapeHtml(getSignName(option.sign))
+            ).join(", ")}.
+          </p>`
+        : "";
+
+      return `
+        <li class="name-detail-item">
+          <span class="name-detail-sign" lang="sux">
+            ${escapeHtml(sign.unicode)}
+          </span>
+
+          <div class="name-detail-content">
+            <strong class="name-detail-reading">
+              ${escapeHtml(item.form.toUpperCase())}
+            </strong>
+
+            <div class="name-detail-glosses">
+              ${escapeHtml(glosses.join(" · ") || "No introductory gloss available")}
+            </div>
+
+            <p class="name-detail-status">
+              ${escapeHtml(status)}
+            </p>
+
+            ${note
+              ? `<p class="name-detail-note">${escapeHtml(note)}</p>`
+              : ""}
+
+            ${alternatives}
+
+            <a class="text-link"
+               href="${escapeHtml(base + "/translator/")}">
+              Explore this sign in the Cuneiform Explorer →
+            </a>
+          </div>
+        </li>
+      `;
+    }).join("");
+
+    const unmatchedMessage = unmatched.length
+      ? `<p class="name-unmatched">
+          <strong>Unmatched letters:</strong>
+          ${escapeHtml(unmatched.join(" · ").toUpperCase())}.
+          No matching Sumerian reading was found for these letters
+          in the current introductory dataset.
+        </p>`
+      : `<p class="name-unmatched">
+          All letters were covered by available reading matches.
+          This does not make the result a historical spelling.
+        </p>`;
+
+    details.innerHTML = `
+      <p class="name-details-heading">Possible sign associations</p>
+      <ul class="name-detail-list">${parts}</ul>
+      ${unmatchedMessage}
+    `;
+  }
+
+  function createResult() {
+    const original = input.value.trim();
+    const name = normalize(original);
+
+    if (!original || !name) {
+      output.innerHTML =
+        '<p class="name-placeholder">Please enter a name using the Latin alphabet.</p>';
+
+      details.textContent = "";
+      input.focus();
+      return;
+    }
+
+    if (!readings.length) {
+      details.textContent =
+        "The sign dataset is not available yet. Please try again.";
+      return;
+    }
+
+    const { matched, unmatched } = findMatches(name);
+
+    if (!matched.length) {
+      output.innerHTML =
+        '<p class="name-placeholder">No matching sound sequence was found in this introductory dataset.</p>';
+
+      details.innerHTML = `
+        <p class="name-unmatched">
+          <strong>Unmatched letters:</strong>
+          ${escapeHtml(name.toUpperCase().split("").join(" · "))}.
+          No matching Sumerian reading was found.
+        </p>
+      `;
+
+      return;
+    }
 
     output.innerHTML = `
       <div class="name-result-signs" lang="sux">
@@ -125,89 +290,74 @@
 
       <p class="name-result-reading">
         ${matched.map(item =>
-          escapeHtml(item.reading.toUpperCase())
+          escapeHtml(item.form.toUpperCase())
         ).join(" · ")}
       </p>
 
       <p class="name-match-context">
-        <strong>Matched sequence in your name:</strong>
-        ${highlightedName}
+        <strong>Matched sequences in your name:</strong>
+        ${renderHighlightedName(name, matched)}
       </p>
 
       <p class="name-result-caution">
-        These are partial reading associations, not a spelling
-        or phonetic transcription of your name.
+        These are approximate associations based on normalized
+        Sumerian readings. They are not a translation, historical
+        spelling or phonetic transcription of your name.
       </p>
     `;
 
-    const parts = matched.map(item => `
-      <li class="name-detail-item">
-        <span class="name-detail-sign" lang="sux">
-          ${escapeHtml(item.sign.unicode)}
-        </span>
-
-        <div class="name-detail-content">
-          <strong class="name-detail-reading">
-            ${escapeHtml(item.reading.toUpperCase())}
-          </strong>
-
-          <div class="name-detail-glosses">
-            ${escapeHtml((item.sign.glosses || []).join(" · "))}
-          </div>
-
-          <p class="name-detail-note">
-            ${escapeHtml(item.sign.note || "")}
-          </p>
-
-          <p class="name-detail-status">
-            ${escapeHtml(item.sign.record_status || "")}
-          </p>
-        </div>
-      </li>
-    `).join("");
-
-    const unmatched = remaining
-      ? `<p class="name-unmatched">
-          <strong>Unmatched letters:</strong>
-          ${escapeHtml([...remaining].join(" · ").toUpperCase())}.
-          They are not represented by a matching reading in this small dataset.
-        </p>`
-      : `<p class="name-unmatched">
-          All letters were covered by available reading matches.
-          This does not make the result a historical spelling.
-        </p>`;
-
-    details.innerHTML = `
-      <p class="name-details-heading">Possible sign associations</p>
-      <ul class="name-detail-list">${parts}</ul>
-      ${unmatched}
-    `;
+    renderDetails(matched, unmatched);
   }
 
   button.disabled = true;
 
-  if (!window.CuneiformLearning) {
-    details.textContent =
-      "Cuneiform Learning could not be initialized. Please reload the page.";
-    return;
-  }
-
   button.addEventListener("click", createResult);
 
   input.addEventListener("keydown", event => {
-    if (event.key === "Enter") {
+    if (event.key === "Enter" && !button.disabled) {
       createResult();
     }
   });
 
-  window.CuneiformLearning.ready.then(data => {
-    if (!data) {
-      details.textContent =
-        "The sign dataset could not be loaded. Please try again later.";
-      return;
+  async function loadData() {
+    const [signResponse, researchResponse] = await Promise.all([
+      fetch(`${base}/data/sumerian-signs.json`),
+      fetch(`${base}/data/cuneiform-research.json`)
+    ]);
+
+    if (!signResponse.ok || !researchResponse.ok) {
+      throw new Error("Cuneiform datasets could not be loaded.");
     }
 
-    signs = data.signs;
+    const [signData, researchData] = await Promise.all([
+      signResponse.json(),
+      researchResponse.json()
+    ]);
+
+    signs = signData;
+
+    research = Object.fromEntries(
+      (researchData.records || []).map(record => [
+        record.sign_id,
+        record
+      ])
+    );
+
+    prepareReadings();
+
+    if (!readings.length) {
+      throw new Error("No eligible Sumerian readings were found.");
+    }
+
     button.disabled = false;
+  }
+
+  loadData().catch(error => {
+    console.error("Name in Cuneiform:", error);
+
+    details.textContent =
+      "The cuneiform dataset could not be loaded. Please reload the page.";
+
+    button.disabled = true;
   });
 })();
