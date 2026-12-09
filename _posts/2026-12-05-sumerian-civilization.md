@@ -2,12 +2,12 @@
 layout: article
 title: "Sumerian Civilization: History, Cities, Culture and Achievements"
 description: "Discover the Sumerian civilization, from its first cities and rulers to cuneiform writing, religion, agriculture and lasting achievements."
-date: 2026-12-04
+date: 2026-12-05
 categories:
   - discover
 tags:
   - civilizations
-permalink: /discover/sumerian-civilization/ 
+permalink: /discover/sumerian-civilization/
 ---
 
 The Sumerians lived in southern Mesopotamia, in a region where some of the world's earliest cities emerged. They built complex communities, developed systems of writing, organized long-distance trade and created traditions that influenced later societies across the ancient Near East.
@@ -33,7 +33,7 @@ Sumer was located in the southern part of ancient Mesopotamia, in what is now so
 The region was shaped by the Tigris and Euphrates rivers. Their waters supported agriculture in an otherwise relatively dry environment, but farming depended on managing water carefully.
 
 <figure>
-  <img src="/echoes-of-antiquity/assets/images/sumer-map.svg" alt="Schematic map of ancient Sumer showing the Euphrates, Tigris, Persian Gulf and approximate locations of Nippur, Uruk, Lagash, Ur and Eridu">
+  <img src="{{ '/assets/images/sumer-map.svg' | relative_url }}" alt="Schematic map of ancient Sumer showing the Euphrates, Tigris, Persian Gulf and approximate locations of Nippur, Uruk, Lagash, Ur and Eridu">
   <figcaption>Schematic map of ancient Sumer. City locations are approximate, and ancient river courses and coastlines changed over time.</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ The landscape was not identical to the modern one. River courses shifted over ti
 
 The region's waterways and connections to the Persian Gulf also helped communities obtain materials that were scarce in the south.
 
-For a wider geographical overview, see our guide to <a href="/echoes-of-antiquity/discover/ancient-mesopotamia/">Ancient Mesopotamia</a>.
+For a wider geographical overview, see our guide to <a href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">Ancient Mesopotamia</a>.
 
 ## When Did the Sumerian Civilization Begin?
 
@@ -140,7 +140,7 @@ Cuneiform was not simply an alphabet. It used different types of signs, includin
 
 It was later adapted to write several languages, including Akkadian.
 
-Explore the signs and their history in our <a href="/echoes-of-antiquity/translator/">Cuneiform Explorer</a>.
+Explore the signs and their history in our <a href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a>.
 
 ## Sumerian Achievements and Inventions
 
@@ -197,10 +197,10 @@ The history of Sumer is not the story of a single invention or a single people a
 
 ## Explore More
 
-- <a href="/echoes-of-antiquity/discover/ancient-mesopotamia/">Ancient Mesopotamia: Map, History and Civilizations</a>
-- <a href="/echoes-of-antiquity/discover/before-books-clay-tablets/">Before Books, There Were Clay Tablets</a>
-- <a href="/echoes-of-antiquity/discover/gilgamesh-humanitys-first-great-hero/">Gilgamesh: Humanity's First Great Hero</a>
-- <a href="/echoes-of-antiquity/discover/royal-game-of-ur/">The Royal Game of Ur</a>
+- <a href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">Ancient Mesopotamia: Map, History and Civilizations</a>
+- <a href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">Before Books, There Were Clay Tablets</a>
+- <a href="{{ '/discover/gilgamesh-humanitys-first-great-hero/' | relative_url }}">Gilgamesh: Humanity's First Great Hero</a>
+- <a href="{{ '/discover/royal-game-of-ur/' | relative_url }}">The Royal Game of Ur</a>
 
 ## References and Further Reading
 

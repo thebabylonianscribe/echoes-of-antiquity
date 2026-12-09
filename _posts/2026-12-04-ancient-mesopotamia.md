@@ -17,7 +17,7 @@ Ancient Mesopotamia was a historical region in the Near East, located mainly bet
 Today, most of this region lies within modern Iraq, with parts extending into Syria, Turkey and neighboring areas.
 
 <figure>
-  <img src="/echoes-of-antiquity/assets/images/sumer-map.svg"
+  <img src="{{ '/assets/images/sumer-map.svg' | relative_url }}"
        alt="Schematic map of southern Mesopotamia showing the Tigris and Euphrates rivers, the Persian Gulf and ancient Sumerian cities">
   <figcaption>
     A schematic view of southern Mesopotamia and the approximate location of Sumer. The map is illustrative and not to scale.
