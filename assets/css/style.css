@@ -1955,3 +1955,31 @@ button.progress-reset:hover {
     grid-column: 1;
   }
 }
+.vocabulary-status {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+
+.vocabulary-audit {
+  margin-top: 10px;
+}
+
+.vocabulary-audit summary {
+  cursor: pointer;
+  color: var(--terra);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vocabulary-audit .vocabulary-note {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(217, 211, 199, .85);
+  border-left: 0;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
