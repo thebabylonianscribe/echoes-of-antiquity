@@ -157,8 +157,8 @@
         <h2 class="result-title">${escapeHtml(title)}</h2>
         <p class="result-gloss">${escapeHtml([...new Set(summary)].join(' · '))}</p>
         <div class="result-meta-line">${escapeHtml(sign.id)} · ${escapeHtml(sign.language)} · ${escapeHtml(status)}</div>
-        ${renderResearch(sign)}
       </div>
+      ${renderResearch(sign)}
     </article>`;
   }
 
@@ -169,7 +169,6 @@
       if (normalized) terms.add(normalized);
     };
 
-    // Conventional sign names are separate search terms: AN / DINGIR, not one phrase.
     (sign.names?.conventional || []).forEach(add);
     add(sign.names?.unicode);
     add(sign.id);
@@ -179,7 +178,6 @@
       (item.alternatives || []).forEach(add);
     });
 
-    // Add matching introductory dictionary lemmas and their reading variants.
     words.filter(word => (word.sign_ids || []).includes(sign.id)).forEach(word => {
       add(word.lemma);
       add(word.normalized);
@@ -187,7 +185,6 @@
       (word.glosses || []).forEach(add);
     });
 
-    // Include audited research spellings, without treating Akkadian equivalents as Sumerian readings.
     const record = research[sign.id];
     (record?.readings || []).forEach(item => add(item.form));
     (record?.meanings || []).filter(item => item.language === 'Sumerian').forEach(item => add(item.lemma));
