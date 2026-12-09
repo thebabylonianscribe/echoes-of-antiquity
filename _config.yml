@@ -3,7 +3,7 @@ tagline: Explore the origins of civilization
 email: ''
 description: A careful guide to Sumerian cuneiform and the ancient world.
 baseurl: '/echoes-of-antiquity'
-url: ''
+url: "https://thebabylonianscribe.github.io"
 markdown: kramdown
 permalink: /:categories/:title/
 plugins: []

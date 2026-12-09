@@ -25,7 +25,7 @@ permalink: /
 
 <section class="feature-grid" aria-label="Explore the ancient world">
 
-  <a class="feature-card" href="{{ '/learn/' | relative_url }}">
+  <a class="feature-card" href="{{ '/discover/' | relative_url }}">
     <span class="card-index">01 / DISCOVER</span>
     <span class="feature-sign">𒀭</span>
     <h2>Stories of the past</h2>
@@ -47,7 +47,7 @@ permalink: /
     <span class="text-link">Open the Cuneiform Explorer →</span>
   </a>
 
-  <a class="feature-card" id="experience" href="{{ \'/experience/\' | relative_url }}">
+  <a class="feature-card" id="experience" href="{{ '/experience/' | relative_url }}">
     <span class="card-index">03 / EXPERIENCE</span>
     <span class="feature-sign">𒈗</span>
     <h2>History you can experience</h2>
