@@ -266,20 +266,51 @@
 
     const { matched, unmatched } = findMatches(name);
 
-    if (!matched.length) {
-      output.innerHTML =
-        '<p class="name-placeholder">No matching sound sequence was found in this introductory dataset.</p>';
-
-      details.innerHTML = `
-        <p class="name-unmatched">
-          <strong>Unmatched letters:</strong>
-          ${escapeHtml(name.toUpperCase().split("").join(" · "))}.
-          No matching Sumerian reading was found.
+   
+  if (!matched.length) {
+    output.innerHTML = `
+      <p class="name-placeholder">
+        No matching sign reading was found for this name
+        in our current introductory dataset.
+      </p>
+    `;
+  
+    details.innerHTML = `
+      <div class="name-unmatched">
+        <p>
+          <strong>Letters not matched:</strong>
+          ${escapeHtml(name.toUpperCase().split("").join(" · "))}
         </p>
-      `;
-
-      return;
-    }
+  
+        <p>
+          This dataset contains a limited selection of Sumerian
+          signs and readings. It does not yet cover every possible
+          sound sequence.
+        </p>
+  
+        <p>
+          No match does not mean that your name could never be
+          explored using cuneiform signs. It only means that
+          our current dataset does not provide a suitable
+          introductory match.
+        </p>
+  
+        <p>
+          Sumerian cuneiform was not an alphabet designed for
+          modern names. Any result from this activity is an
+          exploration of sign readings, not a historical spelling
+          or a translation.
+        </p>
+  
+        <a class="text-link"
+           href="${escapeHtml(base + "/translator/")}">
+          Explore the Cuneiform Explorer →
+        </a>
+      </div>
+    `;
+  
+    return;
+  }
 
     output.innerHTML = `
       <div class="name-result-signs" lang="sux">
