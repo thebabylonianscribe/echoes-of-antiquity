@@ -54,7 +54,11 @@
       </span>
     </a>
 
-    <nav aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="site-navigation" aria-label="Main navigation">
       <a href="{{ '/' | relative_url }}">Home</a>
       <a href="{{ '/discover/' | relative_url }}">Explore</a>
       <a href="{{ '/transliterator/' | relative_url }}">Cuneiform</a>
@@ -184,5 +188,40 @@
   updateProgress();
 })();
 </script>
+
+  <script>
+  (function () {
+    const header = document.querySelector(".site-header");
+    const toggle = header && header.querySelector(".menu-toggle");
+    const nav = header && header.querySelector("#site-navigation");
+    if (!toggle || !nav) return;
+
+    function closeMenu() {
+      header.classList.remove("menu-open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation menu");
+    }
+
+    toggle.addEventListener("click", function () {
+      const isOpen = toggle.getAttribute("aria-expanded") === "true";
+      header.classList.toggle("menu-open", !isOpen);
+      toggle.setAttribute("aria-expanded", String(!isOpen));
+      toggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+    });
+
+    nav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 760) closeMenu();
+    });
+  })();
+  </script>
+
 </body>
 </html>
