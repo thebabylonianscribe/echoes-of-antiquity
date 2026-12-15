@@ -140,7 +140,7 @@ Cuneiform was not simply an alphabet. It used different types of signs, includin
 
 It was later adapted to write several languages, including Akkadian.
 
-Explore the signs and their history in our <a href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a>.
+Explore documented readings and their signs with our <a href="{{ '/transliterator/' | relative_url }}">Cuneiform Transliteration Converter</a>.
 
 ## Sumerian Achievements and Inventions
 
