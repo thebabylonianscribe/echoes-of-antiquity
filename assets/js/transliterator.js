@@ -111,7 +111,7 @@
     // because other signs also carry logographic values for the same form.
     const tokenKey = normalize(token);
     const exactUnicodeName = all.filter(item => {
-      const label = normalize(item.signName).replace(/^cuneiform sign\\s+/, "");
+      const label = normalize(item.signName).replace(/^cuneiform sign\s+/, "");
       return label === tokenKey;
     });
 
