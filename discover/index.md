@@ -1,15 +1,15 @@
 ---
 layout: default
-title: Discover
+title: Explore
 description: Explore ancient civilizations, writing systems, myths, literature and everyday life in the ancient world.
 permalink: /discover/
 ---
 
 <section class="page-heading">
-  <p class="eyebrow">DISCOVER THE ANCIENT WORLD</p>
-  <h1>Stories from the past.</h1>
+  <p class="eyebrow">EXPLORE THE ANCIENT WORLD</p>
+  <h1>Find answers. Discover the past.</h1>
   <p class="hero-copy">
-    Explore the people, ideas, inventions and everyday experiences
+    Find clear introductions to the people, ideas, inventions and everyday experiences
     that shaped the earliest civilizations.
   </p>
 </section>
