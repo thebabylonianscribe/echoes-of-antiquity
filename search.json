@@ -17,7 +17,7 @@ permalink: /search.json
 {% endfor %}
 {% for item in site.pages %}
   {% assign public_page = false %}
-  {% if item.url == "/discover/" or item.url == "/learn/" or item.url == "/experience/" or item.url == "/transliterator/" or item.url == "/about/" %}
+  {% if item.url == "/discover/" or item.url == "/learn/" or item.url == "/experience/" or item.url == "/transliterator/" or item.url == "/vocabulary/" or item.url == "/about/" %}
     {% assign public_page = true %}
   {% elsif item.url contains "/discover/" or item.url contains "/learn/" or item.url contains "/experience/" or item.url contains "/transliterator/" %}
     {% assign public_page = true %}
@@ -29,7 +29,7 @@ permalink: /search.json
       "url": {{ item.url | relative_url | jsonify }},
       "description": {{ item.description | default: item.excerpt | strip_html | normalize_whitespace | truncate: 240 | jsonify }},
       "content": {{ item.content | strip_html | normalize_whitespace | truncate: 5000 | jsonify }},
-      "type": {% if item.url contains "/learn/" %}"Learning Path"{% elsif item.url contains "/experience/" %}"Experience"{% elsif item.url contains "/transliterator/" %}"Cuneiform Tool"{% elsif item.url contains "/discover/" %}"Explore"{% else %}"Page"{% endif %}
+      "type": {% if item.url contains "/learn/" %}"Learning Path"{% elsif item.url contains "/experience/" %}"Experience"{% elsif item.url contains "/transliterator/" %}"Cuneiform Tool"{% elsif item.url contains "/vocabulary/" %}"Daily Vocabulary"{% elsif item.url contains "/discover/" %}"Explore"{% else %}"Page"{% endif %}
     }
     {% assign first_item = false %}
   {% endif %}
