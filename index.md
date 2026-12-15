@@ -1,136 +1,114 @@
 ---
 layout: default
 title: Explore the Ancient World
+description: Find clear answers to questions about ancient Mesopotamia, Sumerian writing, mythology and everyday life. Explore stories, learning paths and interactive activities.
 permalink: /
 ---
 
-<section class="hero">
-  <p class="eyebrow">Discover the world that came before us</p>
-
-  <h1>Echoes of<br><em>Antiquity.</em></h1>
-
+<section class="hero home-hero">
+  <p class="eyebrow">A FIELD GUIDE TO THE ANCIENT WORLD</p>
+  <h1>Read the signs.<br><em>Discover the world.</em></h1>
   <p class="hero-copy">
-    Step into the ancient world through forgotten stories, remarkable discoveries,
-    interactive experiences and the traces left by early civilizations.
+    Have a question about the ancient world? Start here. Explore the people,
+    ideas, writing and everyday lives behind the first civilizations.
   </p>
-
-  <a class="button" href="{{ '/learn/' | relative_url }}">
-    Start exploring <span aria-hidden="true">↗</span>
+  <a class="button" href="#start-here">
+    Find what you're curious about <span aria-hidden="true">↓</span>
   </a>
-
-  <p class="hero-note">
-    No history background required. Just curiosity.
-  </p>
+  <p class="hero-note">No history background required. Just curiosity.</p>
 </section>
 
-<section class="feature-grid" aria-label="Explore the ancient world">
-
-  <a class="feature-card" href="{{ '/discover/' | relative_url }}">
-    <span class="card-index">01 / DISCOVER</span>
-    <span class="feature-sign">𒀭</span>
-    <h2>Stories of the past</h2>
-    <p>
-      Meet ancient people, explore forgotten cities and uncover the stories
-      behind the world's earliest civilizations.
-    </p>
-    <span class="text-link">Discover ancient history →</span>
-  </a>
-
-  <a class="feature-card" href="{{ '/transliterator/' | relative_url }}">
-    <span class="card-index">02 / EXPLORE</span>
-    <span class="feature-sign">𒆠</span>
-    <h2>Explore cuneiform writing</h2>
-    <p>
-      Convert documented Sumerian readings into cuneiform signs, compare
-      possible sign values and explore the writing system.
-    </p>
-    <span class="text-link">Open the Transliteration Converter →</span>
-  </a>
-
-  <a class="feature-card" id="experience" href="{{ '/experience/' | relative_url }}">
-    <span class="card-index">03 / EXPERIENCE</span>
-    <span class="feature-sign">𒈗</span>
-    <h2>History you can experience</h2>
-    <p>
-      Take on challenges, test your knowledge and experience the ancient
-      world through interactive activities.
-    </p>
-    <span class="text-link">Try the Ancient Message Challenge →</span>
-  </a>
-
-  <a class="feature-card" href="{{ '/learn/' | relative_url }}">
-    <span class="card-index">04 / LEARN</span>
-    <span class="feature-sign">𒂍</span>
-    <h2>Learn at your own pace</h2>
-    <p>
-      Build your understanding with accessible guides, explanations and
-      learning resources for curious minds.
-    </p>
-    <span class="text-link">Explore learning resources →</span>
-  </a>
-
-</section>
-
-<section class="intro-row" id="cuneiform">
-  <div>
-    <p class="eyebrow">Start with Mesopotamia</p>
-    <h2>Before books,<br>there were clay tablets.</h2>
+<section class="home-questions" id="start-here" aria-labelledby="questions-title">
+  <div class="section-heading">
+    <p class="eyebrow">START WITH A QUESTION</p>
+    <h2 id="questions-title">What would you like to discover?</h2>
+    <p>Choose a question and go straight to a useful introduction.</p>
   </div>
 
-  <div>
-    <p>
-      Thousands of years ago, people in Mesopotamia developed one of the
-      world's earliest writing systems. They used clay tablets to record
-      transactions, tell stories, preserve knowledge and communicate across
-      generations.
-    </p>
-    <p>
-      Their marks still speak to us today. Begin exploring the signs,
-      words and world of Sumerian cuneiform.
-    </p>
-    <a class="text-link" href="{{ '/transliterator/' | relative_url }}">
-      Try the Cuneiform Transliteration Converter →
+  <div class="home-question-grid">
+    <a class="home-question-card" href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">
+      <span class="card-index">PLACE & HISTORY</span>
+      <span class="home-question-sign" aria-hidden="true">𒀭</span>
+      <h3>Where was ancient Mesopotamia?</h3>
+      <p>Find the rivers, landscapes and cities that shaped this ancient region.</p>
+      <span class="text-link">Explore Mesopotamia →</span>
+    </a>
+
+    <a class="home-question-card" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
+      <span class="card-index">WRITING & KNOWLEDGE</span>
+      <span class="home-question-sign" aria-hidden="true">𒁹</span>
+      <h3>How did writing begin?</h3>
+      <p>Discover why people began pressing signs into clay and what their tablets recorded.</p>
+      <span class="text-link">Discover the first writing →</span>
+    </a>
+
+    <a class="home-question-card" href="{{ '/discover/sumerian-civilization/' | relative_url }}">
+      <span class="card-index">PEOPLE & CIVILIZATIONS</span>
+      <span class="home-question-sign" aria-hidden="true">𒈗</span>
+      <h3>Who were the Sumerians?</h3>
+      <p>Meet the people, city-states and traditions of southern Mesopotamia.</p>
+      <span class="text-link">Meet the Sumerians →</span>
+    </a>
+
+    <a class="home-question-card" href="{{ '/discover/gilgamesh-humanitys-first-great-hero/' | relative_url }}">
+      <span class="card-index">MYTHS & LITERATURE</span>
+      <span class="home-question-sign" aria-hidden="true">𒄑</span>
+      <h3>Who was Gilgamesh?</h3>
+      <p>Explore the legendary king and the ancient story of friendship, loss and mortality.</p>
+      <span class="text-link">Read the Epic's story →</span>
     </a>
   </div>
 </section>
 
-<section class="intro-row" id="stories">
-  <div>
-    <p class="eyebrow">Stories worth rediscovering</p>
-    <h2>The ancient world<br>was full of life.</h2>
+<section class="home-tools" aria-labelledby="tools-title">
+  <div class="section-heading">
+    <p class="eyebrow">LEARN BY DOING</p>
+    <h2 id="tools-title">Explore it for yourself.</h2>
+    <p>Go beyond reading with tools and activities inspired by ancient sources.</p>
   </div>
 
-  <div>
-    <p>
-      Ancient history is more than kings, battles and dates. It is also
-      about students learning to write, merchants keeping accounts,
-      families telling stories and ordinary people playing games.
-    </p>
-    <p>
-      We bring these human stories into focus, making the distant past
-      easier to understand and more exciting to explore.
-    </p>
-    <a class="text-link" href="{{ '/learn/' | relative_url }}">
-      Begin your journey →
-    </a>
+  <div class="home-tools-grid">
+    <article class="home-tool">
+      <p class="eyebrow">CUNEIFORM TOOL</p>
+      <h3>What do these signs mean?</h3>
+      <p>Look up documented Sumerian readings, compare candidate signs and convert transliteration into cuneiform.</p>
+      <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Open the Cuneiform Transliteration Converter →</a>
+    </article>
+
+    <article class="home-tool">
+      <p class="eyebrow">CREATIVE ACTIVITY</p>
+      <h3>What would my name look like?</h3>
+      <p>Try a modern sound-matching activity that uses signs from the introductory Sumerian dataset.</p>
+      <a class="text-link" href="{{ '/experience/name-in-cuneiform/' | relative_url }}">Write your name in cuneiform →</a>
+    </article>
+
+    <article class="home-tool">
+      <p class="eyebrow">ANCIENT GAMES</p>
+      <h3>How did people play in Ur?</h3>
+      <p>Explore the Royal Game of Ur and what its surviving board and evidence can tell us.</p>
+      <a class="text-link" href="{{ '/experience/royal-game-of-ur/' | relative_url }}">Explore the Royal Game of Ur →</a>
+    </article>
+
+    <article class="home-tool">
+      <p class="eyebrow">GUIDED STUDY</p>
+      <h3>Where should I begin?</h3>
+      <p>Follow a beginner-friendly sequence through Mesopotamian geography, cities, Sumerian culture and writing.</p>
+      <a class="text-link" href="{{ '/learn/' | relative_url }}">Start a Learning Path →</a>
+    </article>
   </div>
 </section>
 
-<section class="intro-row">
+<section class="home-editorial-note">
   <div>
-    <p class="eyebrow">Our approach</p>
-    <h2>Curiosity first.<br>Context always.</h2>
+    <p class="eyebrow">OUR APPROACH</p>
+    <h2>Curiosity first.<br><em>Context always.</em></h2>
   </div>
-
   <div>
     <p>
-      The ancient world is complex. Words, signs, objects and historical
-      accounts can have different interpretations depending on their
-      context.
+      Ancient words, signs and objects can carry different meanings depending
+      on their context. We make the past approachable while distinguishing
+      documented evidence, interpretation and learning activities.
     </p>
-    <p>
-      We aim to make ancient history accessible without hiding uncertainty
-      or presenting learning tools as definitive scholarly translations.
-    </p>
+    <a class="text-link" href="{{ '/about/' | relative_url }}">How we approach ancient history →</a>
   </div>
 </section>
