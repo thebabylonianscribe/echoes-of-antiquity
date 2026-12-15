@@ -60,6 +60,6 @@ description: Convert documented Sumerian transliterations into cuneiform signs u
 <section class="translit-notes">
   <p class="eyebrow">SCOPE AND LIMITATIONS</p>
   <p><strong>This is a sign lookup tool, not a translator.</strong> It matches individual transliteration tokens to readings documented in the selected dataset. It does not analyze Sumerian grammar, determine context, or translate complete sentences.</p>
-  <p>Some readings correspond to more than one sign. Ambiguous matches are displayed as alternatives instead of being silently resolved. Tokens without a documented match remain marked as unknown.</p>
+  <p>Some readings correspond to more than one sign. The converter does not guess: it displays the documented candidates and lets you select one using the surrounding context. A manual selection is not an automatic scholarly determination. Tokens without a documented match remain marked as unknown.</p>
   <p>The current repository dataset contains Sumerian and a small number of Elamite readings, but no verified Akkadian reading records. Akkadian conversion will remain unavailable until a separate, reviewed Akkadian dataset is added.</p>
 </section>
