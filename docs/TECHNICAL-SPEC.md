@@ -1,4 +1,4 @@
-# Technical specification — Sumerian Cuneiform Explorer MVP
+# Technical specification — Cuneiform Transliteration Converter MVP
 
 **Project:** Echoes of Antiquity  
 **Release:** Prototype 0.1  
@@ -8,13 +8,12 @@
 
 ## 1. Product definition
 
-A free, static, browser-based reference tool for looking up a small, curated set of Sumerian cuneiform signs, their common transliterations and introductory English glosses. It is a lookup and learning aid, not an automatic translator of sentences or tablet photographs.
+A free, static, browser-based learning tool that matches documented Sumerian transliteration tokens to cuneiform signs. It displays preferred values, alternative documented candidates and introductory glosses. It is a sign lookup aid, not a grammatical or sentence translator.
 
 ## 2. MVP scope
 
 ### Included
 - Search by Sumerian lemma or transliteration to find associated sign records.
-- Search by Unicode cuneiform character, sign name or reading to find sign records and English glosses.
 - Academic spellings retained in displayed records; tolerant search accepts simplified variants where normalization is safe (e.g. š/sh and ĝ/g).
 - Display Unicode sign, sign ID/code point, conventional name, readings, glosses, contextual note and record status.
 - Responsive editorial interface, keyboard-accessible native controls, clear empty/error states.
@@ -30,7 +29,7 @@ A free, static, browser-based reference tool for looking up a small, curated set
 ## 3. User journeys
 
 1. **Transliteration → signs:** enter a lemma or reading (e.g. `dingir`); see the linked sign, readings and glosses.
-2. **Signs → English:** paste a Unicode sign or search its name/reading; see sign identity and introductory glosses.
+2. **Ambiguous readings:** review documented candidate signs and select one manually using the surrounding context.
 3. **No result:** receive a helpful empty state with example searches; no fabricated match.
 
 ## 4. Information architecture
@@ -132,5 +131,5 @@ Potential research starting points (not blanket permission to reuse data): CDLI 
 
 - The initial sample is deliberately tiny and its records carry a review warning. Do not describe it as a validated lexicon.
 - Current query matching is substring-based and intentionally simple; it is not morphological analysis, lemmatization or transliteration parsing.
-- `baseurl` must match the repository path for project sites (for example `/ancient-world`) and be blank for a `username.github.io` repository. Asset links use Jekyll `relative_url`; the translator reads the generated `SITE_BASEURL` value for JSON requests.
+- `baseurl` must match the repository path for project sites (for example `/ancient-world`) and be blank for a `username.github.io` repository. Asset links use Jekyll `relative_url`; the converter reads the generated `SITE_BASEURL` value for JSON requests.
 - Font rendering of cuneiform depends on installed/browser fonts. Test on target platforms and bundle a properly licensed font if needed.
