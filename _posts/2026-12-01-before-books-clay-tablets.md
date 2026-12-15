@@ -248,8 +248,8 @@ permalink: /discover/before-books-clay-tablets/
 
   <p>
     Curious about the signs themselves? Visit our
-    <a href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a>
-    to explore signs and introductory Sumerian vocabulary.
+    <a href="{{ '/transliterator/' | relative_url }}">Cuneiform Transliteration Converter</a>
+    to explore documented readings and their cuneiform signs.
   </p>
 
   <h2>References and further reading</h2>
