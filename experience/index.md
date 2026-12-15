@@ -55,8 +55,8 @@ permalink: /experience/
   <p id="result-score" class="result-score"></p><p id="result-message"></p>
   <button id="challenge-restart" class="challenge-next" type="button">Try again</button>
   <a class="text-link"
-   href="{{ '/translator/' | relative_url }}">
-  Explore the Cuneiform Explorer →
+   href="{{ '/transliterator/' | relative_url }}">
+  Try the Cuneiform Transliteration Converter →
 </a>
 </section>
 
