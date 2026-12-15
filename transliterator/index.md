@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sumerian Cuneiform Converter
+title: Cuneiform Transliteration Converter
 permalink: /transliterator/
 transliterator: true
 description: Convert documented Sumerian transliterations into cuneiform signs using the Echoes of Antiquity sign dataset.
