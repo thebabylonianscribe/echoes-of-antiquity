@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Learn
+title: Learning Paths
 description: Follow accessible learning paths through ancient civilizations, history, writing and culture.
 permalink: /learn/
 ---
 
 <section class="page-heading">
-  <p class="eyebrow">LEARN ABOUT THE ANCIENT WORLD</p>
+  <p class="eyebrow">LEARNING PATHS</p>
   <h1>Understand the past.<br><em>One step at a time.</em></h1>
   <p class="hero-copy">
     Follow guided learning paths, build your historical knowledge
