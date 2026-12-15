@@ -161,10 +161,14 @@
     return element;
   }
 
-  function renderCandidate(candidate, onSelect) {
-    const wrapper = createElement("button", "translit-candidate translit-candidate-choice");
+  function renderCandidate(candidate, onSelect, isSelected) {
+    const wrapper = createElement(
+      "button",
+      "translit-candidate translit-candidate-choice" + (isSelected ? " is-selected" : "")
+    );
     wrapper.type = "button";
     wrapper.setAttribute("aria-label", "Select " + candidate.signName + " " + candidate.unicode + " for this transliteration token");
+    wrapper.setAttribute("aria-pressed", String(Boolean(isSelected)));
     wrapper.addEventListener("click", onSelect);
     wrapper.appendChild(createElement("span", "translit-candidate-glyph", candidate.unicode));
 
@@ -191,7 +195,7 @@
 
     const list = createElement("div", "translit-secondary-list");
     candidates.forEach(candidate => {
-      list.appendChild(renderCandidate(candidate, () => onSelect(candidate)));
+      list.appendChild(renderCandidate(candidate, () => onSelect(candidate), false));
     });
     details.appendChild(list);
     return details;
@@ -249,7 +253,7 @@
               ? "Simplified alias for " + matches[0].aliasFor + " · preferred documented sign"
               : "Preferred documented sign"
         ));
-        right.appendChild(renderCandidate(matches[0], () => chooseCandidate(matches[0])));
+        right.appendChild(renderCandidate(matches[0], () => chooseCandidate(matches[0]), true));
         const secondary = renderSecondaryCandidates(remainingCandidates, chooseCandidate);
         if (secondary) right.appendChild(secondary);
       } else if (matches.length > 1) {
@@ -257,10 +261,8 @@
         outputParts.push("〔" + part + "?〕");
         left.appendChild(createElement("span", "translit-token-status", "Choose a candidate using the word and sentence context"));
         matches.concat(resolution.secondary).forEach(candidate => {
-          right.appendChild(renderCandidate(candidate, () => chooseCandidate(candidate)));
+          right.appendChild(renderCandidate(candidate, () => chooseCandidate(candidate), false));
         });
-        const secondary = null;
-        if (secondary) right.appendChild(secondary);
       } else {
         unknown += 1;
         outputParts.push("⟨" + part + "⟩");
@@ -291,7 +293,7 @@
     if (ambiguous) notes.push(ambiguous + " ambiguous");
     if (unknown) notes.push(unknown + " without a match");
     outputNote.textContent = notes.length
-      ? "Unresolved tokens are kept as placeholders. Review the primary candidates and secondary sign values below."
+      ? "Unresolved tokens are kept as placeholders. Review the documented candidate sign values below."
       : "Preferred sign values are shown first; other documented values remain available for review. This is a sign lookup, not a grammatical translation.";
     results.setAttribute("aria-busy", "false");
   }
