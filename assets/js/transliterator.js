@@ -106,16 +106,31 @@
     const all = uniqueSigns(signIndex.get(normalize(token)) || []);
     if (!all.length) return { selected: [], secondary: [] };
 
-    // A logographic value is more appropriate for a lexical lookup than a
-    // phonetic syllabogram. Keep syllabic-only readings available when needed.
+    // First prefer a sign whose Unicode name exactly matches the input.
+    // This can be syllabic (e.g. NE) and should not be discarded merely
+    // because other signs also carry logographic values for the same form.
+    const tokenKey = normalize(token);
+    const exactUnicodeName = all.filter(item => {
+      const label = normalize(item.signName).replace(/^cuneiform sign\\s+/, "");
+      return label === tokenKey;
+    });
+
+    if (exactUnicodeName.length) {
+      return {
+        selected: exactUnicodeName,
+        secondary: all.filter(item => !exactUnicodeName.some(match => match.unicode === item.unicode))
+      };
+    }
+
+    // If there is no exact Unicode-name match, prefer logographic values
+    // for lexical lookup, while keeping other documented values available.
     const logograms = all.filter(item => item.type === "logographic");
     const primaryPool = logograms.length ? logograms : all;
 
-    // Prefer the sign whose conventional name explicitly matches the input.
-    // This is a dataset-backed preference, not an arbitrary first-result rule.
+    // Prefer a conventional sign-name match when the Unicode name is not exact.
     const canonical = primaryPool.filter(item => item.exactConventionalName);
-
     const preferred = canonical.length ? canonical : primaryPool;
+
     return {
       selected: preferred,
       secondary: all.filter(item => !preferred.some(match => match.unicode === item.unicode))
