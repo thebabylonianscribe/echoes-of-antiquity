@@ -1,0 +1,38 @@
+/* Cuneiform Transliteration Converter */
+.translit-heading{max-width:760px;padding-bottom:28px}
+.translit-heading>p:last-child{color:var(--muted);max-width:650px}
+.translit-shell{border:1px solid var(--line);background:#fbf9f4;margin:0 0 24px}
+.translit-controls{padding:26px 30px 24px}
+.translit-language{max-width:320px;margin-bottom:24px}
+.translit-shell label{display:block;font:500 18px var(--serif);margin-bottom:9px}
+.translit-shell select,.translit-shell textarea{width:100%;border:1px solid var(--line);border-radius:0;background:#fff;color:var(--ink);font:14px var(--sans);padding:12px}
+.translit-shell select:focus,.translit-shell textarea:focus{outline:2px solid var(--terra);outline-offset:1px}
+.translit-shell textarea{resize:vertical;line-height:1.65;min-height:100px}
+.translit-hint{font-size:11px;color:var(--muted);margin:8px 0 0}
+.translit-actions{display:flex;gap:9px;margin-top:18px}
+.translit-actions button,.translit-copy{border:1px solid var(--ink);background:var(--ink);color:#fff;padding:12px 17px;font:600 11px var(--sans);letter-spacing:.04em;cursor:pointer}
+.translit-actions .translit-secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+.translit-actions button:hover,.translit-copy:hover{opacity:.82}
+.translit-output{padding:24px 30px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#f6f3ec}
+.translit-output-head,.translit-results-head{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.translit-output-head .eyebrow{margin:0}
+.translit-copy{padding:9px 12px}
+.translit-copy:disabled{opacity:.4;cursor:not-allowed}
+.translit-glyph-output{font:52px/1.5 'Noto Sans Cuneiform','Segoe UI Historic',serif;color:var(--terra);overflow-wrap:anywhere;min-height:78px;padding:10px 0}
+.translit-output-note{font-size:11px;color:var(--muted);margin:0}
+.translit-results-head{padding:13px 30px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.1em;color:var(--muted)}
+.translit-results{padding:0 30px}
+.translit-token{display:grid;grid-template-columns:minmax(90px, .7fr) minmax(0,2fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.translit-token:last-child{border-bottom:0}
+.translit-token-form{font:600 14px var(--sans);overflow-wrap:anywhere}
+.translit-token-status{display:block;font:10px var(--sans);letter-spacing:.08em;color:var(--muted);margin-top:5px;text-transform:uppercase}
+.translit-candidates{display:flex;flex-wrap:wrap;gap:10px 16px}
+.translit-candidate{display:flex;align-items:center;gap:8px;min-width:0}
+.translit-candidate-glyph{font:30px/1 'Noto Sans Cuneiform','Segoe UI Historic',serif;color:var(--terra)}
+.translit-candidate-detail{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.translit-candidate-detail strong{display:block;color:var(--ink);font-weight:600}
+.translit-empty{padding:24px 0;color:var(--muted);font-size:13px}
+.translit-notes{border-left:3px solid var(--terra);padding:12px 18px;margin:0 0 70px;color:var(--muted);font-size:12px;max-width:850px}
+.translit-notes strong{color:var(--ink)}
+.translit-notes p:last-child{margin-bottom:0}
+@media(max-width:600px){.translit-controls{padding:22px 18px}.translit-output{padding:20px 18px}.translit-results-head{padding:12px 18px}.translit-results{padding:0 18px}.translit-token{grid-template-columns:1fr;gap:10px}.translit-glyph-output{font-size:42px}.translit-output-head,.translit-results-head{align-items:flex-start}}
