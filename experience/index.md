@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Ancient Message Challenge
+title: Experiences
 description: Interpret a fictionalized administrative message inspired by the kinds of records kept in ancient Mesopotamia.
 permalink: /experience/
 ---
 
 <section class="page-heading experience-heading">
-  <p class="eyebrow">EXPERIENCE · INTERACTIVE CHALLENGE</p>
-  <h1>Ancient Message<br><em>Challenge.</em></h1>
-  <p class="hero-copy">Read a sequence of Sumerian cuneiform signs, use the vocabulary guide, and test what you can identify.</p>
+  <p class="eyebrow">INTERACTIVE EXPERIENCES</p>
+  <h1>Explore the past.<br><em>Take part.</em></h1>
+  <p class="hero-copy">Try interactive activities inspired by ancient writing, daily life, games and the people of Mesopotamia.</p>
 </section>
 
 <section class="message-intro">
