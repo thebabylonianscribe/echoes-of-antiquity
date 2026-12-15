@@ -28,10 +28,6 @@
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
-  {% if page.translator %}
-  <link rel="stylesheet" href="{{ '/assets/css/translator.css' | relative_url }}">
-  {% endif %}
-
   {% if page.transliterator %}
   <link rel="stylesheet" href="{{ '/assets/css/transliterator.css' | relative_url }}">
   {% endif %}
@@ -58,7 +54,6 @@
     <nav aria-label="Main navigation">
       <a href="{{ '/' | relative_url }}">Home</a>
       <a href="{{ '/discover/' | relative_url }}">Discover</a>
-      <a href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a>
       <a href="{{ '/transliterator/' | relative_url }}">Cuneiform Converter</a>
       <a href="{{ '/experience/' | relative_url }}">Experience</a>
       <a href="{{ '/learn/' | relative_url }}">Learn</a>
@@ -76,17 +71,12 @@
     <span>Curiosity, with context.</span>
     <nav class="footer-nav" aria-label="Footer navigation">
       <a href="{{ '/discover/' | relative_url }}">Discover</a>
-      <a href="{{ '/translator/' | relative_url }}">Cuneiform Explorer</a>
       <a href="{{ '/transliterator/' | relative_url }}">Cuneiform Converter</a>
       <a href="{{ '/experience/' | relative_url }}">Experience</a>
       <a href="{{ '/learn/' | relative_url }}">Learn</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
     </nav>
   </footer>
-
-  {% if page.translator %}
-  <script src="{{ '/assets/js/translator.js' | relative_url }}" defer></script>
-  {% endif %}
 
   {% if page.transliterator %}
   <script src="{{ '/assets/js/transliterator.js' | relative_url }}" defer></script>
