@@ -16,6 +16,7 @@
   let signIndex = new Map();
   let datasetReady = false;
   let currentOutput = "";
+  const manualSelections = new Map();
 
   const baseUrl = (window.SITE_BASEURL || "").replace(/\/$/, "");
   const dataUrl = baseUrl + "/data/sumerian-signs.json";
@@ -160,8 +161,11 @@
     return element;
   }
 
-  function renderCandidate(candidate) {
-    const wrapper = createElement("div", "translit-candidate");
+  function renderCandidate(candidate, onSelect) {
+    const wrapper = createElement("button", "translit-candidate translit-candidate-choice");
+    wrapper.type = "button";
+    wrapper.setAttribute("aria-label", "Select " + candidate.signName + " " + candidate.unicode + " for this transliteration token");
+    wrapper.addEventListener("click", onSelect);
     wrapper.appendChild(createElement("span", "translit-candidate-glyph", candidate.unicode));
 
     const detail = createElement("span", "translit-candidate-detail");
@@ -175,7 +179,7 @@
     return wrapper;
   }
 
-  function renderSecondaryCandidates(candidates) {
+  function renderSecondaryCandidates(candidates, onSelect) {
     if (!candidates.length) return null;
 
     const details = createElement("details", "translit-secondary");
@@ -186,7 +190,9 @@
     ));
 
     const list = createElement("div", "translit-secondary-list");
-    candidates.forEach(candidate => list.appendChild(renderCandidate(candidate)));
+    candidates.forEach(candidate => {
+      list.appendChild(renderCandidate(candidate, () => onSelect(candidate)));
+    });
     details.appendChild(list);
     return details;
   }
@@ -210,8 +216,21 @@
       }
 
       tokenCount += 1;
+      const tokenIndex = tokenCount;
       const resolution = resolveMatches(part);
-      const matches = resolution.selected;
+      const allCandidates = resolution.selected.concat(resolution.secondary);
+      const manualUnicode = manualSelections.get(tokenIndex);
+      const manuallyChosen = manualUnicode
+        ? allCandidates.find(candidate => candidate.unicode === manualUnicode)
+        : null;
+      const matches = manuallyChosen ? [manuallyChosen] : resolution.selected;
+      const remainingCandidates = manuallyChosen
+        ? allCandidates.filter(candidate => candidate.unicode !== manuallyChosen.unicode)
+        : resolution.secondary;
+      const chooseCandidate = candidate => {
+        manualSelections.set(tokenIndex, candidate.unicode);
+        convert();
+      };
       const row = createElement("div", "translit-token");
       const left = createElement("div", "translit-token-left");
       left.appendChild(createElement("div", "translit-token-form", part));
@@ -224,19 +243,23 @@
         left.appendChild(createElement(
           "span",
           "translit-token-status",
-          matches[0].aliasFor
-            ? "Simplified alias for " + matches[0].aliasFor + " · preferred documented sign"
-            : "Preferred documented sign"
+          manuallyChosen
+            ? "Selected by you · confirm using context"
+            : matches[0].aliasFor
+              ? "Simplified alias for " + matches[0].aliasFor + " · preferred documented sign"
+              : "Preferred documented sign"
         ));
-        right.appendChild(renderCandidate(matches[0]));
-        const secondary = renderSecondaryCandidates(resolution.secondary);
+        right.appendChild(renderCandidate(matches[0], () => chooseCandidate(matches[0])));
+        const secondary = renderSecondaryCandidates(remainingCandidates, chooseCandidate);
         if (secondary) right.appendChild(secondary);
       } else if (matches.length > 1) {
         ambiguous += 1;
         outputParts.push("〔" + part + "?〕");
-        left.appendChild(createElement("span", "translit-token-status", matches.length + " primary candidates"));
-        matches.forEach(candidate => right.appendChild(renderCandidate(candidate)));
-        const secondary = renderSecondaryCandidates(resolution.secondary);
+        left.appendChild(createElement("span", "translit-token-status", "Choose a candidate using the word and sentence context"));
+        matches.concat(resolution.secondary).forEach(candidate => {
+          right.appendChild(renderCandidate(candidate, () => chooseCandidate(candidate)));
+        });
+        const secondary = null;
         if (secondary) right.appendChild(secondary);
       } else {
         unknown += 1;
@@ -298,6 +321,7 @@
   }
 
   convertButton.addEventListener("click", convert);
+  input.addEventListener("input", () => manualSelections.clear());
   input.addEventListener("keydown", event => {
     if (event.key === "Enter" && (event.ctrlKey || event.metaKey)) convert();
   });
