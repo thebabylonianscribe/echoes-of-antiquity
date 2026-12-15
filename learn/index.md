@@ -178,6 +178,6 @@ permalink: /learn/
   </p>
   <div class="learning-links">
     <a href="{{ '/discover/' | relative_url }}">Discover historical stories →</a>
-    <a href="{{ '/translator/' | relative_url }}">Explore cuneiform writing →</a>
+    <a href="{{ '/transliterator/' | relative_url }}">Try the Cuneiform Transliteration Converter →</a>
   </div>
 </section>
