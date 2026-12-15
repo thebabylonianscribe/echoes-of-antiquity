@@ -42,3 +42,6 @@
 .translit-candidate-choice:hover{background:#f6f3ec;border-color:var(--line)}
 .translit-candidate-choice:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
 .translit-secondary-list .translit-candidate-choice{margin:4px 8px 4px 0}
+
+.translit-candidate-choice.is-selected{background:#f6f3ec;border-color:var(--terra)}
+.translit-candidate-choice.is-selected .translit-candidate-detail strong::after{content:" · selected";font-weight:400;color:var(--terra)}
