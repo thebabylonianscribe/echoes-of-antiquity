@@ -36,3 +36,9 @@
 .translit-notes strong{color:var(--ink)}
 .translit-notes p:last-child{margin-bottom:0}
 @media(max-width:600px){.translit-controls{padding:22px 18px}.translit-output{padding:20px 18px}.translit-results-head{padding:12px 18px}.translit-results{padding:0 18px}.translit-token{grid-template-columns:1fr;gap:10px}.translit-glyph-output{font-size:42px}.translit-output-head,.translit-results-head{align-items:flex-start}}
+
+/* Ambiguous readings are selectable by the visitor, never silently auto-resolved. */
+.translit-candidate-choice{appearance:none;text-align:left;font:inherit;background:transparent;border:1px solid transparent;padding:7px;cursor:pointer;border-radius:2px}
+.translit-candidate-choice:hover{background:#f6f3ec;border-color:var(--line)}
+.translit-candidate-choice:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.translit-secondary-list .translit-candidate-choice{margin:4px 8px 4px 0}
