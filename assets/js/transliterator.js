@@ -51,6 +51,14 @@
           conventional: Array.isArray(sign.names && sign.names.conventional)
             ? sign.names.conventional.map(normalize)
             : [],
+          exactConventionalName: (() => {
+            const unicodeName = normalize(sign.names && sign.names.unicode || "");
+            const signLabel = unicodeName.replace(/^cuneiform sign\\s+/, "");
+            const aliases = Array.isArray(sign.names && sign.names.conventional)
+              ? sign.names.conventional.map(normalize)
+              : [];
+            return aliases.includes(signLabel);
+          })(),
           type: reading.type || "reading",
           status: reading.status,
           meanings: Array.isArray(reading.meanings) ? reading.meanings : []
@@ -88,9 +96,7 @@
 
     // Prefer the sign whose conventional name explicitly matches the input.
     // This is a dataset-backed preference, not an arbitrary first-result rule.
-    const canonical = primaryPool.filter(item =>
-      item.conventional.includes(normalize(token))
-    );
+    const canonical = primaryPool.filter(item => item.exactConventionalName);
 
     const preferred = canonical.length ? canonical : primaryPool;
     return {
