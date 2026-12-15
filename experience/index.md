@@ -3,6 +3,7 @@ layout: default
 title: Experiences
 description: Interpret a fictionalized administrative message inspired by the kinds of records kept in ancient Mesopotamia.
 permalink: /experience/
+cuneiform_learning: true
 ---
 
 <section class="page-heading experience-heading">
