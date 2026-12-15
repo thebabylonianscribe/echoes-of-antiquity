@@ -18,6 +18,20 @@ permalink: /
   <p class="hero-note">No history background required. Just curiosity.</p>
 </section>
 
+<section class="site-search" aria-labelledby="site-search-title">
+  <div class="site-search-inner">
+    <p class="eyebrow">SEARCH THE COLLECTION</p>
+    <h2 id="site-search-title">What are you curious about?</h2>
+    <label class="visually-hidden" for="site-search-input">Search articles, lessons and experiences</label>
+    <div class="site-search-control">
+      <input id="site-search-input" type="search" placeholder="Try “Gilgamesh”, “cuneiform” or “daily life”" autocomplete="off">
+      <span aria-hidden="true">⌕</span>
+    </div>
+    <p class="site-search-hint">Search across articles, learning paths and interactive experiences.</p>
+    <div id="site-search-results" class="site-search-results" aria-live="polite" aria-atomic="true"></div>
+  </div>
+</section>
+
 <section class="home-questions" id="start-here" aria-labelledby="questions-title">
   <div class="section-heading">
     <p class="eyebrow">START WITH A QUESTION</p>
