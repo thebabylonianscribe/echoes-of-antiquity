@@ -57,7 +57,7 @@
             const aliases = Array.isArray(sign.names && sign.names.conventional)
               ? sign.names.conventional.map(normalize)
               : [];
-            return aliases.includes(signLabel);
+            return Boolean(signLabel) && !/[\\s×]/u.test(signLabel) && aliases.includes(signLabel);
           })(),
           type: reading.type || "reading",
           status: reading.status,
