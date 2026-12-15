@@ -104,6 +104,13 @@ permalink: /
     </article>
 
     <article class="home-tool">
+      <p class="eyebrow">DAILY VOCABULARY</p>
+      <h3>Discover a word from the ancient world.</h3>
+      <p>Explore a featured word, cuneiform sign or historical term through a visual daily entry.</p>
+      <a class="text-link" href="{{ '/vocabulary/' | relative_url }}">See the Vocabulary of the Day →</a>
+    </article>
+
+    <article class="home-tool">
       <p class="eyebrow">GUIDED STUDY</p>
       <h3>Where should I begin?</h3>
       <p>Follow a beginner-friendly sequence through Mesopotamian geography, cities, Sumerian culture and writing.</p>
