@@ -149,9 +149,10 @@
     const record = research[sign.id];
     const title = sign.name;
     const status = record?.record_status || sign.record_status || 'provisional';
-    const summary = record
-      ? (record.meanings || []).filter(item => item.language === 'Sumerian').flatMap(item => item.gloss || []).slice(0, 5)
-      : sign.glosses;
+    const summary = (sign.readings || [])
+      .filter(item => item.is_indexable === true)
+      .flatMap(item => item.meanings || [])
+      .slice(0, 5);
 
     return `<article class="result-card">
       <div class="result-glyph" lang="sux">${escapeHtml(sign.unicode)}</div>
@@ -164,38 +165,46 @@
     </article>`;
   }
 
-  function searchTermsFor(sign) {
-    const terms = new Set();
-    const add = value => {
-      const normalized = normalize(value);
-      if (normalized) terms.add(normalized);
-    };
+ function searchTermsFor(sign) {
+  const terms = new Set();
 
-    // Conventional sign names are separate search terms: AN / DINGIR, not one phrase.
+  const add = value => {
+    const normalized = normalize(value);
+    if (normalized) terms.add(normalized);
+  };
+
+  const indexableReadings = (sign.readings || [])
+    .filter(item => item.is_indexable === true);
+
+  // In "from-signs" mode, include conventional sign names.
+  if (mode === 'from-signs') {
     (sign.names?.conventional || []).forEach(add);
     add(sign.names?.unicode);
     add(sign.id);
-    (sign.readings || []).forEach(item => {
-      add(item.form);
-      (item.meanings || []).forEach(add);
-      (item.alternatives || []).forEach(add);
-    });
-
-    // Add matching introductory dictionary lemmas and their reading variants.
-    words.filter(word => (word.sign_ids || []).includes(sign.id)).forEach(word => {
-      add(word.lemma);
-      add(word.normalized);
-      (word.readings || []).forEach(add);
-      (word.glosses || []).forEach(add);
-    });
-
-    // Include audited research spellings, without treating Akkadian equivalents as Sumerian readings.
-    const record = research[sign.id];
-    (record?.readings || []).forEach(item => add(item.form));
-    (record?.meanings || []).filter(item => item.language === 'Sumerian').forEach(item => add(item.lemma));
-
-    return [...terms];
   }
+
+  // Only explicitly indexable readings enter lexical search.
+  indexableReadings.forEach(item => {
+    add(item.form);
+    (item.meanings || []).forEach(add);
+    (item.alternatives || []).forEach(add);
+  });
+
+  // Supplement with introductory dictionary entries.
+  // Do not associate words with signs that have no indexable readings.
+  if (indexableReadings.length) {
+    words
+      .filter(word => (word.sign_ids || []).includes(sign.id))
+      .forEach(word => {
+        add(word.lemma);
+        add(word.normalized);
+        (word.readings || []).forEach(add);
+        (word.glosses || []).forEach(add);
+      });
+  }
+
+  return [...terms];
+}
 
   function render() {
     const rawQuery = input.value.trim();
@@ -209,9 +218,17 @@
     }
 
     let matchedSigns;
-    if (glyphQuery && /[\u{12000}-\u{1254F}]/u.test(glyphQuery)) {
-      matchedSigns = signs.filter(sign => normalizeGlyph(sign.unicode) === glyphQuery);
-    } else {
+   if (glyphQuery && /[\u{12000}-\u{1254F}]/u.test(glyphQuery)) {
+  const glyphs = [...new Set(Array.from(glyphQuery))];
+
+  matchedSigns = glyphs
+    .flatMap(glyph =>
+      signs.filter(sign => normalizeGlyph(sign.unicode) === glyph)
+    )
+    .filter((sign, index, array) =>
+      array.findIndex(item => item.id === sign.id) === index
+    );
+} else {
       const exact = signs.filter(sign => searchTermsFor(sign).includes(query));
       matchedSigns = exact.length ? exact : signs.filter(sign =>
         searchTermsFor(sign).some(value => value.startsWith(query))
