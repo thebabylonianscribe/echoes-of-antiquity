@@ -1,101 +1,129 @@
 ---
 layout: default
 title: Explore
-description: Explore ancient civilizations, writing systems, myths, literature and everyday life in the ancient world.
+description: Find clear answers about ancient Mesopotamia, Sumerian civilization, the origins of writing, ancient stories and everyday life.
 permalink: /discover/
 ---
 
 <section class="page-heading">
   <p class="eyebrow">EXPLORE THE ANCIENT WORLD</p>
-  <h1>Find answers. Discover the past.</h1>
+  <h1>Find an answer.<br><em>Follow your curiosity.</em></h1>
   <p class="hero-copy">
-    Find clear introductions to the people, ideas, inventions and everyday experiences
-    that shaped the earliest civilizations.
+    Start with a question, explore a subject or follow a story.
+    These introductions connect the people, places and ideas of the ancient world.
   </p>
 </section>
 
-<section class="discover-section">
-  <div class="section-heading">
-    <p class="eyebrow">01 / CIVILIZATIONS</p>
-    <h2>People, cities and empires</h2>
-    <p>Discover the societies that built the ancient world, from their first cities to their lasting legacies.</p>
-  </div>
+<nav class="explore-topic-nav" aria-label="Explore topics">
+  <a href="#civilizations">Civilizations</a>
+  <a href="#writing">Writing & knowledge</a>
+  <a href="#stories">Myths & literature</a>
+  <a href="#daily-life">Daily life & games</a>
+</nav>
 
+{% assign mesopotamia = site.posts | where: "url", "/discover/ancient-mesopotamia/" | first %}
+{% assign sumer = site.posts | where: "url", "/discover/sumerian-civilization/" | first %}
+<section class="discover-section" id="civilizations">
+  <div class="section-heading">
+    <p class="eyebrow">01 / PLACES & PEOPLE</p>
+    <h2>Where did the first cities flourish?</h2>
+    <p>Begin with the region and meet the people who built some of the ancient world's earliest urban societies.</p>
+  </div>
   <div class="discover-grid">
-    {% assign civilization_articles = site.categories.discover | where_exp: "article", "article.tags contains 'civilizations'" | sort: "date" | reverse %}
-    {% for article in civilization_articles %}
-      <article class="discover-card">
-        <span class="card-index">CIVILIZATIONS</span>
-        <h3><a href="{{ article.url | relative_url }}">{{ article.title }}</a></h3>
-        <p>{{ article.description }}</p>
-        <a class="text-link" href="{{ article.url | relative_url }}">Read the article →</a>
-      </article>
-    {% endfor %}
+    {% if mesopotamia %}
+    <article class="discover-card">
+      <span class="card-index">REGION & HISTORY</span>
+      <h3><a href="{{ mesopotamia.url | relative_url }}">{{ mesopotamia.title }}</a></h3>
+      <p>{{ mesopotamia.description }}</p>
+      <a class="text-link" href="{{ mesopotamia.url | relative_url }}">Explore Mesopotamia →</a>
+    </article>
+    {% endif %}
+    {% if sumer %}
+    <article class="discover-card">
+      <span class="card-index">CIVILIZATION</span>
+      <h3><a href="{{ sumer.url | relative_url }}">{{ sumer.title }}</a></h3>
+      <p>{{ sumer.description }}</p>
+      <a class="text-link" href="{{ sumer.url | relative_url }}">Meet the Sumerians →</a>
+    </article>
+    {% endif %}
   </div>
 </section>
 
-<section class="discover-section">
+{% assign tablets = site.posts | where: "url", "/discover/before-books-clay-tablets/" | first %}
+<section class="discover-section" id="writing">
   <div class="section-heading">
     <p class="eyebrow">02 / WRITING & KNOWLEDGE</p>
-    <h2>Ideas that changed the world</h2>
-    <p>Explore the origins of writing, record keeping, learning and knowledge.</p>
+    <h2>How did people begin to write?</h2>
+    <p>Explore the clay tablets and early record-keeping practices that changed how people organized and preserved information.</p>
   </div>
-
   <div class="discover-grid">
-    {% assign writing_articles = site.categories.discover | where_exp: "article", "article.tags contains 'writing'" | sort: "date" | reverse %}
-    {% for article in writing_articles %}
-      <article class="discover-card">
-        <span class="card-index">WRITING & KNOWLEDGE</span>
-        <h3><a href="{{ article.url | relative_url }}">{{ article.title }}</a></h3>
-        <p>{{ article.description }}</p>
-        <a class="text-link" href="{{ article.url | relative_url }}">Read the article →</a>
-      </article>
-    {% endfor %}
+    {% if tablets %}
+    <article class="discover-card">
+      <span class="card-index">THE ORIGINS OF WRITING</span>
+      <h3><a href="{{ tablets.url | relative_url }}">{{ tablets.title }}</a></h3>
+      <p>{{ tablets.description }}</p>
+      <a class="text-link" href="{{ tablets.url | relative_url }}">Discover the first tablets →</a>
+    </article>
+    {% endif %}
+    <article class="discover-card explore-feature-card">
+      <span class="card-index">INTERACTIVE TOOL</span>
+      <h3>What do cuneiform signs represent?</h3>
+      <p>Look up documented Sumerian readings and explore possible sign matches. This tool is a sign lookup, not a grammatical translator.</p>
+      <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Open the Cuneiform Converter →</a>
+    </article>
   </div>
 </section>
 
-<section class="discover-section">
+{% assign gilgamesh = site.posts | where: "url", "/discover/gilgamesh-humanitys-first-great-hero/" | first %}
+<section class="discover-section" id="stories">
   <div class="section-heading">
     <p class="eyebrow">03 / MYTHS & LITERATURE</p>
-    <h2>Stories that survived millennia</h2>
-    <p>Meet ancient heroes, explore legendary journeys and discover the literature preserved on clay tablets.</p>
+    <h2>What stories did the ancient world tell?</h2>
+    <p>Meet legendary figures and explore stories that preserved ancient ideas about friendship, power, loss and human life.</p>
   </div>
-
   <div class="discover-grid">
-    {% assign myth_articles = site.categories.discover | where_exp: "article", "article.tags contains 'myths'" | sort: "date" | reverse %}
-    {% for article in myth_articles %}
-      <article class="discover-card">
-        <span class="card-index">MYTHS & LITERATURE</span>
-        <h3><a href="{{ article.url | relative_url }}">{{ article.title }}</a></h3>
-        <p>{{ article.description }}</p>
-        <a class="text-link" href="{{ article.url | relative_url }}">Read the article →</a>
-      </article>
-    {% endfor %}
+    {% if gilgamesh %}
+    <article class="discover-card">
+      <span class="card-index">ANCIENT LITERATURE</span>
+      <h3><a href="{{ gilgamesh.url | relative_url }}">{{ gilgamesh.title }}</a></h3>
+      <p>{{ gilgamesh.description }}</p>
+      <a class="text-link" href="{{ gilgamesh.url | relative_url }}">Explore the Epic of Gilgamesh →</a>
+    </article>
+    {% endif %}
   </div>
 </section>
 
-<section class="discover-section">
+{% assign ur_game = site.posts | where: "url", "/discover/royal-game-of-ur/" | first %}
+<section class="discover-section" id="daily-life">
   <div class="section-heading">
     <p class="eyebrow">04 / DAILY LIFE & GAMES</p>
-    <h2>Life beyond the monuments</h2>
-    <p>Discover how people worked, played, traded and spent their everyday lives.</p>
+    <h2>How did people live and spend their time?</h2>
+    <p>Look beyond palaces and monuments to discover recreation, ordinary activities and the objects people left behind.</p>
   </div>
-
   <div class="discover-grid">
-    {% assign daily_articles = site.categories.discover | where_exp: "article", "article.tags contains 'daily-life'" | sort: "date" | reverse %}
-    {% for article in daily_articles %}
-      <article class="discover-card">
-        <span class="card-index">DAILY LIFE & GAMES</span>
-        <h3><a href="{{ article.url | relative_url }}">{{ article.title }}</a></h3>
-        <p>{{ article.description }}</p>
-        <a class="text-link" href="{{ article.url | relative_url }}">Read the article →</a>
-      </article>
-    {% endfor %}
+    {% if ur_game %}
+    <article class="discover-card">
+      <span class="card-index">GAMES & RECREATION</span>
+      <h3><a href="{{ ur_game.url | relative_url }}">{{ ur_game.title }}</a></h3>
+      <p>{{ ur_game.description }}</p>
+      <a class="text-link" href="{{ ur_game.url | relative_url }}">Discover the Royal Game of Ur →</a>
+    </article>
+    {% endif %}
+    <article class="discover-card explore-feature-card">
+      <span class="card-index">INTERACTIVE RECONSTRUCTION</span>
+      <h3>A Day in Ancient Sumer</h3>
+      <p>Explore a reconstructed day in a Sumerian city through the perspectives of different people and their work.</p>
+      <a class="text-link" href="{{ '/experience/day-in-sumer/' | relative_url }}">Step into a Sumerian city →</a>
+    </article>
   </div>
 </section>
 
 <section class="discover-note">
-  <p class="eyebrow">A GROWING COLLECTION</p>
-  <h2>There is always more to discover.</h2>
-  <p>Our collection will continue to grow, exploring ancient civilizations across different regions and periods.</p>
+  <p class="eyebrow">CHOOSE HOW TO CONTINUE</p>
+  <h2>Would you like to go deeper?</h2>
+  <p>Follow a guided introduction or try an interactive activity to explore the ancient world from another angle.</p>
+  <div class="explore-next-links">
+    <a class="text-link" href="{{ '/learn/' | relative_url }}">Follow a Learning Path →</a>
+    <a class="text-link" href="{{ '/experience/' | relative_url }}">Explore interactive experiences →</a>
+  </div>
 </section>
