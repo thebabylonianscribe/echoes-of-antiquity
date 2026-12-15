@@ -21,7 +21,6 @@
   const dataUrl = baseUrl + "/data/sumerian-signs.json";
 
   function normalize(value) {
-    // NFC preserves scholarly distinctions: ĝ, ŋ, š, ṣ, ḫ and subscript digits.
     return String(value || "").normalize("NFC").toLocaleLowerCase("en");
   }
 
@@ -29,10 +28,7 @@
     const key = normalize(form);
     if (!key) return;
     if (!index.has(key)) index.set(key, []);
-    const list = index.get(key);
-    if (!list.some(item => item.unicode === entry.unicode && item.form === form)) {
-      list.push({ ...entry, form });
-    }
+    index.get(key).push(entry);
   }
 
   function buildIndex(signs) {
@@ -52,6 +48,9 @@
           unicode: sign.unicode,
           signName: sign.names && sign.names.unicode ? sign.names.unicode : sign.id,
           signId: sign.id,
+          conventional: Array.isArray(sign.names && sign.names.conventional)
+            ? sign.names.conventional.map(normalize)
+            : [],
           type: reading.type || "reading",
           status: reading.status,
           meanings: Array.isArray(reading.meanings) ? reading.meanings : []
@@ -62,8 +61,45 @@
     return index;
   }
 
+  function uniqueSigns(readings) {
+    const byUnicode = new Map();
+
+    readings.forEach(candidate => {
+      const current = byUnicode.get(candidate.unicode);
+      const candidateIsLogogram = candidate.type === "logographic";
+      const currentIsLogogram = current && current.type === "logographic";
+
+      if (!current || (candidateIsLogogram && !currentIsLogogram)) {
+        byUnicode.set(candidate.unicode, candidate);
+      }
+    });
+
+    return Array.from(byUnicode.values());
+  }
+
+  function resolveMatches(token) {
+    const all = uniqueSigns(signIndex.get(normalize(token)) || []);
+    if (!all.length) return { selected: [], secondary: [] };
+
+    // A logographic value is more appropriate for a lexical lookup than a
+    // phonetic syllabogram. Keep syllabic-only readings available when needed.
+    const logograms = all.filter(item => item.type === "logographic");
+    const primaryPool = logograms.length ? logograms : all;
+
+    // Prefer the sign whose conventional name explicitly matches the input.
+    // This is a dataset-backed preference, not an arbitrary first-result rule.
+    const canonical = primaryPool.filter(item =>
+      item.conventional.includes(normalize(token))
+    );
+
+    const preferred = canonical.length ? canonical : primaryPool;
+    return {
+      selected: preferred,
+      secondary: all.filter(item => !preferred.some(match => match.unicode === item.unicode))
+    };
+  }
+
   function tokenize(text) {
-    // Preserve separators exactly; tokens are sequences of letters/marks/digits.
     return text.match(/[\p{L}\p{M}\p{N}]+|[^\p{L}\p{M}\p{N}]+/gu) || [];
   }
 
@@ -79,8 +115,7 @@
     wrapper.appendChild(createElement("span", "translit-candidate-glyph", candidate.unicode));
 
     const detail = createElement("span", "translit-candidate-detail");
-    const title = createElement("strong", "", candidate.signName);
-    detail.appendChild(title);
+    detail.appendChild(createElement("strong", "", candidate.signName));
 
     const meaning = candidate.meanings.length
       ? candidate.meanings.slice(0, 3).join("; ")
@@ -90,11 +125,26 @@
     return wrapper;
   }
 
+  function renderSecondaryCandidates(candidates) {
+    if (!candidates.length) return null;
+
+    const details = createElement("details", "translit-secondary");
+    details.appendChild(createElement(
+      "summary",
+      "",
+      "Other documented sign values (" + candidates.length + ")"
+    ));
+
+    const list = createElement("div", "translit-secondary-list");
+    candidates.forEach(candidate => list.appendChild(renderCandidate(candidate)));
+    details.appendChild(list);
+    return details;
+  }
+
   function convert() {
     if (!datasetReady) return;
 
-    const source = input.value;
-    const parts = tokenize(source);
+    const parts = tokenize(input.value);
     const outputParts = [];
     let matched = 0;
     let ambiguous = 0;
@@ -110,7 +160,8 @@
       }
 
       tokenCount += 1;
-      const matches = signIndex.get(normalize(part)) || [];
+      const resolution = resolveMatches(part);
+      const matches = resolution.selected;
       const row = createElement("div", "translit-token");
       const left = createElement("div", "translit-token-left");
       left.appendChild(createElement("div", "translit-token-form", part));
@@ -120,18 +171,26 @@
       if (matches.length === 1) {
         matched += 1;
         outputParts.push(matches[0].unicode);
-        left.appendChild(createElement("span", "translit-token-status", "One documented match"));
+        left.appendChild(createElement("span", "translit-token-status", "Preferred documented sign"));
         right.appendChild(renderCandidate(matches[0]));
+        const secondary = renderSecondaryCandidates(resolution.secondary);
+        if (secondary) right.appendChild(secondary);
       } else if (matches.length > 1) {
         ambiguous += 1;
         outputParts.push("〔" + part + "?〕");
-        left.appendChild(createElement("span", "translit-token-status", matches.length + " possible signs"));
+        left.appendChild(createElement("span", "translit-token-status", matches.length + " primary candidates"));
         matches.forEach(candidate => right.appendChild(renderCandidate(candidate)));
+        const secondary = renderSecondaryCandidates(resolution.secondary);
+        if (secondary) right.appendChild(secondary);
       } else {
         unknown += 1;
         outputParts.push("⟨" + part + "⟩");
         left.appendChild(createElement("span", "translit-token-status", "No indexed match"));
-        right.appendChild(createElement("span", "translit-candidate-detail", "No matching Sumerian reading in the current dataset."));
+        right.appendChild(createElement(
+          "span",
+          "translit-candidate-detail",
+          "No matching Sumerian reading in the current dataset."
+        ));
       }
 
       row.append(left, right);
@@ -145,14 +204,16 @@
     currentOutput = outputParts.join("");
     glyphOutput.textContent = currentOutput || "—";
     copyButton.disabled = !currentOutput;
-    resultCount.textContent = tokenCount + " token" + (tokenCount === 1 ? "" : "s") + " · " + matched + " matched · " + ambiguous + " ambiguous · " + unknown + " unknown";
+    resultCount.textContent =
+      tokenCount + " token" + (tokenCount === 1 ? "" : "s") +
+      " · " + matched + " matched · " + ambiguous + " ambiguous · " + unknown + " unknown";
 
     const notes = [];
     if (ambiguous) notes.push(ambiguous + " ambiguous");
     if (unknown) notes.push(unknown + " without a match");
     outputNote.textContent = notes.length
-      ? "Placeholders are retained for " + notes.join(" and ") + ". Review the alternatives below."
-      : "Each token has one indexed match. This output is a sign lookup, not a grammatical translation.";
+      ? "Unresolved tokens are kept as placeholders. Review the primary candidates and secondary sign values below."
+      : "Preferred sign values are shown first; other documented values remain available for review. This is a sign lookup, not a grammatical translation.";
     results.setAttribute("aria-busy", "false");
   }
 
