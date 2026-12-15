@@ -218,8 +218,8 @@
             ${alternatives}
 
             <a class="text-link"
-               href="${escapeHtml(base + "/translator/")}">
-              Explore this sign in the Cuneiform Explorer →
+               href="${escapeHtml(base + "/transliterator/")}">
+              Compare readings in the Transliteration Converter →
             </a>
           </div>
         </li>
@@ -303,8 +303,8 @@
         </p>
   
         <a class="text-link"
-           href="${escapeHtml(base + "/translator/")}">
-          Explore the Cuneiform Explorer →
+           href="${escapeHtml(base + "/transliterator/")}">
+          Open the Transliteration Converter →
         </a>
       </div>
     `;
