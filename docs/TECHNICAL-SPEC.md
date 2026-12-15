@@ -36,7 +36,7 @@ A free, static, browser-based reference tool for looking up a small, curated set
 ## 4. Information architecture
 
 - `/` — editorial homepage and entry point to the tool.
-- `/translator/` — interactive lookup.
+- `/transliterator/` — Sumerian transliteration-to-cuneiform lookup.
 - `/learn/` — introductory educational material.
 - `/about/` — editorial method and limitations.
 - `/data/sumerian-signs.json` — sign records.
