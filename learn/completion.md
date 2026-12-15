@@ -70,8 +70,8 @@ permalink: /learn/completion/
       </li>
 
       <li>
-        <a href="{{ '/translator/' | relative_url }}">
-          Explore Cuneiform
+        <a href="{{ '/transliterator/' | relative_url }}">
+          Try the Cuneiform Transliteration Converter
         </a>
         <p>Experiment with the signs and writing traditions of ancient Mesopotamia.</p>
       </li>
