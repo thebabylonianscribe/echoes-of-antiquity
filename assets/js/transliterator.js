@@ -53,11 +53,11 @@
             : [],
           exactConventionalName: (() => {
             const unicodeName = normalize(sign.names && sign.names.unicode || "");
-            const signLabel = unicodeName.replace(/^cuneiform sign\\s+/, "");
+            const signLabel = unicodeName.replace(/^cuneiform sign\s+/, "");
             const aliases = Array.isArray(sign.names && sign.names.conventional)
               ? sign.names.conventional.map(normalize)
               : [];
-            return Boolean(signLabel) && !/[\\s×]/u.test(signLabel) && aliases.includes(signLabel);
+            return Boolean(signLabel) && !/[\s×]/u.test(signLabel) && aliases.includes(signLabel);
           })(),
           type: reading.type || "reading",
           status: reading.status,
