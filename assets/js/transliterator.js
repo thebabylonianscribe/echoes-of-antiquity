@@ -66,6 +66,23 @@
       });
     });
 
+    // Safe simplified aliases: add only when the alias has no independent
+    // indexed reading of its own in the dataset. Academic forms remain canonical.
+    const simplifiedAliases = [
+      { alias: "dingir", canonical: "diĝir" },
+      { alias: "gesh", canonical: "ĝeš" }
+    ];
+
+    simplifiedAliases.forEach(({ alias, canonical }) => {
+      const aliasKey = normalize(alias);
+      const canonicalKey = normalize(canonical);
+      if (index.has(aliasKey) || !index.has(canonicalKey)) return;
+      index.set(aliasKey, index.get(canonicalKey).map(candidate => ({
+        ...candidate,
+        aliasFor: canonical
+      })));
+    });
+
     return index;
   }
 
@@ -177,7 +194,13 @@
       if (matches.length === 1) {
         matched += 1;
         outputParts.push(matches[0].unicode);
-        left.appendChild(createElement("span", "translit-token-status", "Preferred documented sign"));
+        left.appendChild(createElement(
+          "span",
+          "translit-token-status",
+          matches[0].aliasFor
+            ? "Simplified alias for " + matches[0].aliasFor + " · preferred documented sign"
+            : "Preferred documented sign"
+        ));
         right.appendChild(renderCandidate(matches[0]));
         const secondary = renderSecondaryCandidates(resolution.secondary);
         if (secondary) right.appendChild(secondary);
