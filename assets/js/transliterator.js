@@ -134,30 +134,6 @@
       };
     }
 
-    // Prefer a single candidate with specific lexical meanings over signs
-    // whose entries contain only generic dataset labels/placeholders.
-    const hasSpecificMeaning = item => item.meanings.some(meaning => {
-      const value = normalize(meaning);
-      if (!value) return false;
-      if (
-        value === "cuneiform logogram / administrative term" ||
-        value === "plant, grass, food / ten" ||
-        value === tokenKey + " term" ||
-        value.startsWith("specialized term") ||
-        value.startsWith("logogram (") ||
-        value.startsWith("logogram represented by") ||
-        (value.endsWith(" logogram") && value.includes(tokenKey))
-      ) return false;
-      return true;
-    });
-    const semanticallySpecific = all.filter(hasSpecificMeaning);
-    if (semanticallySpecific.length === 1) {
-      return {
-        selected: semanticallySpecific,
-        secondary: all.filter(item => item.unicode !== semanticallySpecific[0].unicode)
-      };
-    }
-
     // If no defensible single candidate exists, prefer logographic values
     // for lexical lookup while retaining the other documented values.
     const logograms = all.filter(item => item.type === "logographic");
