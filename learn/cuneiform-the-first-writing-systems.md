@@ -464,8 +464,8 @@ permalink: /learn/cuneiform-the-first-writing-systems/
         </a>
       </li>
       <li>
-        <a href="{{ '/translator/' | relative_url }}">
-          Explore the Cuneiform Explorer
+        <a href="{{ '/transliterator/' | relative_url }}">
+          Try the Cuneiform Transliteration Converter
         </a>
       </li>
     </ul>
