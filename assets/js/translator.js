@@ -14,17 +14,19 @@
   let research = {};
 
   function normalize(value) {
-    return String(value || '').toLowerCase().normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .replace(/ĝ/g, 'g')
-      .replace(/ŋ/g, 'ng')
-      .replace(/š/g, 'sh')
-      .replace(/sh/g, 's')
-      .replace(/ṣ/g, 's')
-      .replace(/[₀-₉]/g, digit => String('₀₁₂₃₄₅₆₇₈₉'.indexOf(digit)))
-      .replace(/ʾ/g, '')
-      .replace(/[^a-z0-9]/g, '');
-  }
+  return String(value || '').toLowerCase()
+    .replace(/ĝ/g, 'g')
+    .replace(/ŋ/g, 'ng')
+    .replace(/š/g, 'sh')
+    .replace(/ṣ/g, 's')
+    .replace(/ʾ/g, '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[₀-₉]/g, digit =>
+      String('₀₁₂₃₄₅₆₇₈₉'.indexOf(digit))
+    )
+    .replace(/[^a-z0-9]/g, '');
+}
 
   function normalizeGlyph(value) {
     return String(value || '').replace(/[\uFE00-\uFE0F\u{E0100}-\u{E01EF}\s]/gu, '');
