@@ -36,15 +36,15 @@ permalink: /
     <span class="text-link">Discover ancient history →</span>
   </a>
 
-  <a class="feature-card" href="{{ '/translator/' | relative_url }}">
+  <a class="feature-card" href="{{ '/transliterator/' | relative_url }}">
     <span class="card-index">02 / EXPLORE</span>
     <span class="feature-sign">𒆠</span>
-    <h2>Unlock ancient writing</h2>
+    <h2>Explore cuneiform writing</h2>
     <p>
-      Explore Sumerian cuneiform, look up signs and discover how people
-      recorded their world thousands of years ago.
+      Convert documented Sumerian readings into cuneiform signs, compare
+      possible sign values and explore the writing system.
     </p>
-    <span class="text-link">Open the Cuneiform Explorer →</span>
+    <span class="text-link">Open the Transliteration Converter →</span>
   </a>
 
   <a class="feature-card" id="experience" href="{{ '/experience/' | relative_url }}">
@@ -88,8 +88,8 @@ permalink: /
       Their marks still speak to us today. Begin exploring the signs,
       words and world of Sumerian cuneiform.
     </p>
-    <a class="text-link" href="{{ '/translator/' | relative_url }}">
-      Explore cuneiform →
+    <a class="text-link" href="{{ '/transliterator/' | relative_url }}">
+      Try the Cuneiform Transliteration Converter →
     </a>
   </div>
 </section>
