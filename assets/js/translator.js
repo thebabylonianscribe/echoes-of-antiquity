@@ -206,41 +206,131 @@
   return [...terms];
 }
 
-  function render() {
-    const rawQuery = input.value.trim();
-    const query = normalize(rawQuery);
-    const glyphQuery = normalizeGlyph(rawQuery);
+  
+function render() {
+  const rawQuery = input.value.trim();
+  const query = normalize(rawQuery);
+  const glyphQuery = normalizeGlyph(rawQuery);
 
-    if (!rawQuery) {
-      results.innerHTML = '<p class="empty-state">Enter a sign, reading or word to begin.</p>';
-      if (count) count.textContent = '0 RESULTS';
-      return;
-    }
-
-    let matchedSigns;
-   if (glyphQuery && /[\u{12000}-\u{1254F}]/u.test(glyphQuery)) {
-  const glyphs = [...new Set(Array.from(glyphQuery))];
-
-  matchedSigns = glyphs
-    .flatMap(glyph =>
-      signs.filter(sign => normalizeGlyph(sign.unicode) === glyph)
-    )
-    .filter((sign, index, array) =>
-      array.findIndex(item => item.id === sign.id) === index
-    );
-} else {
-      const exact = signs.filter(sign => searchTermsFor(sign).includes(query));
-      matchedSigns = exact.length ? exact : signs.filter(sign =>
-        searchTermsFor(sign).some(value => value.startsWith(query))
-      );
-    }
-
-    results.innerHTML = matchedSigns.length
-      ? matchedSigns.map(sign => signCard(sign)).join('')
-      : '<p class="empty-state">No matching entry in the current dataset. Try AN, DINGIR, KI, LUGAL, URU, ŠE or A.</p>';
-
-    if (count) count.textContent = `${matchedSigns.length} ${matchedSigns.length === 1 ? 'RESULT' : 'RESULTS'}`;
+  if (!rawQuery) {
+    results.innerHTML = '<p class="empty-state">Enter a sign, reading or word to begin.</p>';
+    if (count) count.textContent = '0 RESULTS';
+    return;
   }
+
+  let matchedSigns = [];
+  let isGlyphSearch = false;
+
+  // Direct cuneiform sign or sequence search
+  if (glyphQuery && /[\u{12000}-\u{1254F}]/u.test(glyphQuery)) {
+    isGlyphSearch = true;
+
+    const glyphs = [...new Set(Array.from(glyphQuery))];
+
+    matchedSigns = glyphs
+      .flatMap(glyph =>
+        signs.filter(sign => normalizeGlyph(sign.unicode) === glyph)
+      )
+      .filter((sign, index, array) =>
+        array.findIndex(item => item.id === sign.id) === index
+      );
+
+  } else {
+    // Lexical search: exact matches first, then prefix matches
+    const exact = signs.filter(sign =>
+      searchTermsFor(sign).includes(query)
+    );
+
+    matchedSigns = exact.length
+      ? exact
+      : signs.filter(sign =>
+          searchTermsFor(sign).some(value => value.startsWith(query))
+        );
+  }
+
+  if (!matchedSigns.length) {
+    results.innerHTML =
+      '<p class="empty-state">No matching entry in the current dataset. Try AN, DINGIR, KI, LUGAL, URU, ŠE or A.</p>';
+
+    if (count) count.textContent = '0 RESULTS';
+    return;
+  }
+
+  // Preserve the original order for direct glyph searches.
+  if (isGlyphSearch) {
+    results.innerHTML = matchedSigns
+      .map(sign => signCard(sign))
+      .join('');
+
+  } else {
+    // Rank lexical matches by relevance.
+    function relevanceScore(sign) {
+      const readings = (sign.readings || [])
+        .filter(reading => reading.is_indexable === true);
+
+      const exactReadings = readings.filter(reading =>
+        normalize(reading.form) === query
+      );
+
+      const hasLogographicMatch = exactReadings.some(reading =>
+        String(reading.type || '').toLowerCase().includes('logographic')
+      );
+
+      const hasEstablishedReading = exactReadings.some(reading =>
+        reading.status === 'established'
+      );
+
+      const exactName = (sign.names?.conventional || [])
+        .some(name => normalize(name) === query);
+
+      let score = 0;
+
+      if (exactReadings.length) score += 100;
+      if (hasLogographicMatch) score += 40;
+      if (hasEstablishedReading) score += 20;
+      if (exactName) score += 30;
+
+      return score;
+    }
+
+    matchedSigns = matchedSigns
+      .map((sign, index) => ({
+        sign,
+        index,
+        score: relevanceScore(sign)
+      }))
+      .sort((a, b) =>
+        (b.score - a.score) || (a.index - b.index)
+      )
+      .map(item => item.sign);
+
+    const mainSign = matchedSigns[0];
+    const relatedSigns = matchedSigns.slice(1);
+
+    results.innerHTML = `
+      <section class="main-result">
+        <h3>Main Result</h3>
+        ${signCard(mainSign)}
+      </section>
+
+      ${
+        relatedSigns.length
+          ? `
+            <section class="related-signs">
+              <h3>Related Signs</h3>
+              ${relatedSigns.map(sign => signCard(sign)).join('')}
+            </section>
+          `
+          : ''
+      }
+    `;
+  }
+
+  if (count) {
+    count.textContent =
+      `${matchedSigns.length} ${matchedSigns.length === 1 ? 'RESULT' : 'RESULTS'}`;
+  }
+}
 
   function setMode(next) {
     mode = next;
