@@ -432,7 +432,7 @@
   const base = window.SITE_BASEURL || '';
 
   Promise.all([
-    fetch(`${base}/data/sumerian-signs-v13.json`).then(r => {
+    fetch(`${base}/data/sumerian-signs.json`).then(r => {
       if (!r.ok) throw new Error('sign data unavailable');
       return r.json();
     }),
