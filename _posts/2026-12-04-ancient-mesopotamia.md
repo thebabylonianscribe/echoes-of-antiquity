@@ -224,7 +224,7 @@ Writing changed how information could be recorded, stored, transmitted and remem
 
 It also gives modern historians and archaeologists access to the voices, institutions and concerns of people who lived thousands of years ago.
 
-Explore the writing system with our [Cuneiform Explorer]({{ '/translator/' | relative_url }}).
+Explore documented Sumerian readings with our [Cuneiform Transliteration Converter]({{ '/transliterator/' | relative_url }}).
 
 ## Inventions and Achievements
 
