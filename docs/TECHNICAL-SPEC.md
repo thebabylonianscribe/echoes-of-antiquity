@@ -1,6 +1,6 @@
 # Technical specification — Cuneiform Transliteration Converter MVP
 
-**Project:** Echoes of Antiquity  
+**Project:** Echoes of Babylon  
 **Release:** Prototype 0.1  
 **Primary audience:** curious learners, students and readers encountering Sumerian cuneiform for the first time  
 **Interface language:** English (initial launch)  
