@@ -12,6 +12,37 @@ cuneiform_learning: true
   <p class="hero-copy">Try interactive activities inspired by ancient writing, daily life, games and the people of Mesopotamia.</p>
 </section>
 
+<section class="experience-directory" aria-labelledby="experience-directory-title">
+  <p class="eyebrow">CHOOSE AN EXPERIENCE</p>
+  <h2 id="experience-directory-title">How would you like to take part?</h2>
+  <div class="experience-directory-grid">
+    <a class="experience-directory-card" href="#challenge">
+      <span class="card-index">01 / READ THE SIGNS</span>
+      <strong>Interpret a Sumerian sign sequence</strong>
+      <span>Use vocabulary clues and test your understanding of four documented sign values.</span>
+      <span class="text-link">Start the sign challenge ↓</span>
+    </a>
+    <a class="experience-directory-card" href="{{ '/experience/name-in-cuneiform/' | relative_url }}">
+      <span class="card-index">02 / EXPLORE YOUR NAME</span>
+      <strong>Write Your Name in Cuneiform</strong>
+      <span>Try a playful sound-matching activity and learn why it is not a historical spelling.</span>
+      <span class="text-link">Create sign associations →</span>
+    </a>
+    <a class="experience-directory-card" href="{{ '/experience/day-in-sumer/' | relative_url }}">
+      <span class="card-index">03 / STEP INTO DAILY LIFE</span>
+      <strong>A Day in Ancient Sumer</strong>
+      <span>Explore a reconstructed day through the perspectives of a farmer, apprentice and craftworker.</span>
+      <span class="text-link">Choose a perspective →</span>
+    </a>
+    <a class="experience-directory-card" href="{{ '/experience/royal-game-of-ur/' | relative_url }}">
+      <span class="card-index">04 / PLAY & DISCOVER</span>
+      <strong>The Royal Game of Ur</strong>
+      <span>Test what archaeology and later written evidence tell us about an ancient board game.</span>
+      <span class="text-link">Try the game challenge →</span>
+    </a>
+  </div>
+</section>
+
 <section class="message-intro">
   <p class="eyebrow">YOUR TASK</p>
   <h2>Read the signs, one at a time.</h2>
