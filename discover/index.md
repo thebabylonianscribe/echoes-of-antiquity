@@ -50,6 +50,7 @@ permalink: /discover/
 </section>
 
 {% assign tablets = site.posts | where: "url", "/discover/before-books-clay-tablets/" | first %}
+{% assign cuneiform_guide = site.posts | where: "url", "/discover/how-cuneiform-writing-works/" | first %}
 <section class="discover-section" id="writing">
   <div class="section-heading">
     <p class="eyebrow">02 / WRITING & KNOWLEDGE</p>
@@ -63,6 +64,14 @@ permalink: /discover/
       <h3><a href="{{ tablets.url | relative_url }}">{{ tablets.title }}</a></h3>
       <p>{{ tablets.description }}</p>
       <a class="text-link" href="{{ tablets.url | relative_url }}">Discover the first tablets →</a>
+    </article>
+    {% endif %}
+    {% if cuneiform_guide %}
+    <article class="discover-card">
+      <span class="card-index">HOW THE SCRIPT WORKS</span>
+      <h3><a href="{{ cuneiform_guide.url | relative_url }}">{{ cuneiform_guide.title }}</a></h3>
+      <p>{{ cuneiform_guide.description }}</p>
+      <a class="text-link" href="{{ cuneiform_guide.url | relative_url }}">Understand cuneiform signs →</a>
     </article>
     {% endif %}
     <article class="discover-card explore-feature-card">
