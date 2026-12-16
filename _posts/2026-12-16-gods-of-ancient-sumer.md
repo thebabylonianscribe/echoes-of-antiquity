@@ -1,5 +1,6 @@
 ---
 layout: article
+image: /assets/images/articles/sumerian-gods.webp
 title: "Who Were the Gods of Ancient Sumer? An, Enlil, Enki and Inanna"
 description: "Meet some of the best-known deities of ancient Sumer, including An, Enlil, Enki, Ninhursag and Inanna, and discover the myths and temples that shaped their roles."
 date: 2026-12-16
