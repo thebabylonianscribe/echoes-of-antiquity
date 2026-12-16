@@ -2916,3 +2916,89 @@ button, input, select, textarea { max-width: 100%; }
     transition-duration: .01ms !important;
   }
 }
+
+
+/* HOMEPAGE DAY / NIGHT HERO */
+.home-hero-dynamic {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: none;
+  min-height: clamp(430px, 48vw, 610px);
+  padding: clamp(64px, 8vw, 112px) clamp(28px, 7vw, 88px);
+  margin: 0;
+  overflow: hidden;
+  color: #f6f3ec;
+  background: #292c2c;
+}
+.home-hero-dynamic::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(24, 27, 25, .78) 0%, rgba(24, 27, 25, .56) 43%, rgba(24, 27, 25, .12) 100%);
+}
+.home-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 52%;
+}
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 780px);
+}
+.home-hero-dynamic .eyebrow {
+  color: #f0cfaa;
+}
+.home-hero-dynamic h1 {
+  max-width: 780px;
+  color: #fffaf0;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, .18);
+}
+.home-hero-dynamic h1 em {
+  color: #f0cfaa;
+}
+.home-hero-dynamic .hero-copy {
+  max-width: 650px;
+  color: rgba(255, 250, 240, .94);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, .25);
+}
+.home-hero-dynamic .button {
+  background: #f6f3ec;
+  color: #24251f;
+}
+.home-hero-dynamic .button:hover {
+  background: #e6c49e;
+}
+.home-hero-dynamic .hero-note {
+  color: rgba(255, 250, 240, .82);
+}
+@media (max-width: 600px) {
+  .home-hero-dynamic {
+    min-height: 500px;
+    padding: 58px 24px 64px;
+  }
+  .home-hero-dynamic::before {
+    background: linear-gradient(90deg, rgba(24, 27, 25, .76), rgba(24, 27, 25, .42)), linear-gradient(0deg, rgba(24, 27, 25, .24), transparent 65%);
+  }
+  .home-hero-image {
+    object-position: 55% center;
+  }
+  .home-hero-dynamic h1 {
+    font-size: clamp(43px, 12vw, 60px);
+  }
+  .home-hero-dynamic .hero-copy {
+    font-size: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-image { transition: none; }
+}
