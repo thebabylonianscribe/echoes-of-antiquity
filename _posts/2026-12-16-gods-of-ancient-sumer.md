@@ -236,6 +236,29 @@ permalink: /discover/gods-of-ancient-sumer/
     can therefore change as new texts are identified and studied.
   </p>
 
+  <h2>How myths survive in the written record</h2>
+
+  <p>
+    Sumerian myths are known through clay tablets that were copied,
+    broken, reused and sometimes recovered only as fragments. A modern
+    translation may therefore depend on joining several pieces or
+    comparing different manuscript copies. Samuel Noah Kramer's
+    <em>Sumerian Mythology</em> documents this process in his discussion
+    of the reconstruction of “Inanna's Descent to the Nether World.”
+    The surviving text describes Inanna's journey to the realm ruled
+    by Ereshkigal, her death there and her eventual return through
+    Enki's intervention. It is an example of how mythological texts
+    must be reconstructed from incomplete evidence.
+  </p>
+
+  <p>
+    These compositions should not be treated as one fixed canon.
+    Stories changed as they were copied and adapted, and a myth known
+    from a Sumerian tablet may have later Akkadian versions or parallels.
+    The date of a surviving manuscript is also not necessarily the
+    date when a story first circulated.
+  </p>
+
   <h2>A pantheon shaped by stories and history</h2>
 
   <p>
@@ -264,6 +287,12 @@ permalink: /discover/gods-of-ancient-sumer/
       <em>The Sumerians: Their History, Culture, and Character.</em>
       University of Chicago Press, 1963. Chapter Four,
       “Religion: Theology, Rite, and Myth.”
+    </li>
+    <li>
+      <strong>Kramer, Samuel Noah.</strong>
+      <em>Sumerian Mythology: A Study of Spiritual and Literary Achievement in the Third Millennium B.C.</em>
+      Especially the discussions of myths of origins and “Inanna's
+      Descent to the Nether World.”
     </li>
     <li>
       <strong>Cuneiform Digital Library Initiative (CDLI).</strong>
