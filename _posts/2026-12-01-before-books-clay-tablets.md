@@ -10,7 +10,6 @@ tags:
 permalink: /discover/before-books-clay-tablets/
 ---
 
-<section class="page-heading">   <p class="eyebrow">DISCOVER · THE ORIGINS OF WRITING</p>   <h1>Before Books, There Were Clay Tablets</h1>   <p class="hero-copy">     Long before libraries filled with books, people in Mesopotamia     were pressing marks into wet clay. Those small marks changed     the way human beings remembered, organized and shared information.   </p>   <p class="article-meta">A journey into the earliest history of writing · 8 minute read</p> </section>
 
 <article class="prose article-content">
 
@@ -61,6 +60,28 @@ permalink: /discover/before-books-clay-tablets/
     complexity. Writing was not invented in a single dramatic moment
     by one known individual. It developed through practices of recording
     and representing information.
+  </p>
+
+  <p>
+    These records had earlier precedents. Clay counters, often called
+    tokens, were used in parts of western Asia to represent commodities
+    long before the first tablets. In some places, groups of counters
+    were enclosed in sealed clay balls, known as bullae. By the middle
+    of the fourth millennium BCE, numerical tablets appeared; number
+    signs were then accompanied by signs representing words. These
+    practices help explain the wider history of accounting, but scholars
+    do not treat every stage as a proven, simple chain leading directly
+    to cuneiform.
+  </p>
+
+  <p>
+    The earliest large body of writing comes from Uruk. Excavations
+    recovered thousands of archaic texts and fragments, many of them
+    administrative. Their original archival settings are not always
+    known, which makes it difficult to reconstruct exactly how the
+    first writing institutions were organized. The evidence points to
+    a complex development within an already connected world of
+    measurement, seals, exchange and institutional management.
   </p>
 
   <h2>2. The first marks were not stories</h2>
@@ -254,7 +275,19 @@ permalink: /discover/before-books-clay-tablets/
 
   <h2>References and further reading</h2>
 
-  <ol class="article-references">     <li>       <strong>Metropolitan Museum of Art.</strong>       <em>The Origins of Writing.</em>       Heilbrunn Timeline of Art History.       <a href="https://www.metmuseum.org/essays/the-origins-of-writing" target="_blank" rel="noopener noreferrer">Read the museum essay</a>.     </li>     <li>       <strong>British Museum.</strong>       Collection and educational resources on Mesopotamia and cuneiform.       <a href="https://www.britishmuseum.org/learn/schools/ages-7-11/ancient-mesopotamia" target="_blank" rel="noopener noreferrer">Explore Ancient Mesopotamia</a>.     </li>     <li>       <strong>CDLI — Cuneiform Digital Library Initiative.</strong>       A research project documenting and making cuneiform artifacts accessible.       <a href="https://cdli.mpiwg-berlin.mpg.de/" target="_blank" rel="noopener noreferrer">Explore the digital collection</a>.     </li>     <li>       <strong>ORACC — The Open Richly Annotated Cuneiform Corpus.</strong>       Digital resources for the study of ancient Near Eastern texts.       <a href="https://oracc.museum.upenn.edu/" target="_blank" rel="noopener noreferrer">Explore ORACC</a>.     </li>   </ol>
+  <ol class="article-references">     <li>       <strong>Metropolitan Museum of Art.</strong>       <em>The Origins of Writing.</em>       Heilbrunn Timeline of Art History.       <a href="https://www.metmuseum.org/essays/the-origins-of-writing" target="_blank" rel="noopener noreferrer">Read the museum essay</a>.     </li>     <li>       <strong>British Museum.</strong>       Collection and educational resources on Mesopotamia and cuneiform.       <a href="https://www.britishmuseum.org/learn/schools/ages-7-11/ancient-mesopotamia" target="_blank" rel="noopener noreferrer">Explore Ancient Mesopotamia</a>.     </li>     <li>       <strong>CDLI — Cuneiform Digital Library Initiative.</strong>       A research project documenting and making cuneiform artifacts accessible.       <a href="https://cdli.mpiwg-berlin.mpg.de/" target="_blank" rel="noopener noreferrer">Explore the digital collection</a>.     </li>     <li>       <strong>Frahm, Eckart, and Klaus Wagensonner.</strong>
+     “Cuneiform Writing: Origins, History, Decipherment.” In
+     <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection</em>,
+     edited by Agnete W. Lassen, Eckart Frahm and Klaus Wagensonner.
+     Yale Peabody Museum of Natural History, 2019, pp. 23–34.
+    </li>
+    <li>
+      <strong>Al-Rashid, Moudhy.</strong>
+      <em>Between Two Rivers: Ancient Mesopotamia and the Birth of History.</em>
+      Hodder & Stoughton, 2024.
+    </li>
+    <li>
+     <strong>ORACC — The Open Richly Annotated Cuneiform Corpus.</strong>       Digital resources for the study of ancient Near Eastern texts.       <a href="https://oracc.museum.upenn.edu/" target="_blank" rel="noopener noreferrer">Explore ORACC</a>.     </li>   </ol>
 
   <p class="article-note">     <strong>Editorial note:</strong> Dates are approximate. The development     of writing was gradual, and the earliest proto-cuneiform documents     are not all fully understood. This article presents a general     introduction rather than a translation of any individual tablet.   </p>
 
