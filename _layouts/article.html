@@ -2,6 +2,14 @@
 layout: default
 ---
 
+<nav class="article-breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ '/discover/' | relative_url }}">Explore</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ page.title }}</span>
+</nav>
+
 <article class="article-page">
   <header class="article-header">
     <p class="eyebrow">
