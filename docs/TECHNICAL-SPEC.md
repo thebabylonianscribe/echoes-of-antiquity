@@ -81,8 +81,8 @@ A free, static, browser-based learning tool that matches documented Sumerian tra
 - **Generator:** Jekyll 4.x.
 - **Frontend:** semantic HTML, CSS and vanilla JavaScript; no runtime framework.
 - **Data:** version-controlled JSON files.
-- **Hosting:** GitHub repository + Cloudflare Pages static build (free tiers subject to provider terms/limits).
-- **Build:** `jekyll build`; output directory `_site`.
+- **Current hosting:** GitHub Pages from the `main` branch. A move to Cloudflare is deferred until the site structure and content are ready.
+- **Build:** GitHub Pages builds the Jekyll site from the repository; output directory `_site`.
 - **Dependencies:** Jekyll only; Google Fonts is optional and should have system fallbacks. Consider self-hosting fonts if privacy/performance policy requires it.
 - **No server-side processing:** queries run entirely in the visitor's browser.
 
