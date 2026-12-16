@@ -31,30 +31,30 @@ permalink: /
   <div class="section-heading">
     <p class="eyebrow">START WITH A QUESTION</p>
     <h2 id="questions-title">What would you like to discover?</h2>
-    <p>Choose the question closest to your curiosity. Each one leads to a focused introduction.</p>
+    <p>Choose the question closest to your curiosity. Each one takes you to a subject area, where you can choose an article or an interactive tool.</p>
   </div>
   <div class="home-question-grid">
-    <a class="home-question-card" href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">
+    <a class="home-question-card" href="{{ '{{ '/discover/#civilizations' | relative_url }}' | relative_url }}">
       <span class="card-index">PLACE & HISTORY</span><span class="home-question-sign" aria-hidden="true">𒀭</span>
       <h3>Where was ancient Mesopotamia?</h3><p>Find the rivers, landscapes and cities that shaped this ancient region.</p><span class="text-link">Explore Mesopotamia →</span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/sumerian-civilization/' | relative_url }}">
+    <a class="home-question-card" href="{{ '{{ '/discover/#civilizations' | relative_url }}' | relative_url }}">
       <span class="card-index">PEOPLE & CIVILIZATIONS</span><span class="home-question-sign" aria-hidden="true">𒈗</span>
       <h3>Who were the Sumerians?</h3><p>Meet the people, city-states and traditions of southern Mesopotamia.</p><span class="text-link">Meet the Sumerians →</span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
+    <a class="home-question-card" href="{{ '{{ '/discover/#writing' | relative_url }}' | relative_url }}">
       <span class="card-index">WRITING & KNOWLEDGE</span><span class="home-question-sign" aria-hidden="true">𒁹</span>
       <h3>How did writing begin?</h3><p>Discover why people began pressing signs into clay and what their tablets recorded.</p><span class="text-link">Discover the first writing →</span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/gods-of-ancient-sumer/' | relative_url }}">
+    <a class="home-question-card" href="{{ '{{ '/discover/#stories' | relative_url }}' | relative_url }}">
       <span class="card-index">RELIGION & BELIEFS</span><span class="home-question-sign" aria-hidden="true">𒀭</span>
       <h3>Which gods did Sumerians worship?</h3><p>Meet An, Enlil, Enki, Inanna and the wider world of Sumerian belief.</p><span class="text-link">Meet the Sumerian gods →</span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/daily-life-in-ancient-sumer/' | relative_url }}">
+    <a class="home-question-card" href="{{ '{{ '/discover/#daily-life' | relative_url }}' | relative_url }}">
       <span class="card-index">PEOPLE & DAILY LIFE</span><span class="home-question-sign" aria-hidden="true">𒂍</span>
       <h3>What was everyday life like?</h3><p>Explore homes, food, work, family life and education in ancient Sumer.</p><span class="text-link">Explore daily life →</span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/gilgamesh-humanitys-first-great-hero/' | relative_url }}">
+    <a class="home-question-card" href="{{ '{{ '/discover/#stories' | relative_url }}' | relative_url }}">
       <span class="card-index">MYTHS & LITERATURE</span><span class="home-question-sign" aria-hidden="true">𒄑</span>
       <h3>Who was Gilgamesh?</h3><p>Explore the legendary king and the ancient story of friendship, loss and mortality.</p><span class="text-link">Read the Epic's story →</span>
     </a>
