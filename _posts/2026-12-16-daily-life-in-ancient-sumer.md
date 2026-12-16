@@ -1,14 +1,19 @@
 ---
-layout: post
+layout: article
 title: "Daily Life in Ancient Sumer: Homes, Food, Work and Education"
 description: "Discover what daily life in ancient Sumer may have looked like, from family households and food to work, trade, social status and scribal education."
 date: 2026-12-16
 permalink: /discover/daily-life-in-ancient-sumer/
-categories: [sumer, daily-life, mesopotamia]
-tags: [ancient-sumer, sumerian-civilization, daily-life, cuneiform, mesopotamia]
----
+categories:
+  - discover
+tags:
+  - ancient-sumer
+  - sumerian-civilization
+  - daily-life
+  - cuneiform
+  - mesopotamia
 
-# Daily Life in Ancient Sumer: Homes, Food, Work and Education
+---
 
 When we picture ancient Sumer, monumental temples, powerful rulers and the earliest forms of writing often come to mind. Yet the history of this civilization was also shaped by ordinary routines: cultivating fields, preparing meals, making pottery, exchanging goods, raising families and learning to write.
 
