@@ -24,6 +24,7 @@ permalink: /discover/
 {% assign mesopotamia = site.posts | where: "url", "/discover/ancient-mesopotamia/" | first %}
 {% assign sumer = site.posts | where: "url", "/discover/sumerian-civilization/" | first %}
 {% assign king_list = site.posts | where: "url", "/discover/sumerian-king-list/" | first %}
+{% assign city_government = site.posts | where: "url", "/discover/how-sumerian-cities-were-governed/" | first %}
 <section class="discover-section" id="civilizations">
   <div class="section-heading">
     <p class="eyebrow">01 / PLACES & PEOPLE</p>
@@ -53,6 +54,14 @@ permalink: /discover/
       <h3><a href="{{ king_list.url | relative_url }}">{{ king_list.title }}</a></h3>
       <p>{{ king_list.description }}</p>
       <a class="text-link" href="{{ king_list.url | relative_url }}">Explore the Sumerian King List →</a>
+    </article>
+    {% endif %}
+    {% if city_government %}
+    <article class="discover-card">
+      <span class="card-index">CITY-STATES & GOVERNMENT</span>
+      <h3><a href="{{ city_government.url | relative_url }}">{{ city_government.title }}</a></h3>
+      <p>{{ city_government.description }}</p>
+      <a class="text-link" href="{{ city_government.url | relative_url }}">Explore Sumerian government →</a>
     </article>
     {% endif %}
   </div>
