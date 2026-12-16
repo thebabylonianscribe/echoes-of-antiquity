@@ -89,6 +89,22 @@ The surviving text is preserved on clay tablets, many of them fragmentary. Diffe
 
 This is one reason the epic is so fascinating: the story itself is ancient, but our understanding of it continues to develop through the study of manuscripts, language and archaeology.
 
+## Sumerian poems and the later Akkadian epic
+
+The Sumerian literary tradition includes several independent poems
+about Gilgamesh, including stories about his encounters with Agga,
+Huwawa and the Bull of Heaven. These are not simply chapters removed
+from the later Akkadian epic. They survive as separate compositions
+and offer a glimpse of the different ways scribes told stories about
+the hero.
+
+Samuel Noah Kramer’s study of Sumerian mythology discusses the
+fragmentary state of several of these works and the scholarly effort
+required to reconstruct them. This is a useful reminder that the
+history of Gilgamesh is not a straight line from one original text
+to a single final version. It is a literary tradition preserved
+through distinct compositions, copies and adaptations.
+
 ## Why does Gilgamesh still matter?
 
 The Epic of Gilgamesh belongs to a very different world from our own.
@@ -122,6 +138,15 @@ We are listening to people from the ancient world asking questions about friends
     <li>
       George, Andrew. <em>The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian.</em>
       Penguin Classics, 1999.
+    </li>
+    <li>
+      Kramer, Samuel Noah. <em>Sumerian Mythology: A Study of Spiritual and Literary Achievement in the Third Millennium B.C.</em> See the discussion of Sumerian literary compositions and the Gilgamesh tradition.
+    </li>
+    <li>
+      Jimenez, Enrique. “Mesopotamian Literature.” In
+      <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection</em>,
+      edited by Agnete W. Lassen, Eckart Frahm and Klaus Wagensonner.
+      Yale Peabody Museum of Natural History, 2019.
     </li>
     <li>
       Tigay, Jeffrey H. <em>The Evolution of the Gilgamesh Epic.</em>
