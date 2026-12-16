@@ -5,13 +5,47 @@ description: Find clear answers to questions about ancient Mesopotamia, Sumerian
 permalink: /
 ---
 
-<section class="hero home-hero">
+<section class="hero home-hero home-hero-dynamic" aria-labelledby="home-hero-title">
+  <img
+    class="home-hero-image"
+    id="home-hero-image"
+    src="{{ '/assets/images/babylon-day.webp' | relative_url }}"
+    data-day="{{ '/assets/images/babylon-day.webp' | relative_url }}"
+    data-night="{{ '/assets/images/babylon-night.webp' | relative_url }}"
+    alt=""
+    aria-hidden="true"
+    fetchpriority="high"
+    decoding="async">
+  <div class="home-hero-content">
   <p class="eyebrow">A FIELD GUIDE TO THE ANCIENT WORLD</p>
-  <h1>Read the signs.<br><em>Discover the world.</em></h1>
+  <h1 id="home-hero-title">Read the signs.<br><em>Discover the world.</em></h1>
   <p class="hero-copy">Have a question about the ancient world? Start here. Explore the people, ideas, writing and everyday lives behind the first civilizations.</p>
   <a class="button" href="#start-here">Find what you're curious about <span aria-hidden="true">↓</span></a>
   <p class="hero-note">No history background required. Just curiosity.</p>
+  </div>
 </section>
+
+<script>
+(function () {
+  const image = document.getElementById("home-hero-image");
+  if (!image) return;
+
+  function setHeroTimeOfDay() {
+    const hour = new Date().getHours();
+    const isNight = hour >= 18 || hour < 6;
+    const nextImage = isNight ? image.dataset.night : image.dataset.day;
+    if (nextImage && image.getAttribute("src") !== nextImage) {
+      image.setAttribute("src", nextImage);
+    }
+    document.documentElement.dataset.heroTime = isNight ? "night" : "day";
+  }
+
+  setHeroTimeOfDay();
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) setHeroTimeOfDay();
+  });
+})();
+</script>
 
 <section class="site-search" aria-labelledby="site-search-title">
   <div class="site-search-inner">
