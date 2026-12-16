@@ -19,12 +19,14 @@ permalink: /discover/
   <a href="#writing">Writing & knowledge</a>
   <a href="#stories">Myths & literature</a>
   <a href="#daily-life">Daily life & games</a>
+  <a href="#economy">Economy & trade</a>
 </nav>
 
 {% assign mesopotamia = site.posts | where: "url", "/discover/ancient-mesopotamia/" | first %}
 {% assign sumer = site.posts | where: "url", "/discover/sumerian-civilization/" | first %}
 {% assign king_list = site.posts | where: "url", "/discover/sumerian-king-list/" | first %}
 {% assign city_government = site.posts | where: "url", "/discover/how-sumerian-cities-were-governed/" | first %}
+{% assign eridu = site.posts | where: "url", "/discover/eridu-city-of-enki/" | first %}
 <section class="discover-section" id="civilizations">
   <div class="section-heading">
     <p class="eyebrow">01 / PLACES & PEOPLE</p>
@@ -62,6 +64,14 @@ permalink: /discover/
       <h3><a href="{{ city_government.url | relative_url }}">{{ city_government.title }}</a></h3>
       <p>{{ city_government.description }}</p>
       <a class="text-link" href="{{ city_government.url | relative_url }}">Explore Sumerian government →</a>
+    </article>
+    {% endif %}
+    {% if eridu %}
+    <article class="discover-card">
+      <span class="card-index">EARLY CITIES & RELIGION</span>
+      <h3><a href="{{ eridu.url | relative_url }}">{{ eridu.title }}</a></h3>
+      <p>{{ eridu.description }}</p>
+      <a class="text-link" href="{{ eridu.url | relative_url }}">Discover ancient Eridu →</a>
     </article>
     {% endif %}
   </div>
@@ -160,6 +170,25 @@ permalink: /discover/
       <p>Explore a reconstructed day in a Sumerian city through the perspectives of different people and their work.</p>
       <a class="text-link" href="{{ '/experience/day-in-sumer/' | relative_url }}">Step into a Sumerian city →</a>
     </article>
+  </div>
+</section>
+
+{% assign trade = site.posts | where: "url", "/discover/mesopotamian-trade-and-economy/" | first %}
+<section class="discover-section" id="economy">
+  <div class="section-heading">
+    <p class="eyebrow">05 / ECONOMY & CONNECTIONS</p>
+    <h2>How did Mesopotamian cities connect with the wider world?</h2>
+    <p>Explore the resources, routes and economic relationships that linked local communities to distant regions.</p>
+  </div>
+  <div class="discover-grid">
+    {% if trade %}
+    <article class="discover-card">
+      <span class="card-index">TRADE & ECONOMIC LIFE</span>
+      <h3><a href="{{ trade.url | relative_url }}">{{ trade.title }}</a></h3>
+      <p>{{ trade.description }}</p>
+      <a class="text-link" href="{{ trade.url | relative_url }}">Explore Mesopotamian trade →</a>
+    </article>
+    {% endif %}
   </div>
 </section>
 
