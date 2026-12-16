@@ -234,7 +234,6 @@ permalink: /discover/sumerian-king-list/
   <ul>
     <li>Charles River Editors. <em>Eridu: The History and Legacy of the Oldest City in Ancient Mesopotamia.</em> See the discussion of the Eridu Genesis and the antediluvian section of the King List.</li>
     <li>Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds. <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection.</em> Yale Peabody Museum of Natural History, 2019. Chapter 14, “Mesopotamian Ideas of the Past.”</li>
-  <ul>
     <li>Kramer, Samuel Noah. <em>The Sumerians: Their History, Culture, and Character.</em> University of Chicago Press, 1963. See the discussion of the King List in the chapter on sources for Sumerian history.</li>
   </ul>
 
