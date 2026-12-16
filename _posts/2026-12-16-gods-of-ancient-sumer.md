@@ -182,6 +182,37 @@ permalink: /discover/gods-of-ancient-sumer/
     emphases developed in different linguistic and historical settings.
   </p>
 
+  <h2>How do we know what Sumerians believed?</h2>
+
+  <p>
+    There is no single surviving book that sets out a complete Sumerian
+    theology. Our evidence comes from different kinds of texts and
+    objects: hymns, myths, prayers, offerings, divine lists, royal
+    inscriptions, personal names and temple remains. Each source
+    answers a different kind of question. A myth may explore a god's
+    relationships and powers; an offering list may show which deity
+    received goods at a particular place; a royal inscription may
+    present a ruler as favoured by a god.
+  </p>
+
+  <p>
+    These sources also belong to different periods. A literary tablet
+    copied in the Old Babylonian period may preserve a story with a
+    longer history, but the date of the surviving copy is not
+    automatically the date when the composition was first created.
+    The same caution applies when comparing Sumerian texts with later
+    Akkadian versions. Shared divine figures do not mean that every
+    story or religious practice remained unchanged.
+  </p>
+
+  <p>
+    Kramer’s survey remains a useful introduction to the myths and
+    literary compositions known in his time. It should be read as a
+    major twentieth-century synthesis, alongside modern text editions
+    and digital corpora such as ETCSL and ORACC, rather than as the
+    final word on every deity or tradition.
+  </p>
+
   <h2>Why did gods have connections with particular cities?</h2>
 
   <p>
@@ -298,6 +329,12 @@ permalink: /discover/gods-of-ancient-sumer/
       <strong>Cuneiform Digital Library Initiative (CDLI).</strong>
       Digital catalogue and research resources for cuneiform objects.
       <a href="https://cdli.mpiwg-berlin.mpg.de/" target="_blank" rel="noopener noreferrer">Explore CDLI</a>.
+    </li>
+    <li>
+      <strong>Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds.</strong>
+      <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection.</em>
+      Yale Peabody Museum of Natural History, 2019. Useful for the
+      material and historical context of Mesopotamian religious life.
     </li>
     <li>
       <strong>ORACC — The Open Richly Annotated Cuneiform Corpus.</strong>
