@@ -3006,8 +3006,9 @@ button, input, select, textarea { max-width: 100%; }
 
 /* ARTICLE EDITORIAL ILLUSTRATIONS */
 .article-illustration {
-  width: min(100%, 420px);
-  margin: 30px 0 0;
+  width: 100%;
+  max-width: 780px;
+  margin: 30px auto 0;
 }
 
 .article-illustration img {
@@ -3020,7 +3021,6 @@ button, input, select, textarea { max-width: 100%; }
 
 @media (max-width: 760px) {
   .article-illustration {
-    width: min(100%, 340px);
     margin-top: 24px;
   }
 }
