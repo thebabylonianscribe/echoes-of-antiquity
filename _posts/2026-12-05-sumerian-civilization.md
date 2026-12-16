@@ -43,6 +43,25 @@ The region's waterways and connections to the Persian Gulf also helped communiti
 
 For a wider geographical overview, see our guide to <a href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">Ancient Mesopotamia</a>.
 
+## A long development, not a single founding moment
+
+The emergence of Sumerian urban civilization was a gradual process.
+The Ubaid period (roughly the sixth to fifth millennia BCE, with
+regional chronological variation) is associated with distinctive
+settlement patterns and material culture across southern Mesopotamia.
+During the later fourth millennium BCE, the Uruk period saw major
+changes in settlement size, administration, craft production and
+long-distance connections. The earliest proto-cuneiform records
+belong to this wider Uruk context.
+
+By the Early Dynastic period in the third millennium BCE, cities such
+as Ur, Uruk and Lagash had developed into prominent political centres
+with rulers, temples, households and competing institutions. These
+periods are archaeological and historical frameworks, not neat
+boundaries between completely separate populations. They help
+historians describe change over time without imagining that Sumerian
+civilization appeared fully formed in one generation.
+
 ## When Did the Sumerian Civilization Begin?
 
 There is no single date that marks the beginning of Sumerian civilization.
@@ -171,6 +190,23 @@ Children in some households received training in practical skills, while those w
 
 Ancient Sumer was therefore not only a world of temples and rulers. It was also a world of work, family life, education, trade and recreation.
 
+## What does “Sumerian” mean?
+
+“Sumerian” can refer to the Sumerian language, the people and
+communities associated with it, or the historical culture of
+southern Mesopotamia. These meanings overlap, but they are not
+identical. The region was multilingual and politically interconnected,
+and its inhabitants interacted with speakers of Akkadian and other
+languages. Sumerian continued to be used as a language of scholarship
+and learned writing long after it ceased to be the everyday language
+of most inhabitants.
+
+For that reason, the end of Sumer as a distinct political and
+linguistic community should not be confused with the disappearance
+of its cultural traditions. Sumerian literature, religious ideas,
+scribal practices and technical vocabulary continued to be copied
+and studied in later Mesopotamian societies.
+
 ## What Happened to the Sumerian Civilization?
 
 Sumerian political independence changed over time.
@@ -204,6 +240,8 @@ The history of Sumer is not the story of a single invention or a single people a
 
 ## References and Further Reading
 
+- Crawford, Harriet. *Sumer and the Sumerians*. 2nd ed. Cambridge University Press, 2004. A major archaeological and historical synthesis of southern Mesopotamia.
+- Kramer, Samuel Noah. *The Sumerians: Their History, Culture, and Character*. University of Chicago Press, 1963. Especially the discussion of the limits and fragmentary character of the historical evidence.
 - The Metropolitan Museum of Art, essays and collection materials on ancient Mesopotamia.
 - The British Museum, collection and research materials on ancient Iraq.
 - The Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford.
