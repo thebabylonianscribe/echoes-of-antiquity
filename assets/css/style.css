@@ -3008,7 +3008,7 @@ button, input, select, textarea { max-width: 100%; }
   display: block;
   width: 100%;
   max-width: 700px;
-  margin: 30px auto 0;
+  margin: 30px auto 48px;
   padding: 11px;
   box-sizing: border-box;
   background:
@@ -3033,7 +3033,7 @@ button, input, select, textarea { max-width: 100%; }
 
 @media (max-width: 760px) {
   .article-illustration {
-    margin-top: 24px;
+    margin: 24px auto 28px;
     padding: 7px;
   }
 }
