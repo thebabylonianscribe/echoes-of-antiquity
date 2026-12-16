@@ -7,6 +7,8 @@ categories:
   - discover
 tags:
   - civilizations
+image: /assets/images/articles/ancient-mesopotamia.webp
+image_alt: "Illustration of ancient Mesopotamia between the Tigris and Euphrates rivers, with ancient cities and ziggurats"
 permalink: /discover/ancient-mesopotamia/
 ---
 
