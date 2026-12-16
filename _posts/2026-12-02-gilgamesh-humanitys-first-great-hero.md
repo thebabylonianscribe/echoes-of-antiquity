@@ -7,7 +7,7 @@ categories:
   - discover
 tags:
   - myths
-author: Echoes of Antiquity
+author: Echoes of Babylon
 permalink: /discover/gilgamesh-humanitys-first-great-hero/
 ---
 
