@@ -198,6 +198,28 @@ permalink: /discover/how-sumerian-cities-were-governed/
     scholarly interpretation.
   </p>
 
+  <h2>Administration, resources and the limits of the evidence</h2>
+
+  <p>
+    Administrative tablets provide a different view of power from royal
+    inscriptions. They can record quantities of grain, wool, livestock,
+    land or labour, revealing how institutions measured and moved
+    resources. The Yale Babylonian Collection's survey of Mesopotamian
+    economy and trade emphasizes that early records often focus on
+    production, storage and administration. Trade itself is sometimes
+    visible indirectly, through imported materials and the routes
+    required to obtain them.
+  </p>
+
+  <p>
+    This evidence helps explain why temples and palaces mattered, but
+    it does not justify imagining a single uniform system in which
+    every economic activity was centrally directed. Institutional
+    archives preserve the activities of the institutions that created
+    them; they are not a complete census of all households, merchants
+    or local exchanges.
+  </p>
+
   <h2>How historians reconstruct Sumerian government</h2>
 
   <p>
@@ -246,6 +268,8 @@ permalink: /discover/how-sumerian-cities-were-governed/
   <h2>Further reading</h2>
 
   <ul>
+    <li>Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds. <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection.</em> Yale Peabody Museum of Natural History, 2019. Especially chapters 5, “Kings and Conflict,” and 7, “Mesopotamian Economy and Trade.”</li>
+    <li>Crawford, Harriet. <em>Sumer and the Sumerians.</em> 2nd ed. Cambridge University Press, 2004.</li>
     <li>Kramer, Samuel Noah. <em>The Sumerians: Their History, Culture, and Character.</em> University of Chicago Press, 1963. See the discussions of social and economic organization, Lagash and the reforms of Urukagina.</li>
   </ul>
 
