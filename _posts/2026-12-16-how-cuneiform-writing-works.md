@@ -12,17 +12,6 @@ tags:
 permalink: /discover/how-cuneiform-writing-works/
 ---
 
-<section class="page-heading">
-  <p class="eyebrow">DISCOVER · UNDERSTANDING CUNEIFORM</p>
-  <h1>How Does Cuneiform Writing Work?</h1>
-  <p class="hero-copy">
-    Cuneiform was not an alphabet in which every sign represented one
-    sound. Its signs could stand for words, syllables and other clues
-    that helped readers understand a text. Here is how the system worked.
-  </p>
-  <p class="article-meta">A beginner’s guide to signs, readings and meaning</p>
-</section>
-
 <article class="prose article-content">
 
   <p class="article-lead">
