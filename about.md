@@ -1,7 +1,32 @@
 ---
 layout: default
-title: About this project
+title: About Echoes of Antiquity
+description: Learn about Echoes of Antiquity, an independent educational project exploring ancient Mesopotamia, cuneiform and the societies that shaped the ancient world.
 permalink: /about/
 ---
-<section class="page-heading"><p class="eyebrow">ABOUT THE PROJECT</p><h1>Curiosity, with context.</h1></section>
-<div class="prose"><p>Echoes of Antiquity is an independent educational project about ancient writing and the worlds that produced it.</p><h2>Editorial standard</h2><ul><li>Distinguish sign identity, reading, lexical value and contextual translation.</li><li>Label uncertainty and avoid presenting glosses as definitive translations.</li><li>Provide source references and licensing information as the dataset grows.</li><li>Do not reproduce third-party lexical databases without checking their reuse terms.</li></ul><h2>Current limitations</h2><p>The first prototype contains a tiny starter dataset for interface testing. It is not a complete dictionary, a scholarly edition or an automatic translator. Entries must be reviewed and sourced before the tool is promoted as an authoritative reference.</p></div>
+
+<section class="page-heading">
+  <p class="eyebrow">ABOUT THE PROJECT</p>
+  <h1>Curiosity, with context.</h1>
+  <p class="hero-copy">Echoes of Antiquity is an independent educational project exploring the people, writing, stories and material cultures of the ancient world.</p>
+</section>
+
+<div class="prose">
+  <h2>What you can explore</h2>
+  <p>The site brings together accessible historical introductions, guided learning paths and interactive experiences. Its first major areas focus on ancient Mesopotamia, Sumerian civilization and cuneiform writing.</p>
+
+  <h2>How we approach the evidence</h2>
+  <ul>
+    <li>Distinguish a cuneiform sign from its readings, lexical values and meaning in a particular text.</li>
+    <li>Make uncertainty visible and avoid presenting a short gloss as a definitive translation.</li>
+    <li>Separate evidence from modern reconstruction, especially when discussing daily life, beliefs and ancient stories.</li>
+    <li>Identify the historical period, language and cultural context rather than treating Mesopotamia as one unchanging civilization.</li>
+    <li>Provide references and acknowledge the limits of the available evidence.</li>
+  </ul>
+
+  <h2>About the Cuneiform Transliteration Converter</h2>
+  <p>The converter currently offers a Sumerian sign lookup based on the site's documented sign dataset. It matches transliterated input to possible cuneiform signs; it does not parse grammar or translate complete sentences. Akkadian support is not yet available.</p>
+
+  <h2>An independent educational resource</h2>
+  <p>Echoes of Antiquity is designed as an accessible starting point for curious readers, students and educators. It is not a substitute for specialist editions, dictionaries or academic research. Where readings or interpretations are uncertain, that uncertainty should remain visible.</p>
+</div>
