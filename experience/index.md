@@ -86,27 +86,6 @@ cuneiform_learning: true
 </section>
 
 <section class="experience-context">
-  <p class="eyebrow">ANOTHER INTERACTIVE EXPERIENCE</p>
-  <h2>Write Your Name in Cuneiform.</h2>
-  <p>Try a modern sound-matching activity using signs from our introductory Sumerian dataset.</p>
-  <a class="text-link" href="{{ '/experience/name-in-cuneiform/' | relative_url }}">Create your cuneiform-inspired name →</a>
-</section>
-
-<section class="experience-context">
-  <p class="eyebrow">INTERACTIVE STORY</p>
-  <h2>A Day in Ancient Sumer.</h2>
-  <p>Explore everyday life from the perspective of a farmer, a scribe apprentice or a craftworker.</p>
-  <a class="text-link" href="{{ '/experience/day-in-sumer/' | relative_url }}">Step into a Sumerian city →</a>
-</section>
-
-<section class="experience-context">
-  <p class="eyebrow">ANCIENT BOARD GAME</p>
-  <h2>The Royal Game of Ur.</h2>
-  <p>Explore one of the world's oldest known board games and test your knowledge of its archaeological evidence.</p>
-  <a class="text-link" href="{{ '/experience/royal-game-of-ur/' | relative_url }}">Take the Royal Game of Ur challenge →</a>
-</section>
-
-<section class="experience-context">
   <p class="eyebrow">WHY THESE RECORDS MATTER</p>
   <h2>Writing helped organize everyday life.</h2>
   <p>Many surviving Mesopotamian tablets are administrative documents: they record goods, labor, deliveries, rations and transactions. Such records reveal how institutions managed resources and how writing became part of ordinary economic activity.</p>
