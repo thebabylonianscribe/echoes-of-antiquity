@@ -12,17 +12,6 @@ tags:
 permalink: /discover/gods-of-ancient-sumer/
 ---
 
-<section class="page-heading">
-  <p class="eyebrow">DISCOVER · GODS & BELIEFS</p>
-  <h1>Who Were the Gods of Ancient Sumer?</h1>
-  <p class="hero-copy">
-    The Sumerians imagined a world shaped by many divine powers.
-    Meet five important deities and explore the stories, temples
-    and ideas through which people understood them.
-  </p>
-  <p class="article-meta">An introduction to Sumerian religion and mythology</p>
-</section>
-
 <article class="prose article-content">
 
   <p class="article-lead">
