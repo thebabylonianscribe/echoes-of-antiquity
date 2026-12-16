@@ -1,5 +1,6 @@
 ---
 layout: article
+image: /assets/images/articles/gilgamesh.webp
 title: "The Epic of Gilgamesh: Summary, Story and Characters"
 description: "Meet Gilgamesh, the legendary king whose ancient story explores friendship, ambition, loss and the search for immortality."
 date: 2026-12-02
