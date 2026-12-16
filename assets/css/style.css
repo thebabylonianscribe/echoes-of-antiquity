@@ -2400,3 +2400,30 @@ button.progress-reset:hover {
   .explore-topic-nav { flex-wrap: nowrap; overflow-x: auto; }
   .explore-topic-nav a { flex: 0 0 auto; }
 }
+
+
+/* ARTICLE WAYFINDING */
+.article-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  max-width: 820px;
+  margin: 24px auto 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+.article-breadcrumbs a {
+  color: var(--terra);
+  text-decoration: none;
+}
+.article-breadcrumbs a:hover { text-decoration: underline; }
+.article-breadcrumbs [aria-current="page"] {
+  max-width: min(52vw, 360px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .article-breadcrumbs { margin-top: 18px; }
+}
