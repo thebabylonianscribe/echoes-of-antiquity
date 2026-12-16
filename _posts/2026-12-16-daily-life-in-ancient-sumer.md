@@ -104,7 +104,7 @@ What connected them was the urban and agricultural landscape of southern Mesopot
 - Crawford, Harriet. *Sumer and the Sumerians*. 2nd ed. Cambridge: Cambridge University Press, 2004.
 - Hammurabi. *The Code of Hammurabi*, Law 117. Old Babylonian period. (Cited here specifically for the three-year debt-service provision, not as a general Sumerian law.)
 - Kramer, Samuel Noah. *The Sumerians: Their History, Culture, and Character*. Chicago: University of Chicago Press, 1963.
-- Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds. *Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection*. New Haven: Yale Peabody Museum of Natural History, 2019.
+- Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds. *Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection*. New Haven: Yale Peabody Museum of Natural History, 2019. Especially chapters 7, “Mesopotamian Economy and Trade”; 8, “Women, Family Life, and Gender”; and 11, “Becoming a Scribe: On Aspects of Education and Apprenticeship in Ancient Mesopotamia.”
 
 ## Editorial note
 
