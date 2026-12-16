@@ -198,6 +198,30 @@ permalink: /discover/how-sumerian-cities-were-governed/
     scholarly interpretation.
   </p>
 
+  <h2>Urukagina and the language of reform</h2>
+
+  <p>
+    The reforms associated with Urukagina (also read Uruinimgina),
+    ruler of Lagash in the twenty-fourth century BCE, are among the
+    most discussed examples of royal claims about justice and
+    administrative change. The inscriptions describe measures
+    presented as protections against abuses by officials and powerful
+    institutions. They are valuable evidence for the language of
+    reform and the tensions surrounding authority, property and
+    temple administration.
+  </p>
+
+  <p>
+    These texts are royal inscriptions, not neutral reports written
+    by an independent observer. They present the ruler's actions in
+    a favourable light and must be read alongside other evidence.
+    Kramer discusses the reforms in the context of conflict between
+    temple and palace interests at Lagash, while also acknowledging
+    the limitations of the surviving documentation. The precise
+    institutional arrangements cannot be reconstructed from a
+    single reform text alone.
+  </p>
+
   <h2>Administration, resources and the limits of the evidence</h2>
 
   <p>
