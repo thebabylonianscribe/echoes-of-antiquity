@@ -7,7 +7,7 @@ categories:
   - discover
 tags:
   - daily-life
-author: Echoes of Antiquity
+author: Echoes of Babylon
 permalink: /discover/royal-game-of-ur/
 ---
 
