@@ -174,6 +174,21 @@ permalink: /discover/sumerian-king-list/
     and its ideological purpose are not mutually exclusive.
   </p>
 
+  <h2>Why the list begins with Eridu</h2>
+
+  <p>
+    The association of the earliest kingship with Eridu is significant
+    even though the rulers placed before the Flood cannot be treated
+    as securely dated historical figures. Eridu also appears in
+    traditions about the origins of cities and the organization of
+    human life. The Eridu Genesis, preserved in later manuscripts,
+    connects the establishment of cities with kingship, the work of
+    clearing canals and the distribution of resources. These stories
+    illuminate how later Mesopotamians imagined the beginnings of
+    organized society; they are not contemporary records of the
+    prehistoric settlement.
+  </p>
+
   <h2>How historians use the Sumerian King List today</h2>
 
   <p>
@@ -216,6 +231,9 @@ permalink: /discover/sumerian-king-list/
 
   <h2>Further reading</h2>
 
+  <ul>
+    <li>Charles River Editors. <em>Eridu: The History and Legacy of the Oldest City in Ancient Mesopotamia.</em> See the discussion of the Eridu Genesis and the antediluvian section of the King List.</li>
+    <li>Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds. <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection.</em> Yale Peabody Museum of Natural History, 2019. Chapter 14, “Mesopotamian Ideas of the Past.”</li>
   <ul>
     <li>Kramer, Samuel Noah. <em>The Sumerians: Their History, Culture, and Character.</em> University of Chicago Press, 1963. See the discussion of the King List in the chapter on sources for Sumerian history.</li>
   </ul>
