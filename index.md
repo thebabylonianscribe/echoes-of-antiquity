@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Explore the Ancient World
-description: Find clear answers to questions about ancient Mesopotamia, Sumerian writing, mythology and everyday life. Explore stories, learning paths and interactive activities.
+title: Ancient Mesopotamia, Sumer & Cuneiform
+description: Explore ancient Mesopotamia, Sumerian civilization, cuneiform writing, mythology and daily life through accessible articles, learning paths and interactive tools.
 permalink: /
 ---
 
