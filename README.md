@@ -1,4 +1,4 @@
-# Echoes of Antiquity — MVP
+# Echoes of Babylon
 
 Static Jekyll site with a browser-side Sumerian sign and word lookup prototype.
 
