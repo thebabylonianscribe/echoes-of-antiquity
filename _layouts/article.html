@@ -13,7 +13,7 @@ layout: default
 <article class="article-page">
   <header class="article-header">
     <p class="eyebrow">
-      {% if page.categories contains "discover" %}DISCOVER THE ANCIENT WORLD{% else %}ECHOES OF ANTIQUITY{% endif %}
+      {% if page.categories contains "discover" %}DISCOVER THE ANCIENT WORLD{% else %}{{ site.title | upcase }}{% endif %}
     </p>
     <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="article-deck">{{ page.description }}</p>{% endif %}
