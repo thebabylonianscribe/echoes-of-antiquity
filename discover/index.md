@@ -84,6 +84,7 @@ permalink: /discover/
 </section>
 
 {% assign gilgamesh = site.posts | where: "url", "/discover/gilgamesh-humanitys-first-great-hero/" | first %}
+{% assign sumerian_gods = site.posts | where: "url", "/discover/gods-of-ancient-sumer/" | first %}
 <section class="discover-section" id="stories">
   <div class="section-heading">
     <p class="eyebrow">03 / MYTHS & LITERATURE</p>
@@ -97,6 +98,14 @@ permalink: /discover/
       <h3><a href="{{ gilgamesh.url | relative_url }}">{{ gilgamesh.title }}</a></h3>
       <p>{{ gilgamesh.description }}</p>
       <a class="text-link" href="{{ gilgamesh.url | relative_url }}">Explore the Epic of Gilgamesh →</a>
+    </article>
+    {% endif %}
+    {% if sumerian_gods %}
+    <article class="discover-card">
+      <span class="card-index">SUMERIAN RELIGION</span>
+      <h3><a href="{{ sumerian_gods.url | relative_url }}">{{ sumerian_gods.title }}</a></h3>
+      <p>{{ sumerian_gods.description }}</p>
+      <a class="text-link" href="{{ sumerian_gods.url | relative_url }}">Meet the Sumerian gods →</a>
     </article>
     {% endif %}
   </div>
