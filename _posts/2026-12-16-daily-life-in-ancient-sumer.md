@@ -86,6 +86,49 @@ The physical setting of scribal education also varied. Archaeological finds from
 
 One famous literary composition, often known as *Schooldays*, describes a pupil’s difficult experiences and repeated punishments. It offers a vivid glimpse of scribal culture, but it is a literary and humorous text, not a straightforward school inspection report. Its scenes should not be treated as a precise record of what happened to every student.
 
+## Households, women and family responsibilities
+
+Households were central to economic and social life. They could include
+more than a married couple and their children: extended relatives,
+dependants and workers might also be connected to a household. The
+surviving documents show families dealing with property, marriage,
+inheritance, work and obligations, but the evidence varies considerably
+from one period and city to another.
+
+Women appear in legal, economic and administrative records in a range
+of roles. Their circumstances were not uniform: status, wealth, family
+position and whether a woman belonged to a palace or temple household
+could shape her opportunities and responsibilities. A handful of
+documents cannot be used to describe the experience of every woman
+in Sumer, and later Babylonian evidence should not automatically be
+treated as a direct picture of earlier Sumerian life.
+
+The Yale Babylonian Collection's research on women, family life and
+gender is useful here because it places individual records in their
+social setting. It also reminds us that “daily life” is not only a
+story about male rulers, soldiers and scribes; households and the
+work of women were part of the institutions and economies that
+sustained Mesopotamian cities.
+
+## Learning and the limits of the school evidence
+
+Scribal education is one of the best-known aspects of Mesopotamian
+intellectual life, but its history is difficult to reconstruct. Kramer
+himself cautioned in the preface to *The Sumerians* that the evidence
+for education had only recently become clearer in his time. Some of
+the school compositions he discusses were then newly recognized,
+and the surviving material does not justify assuming that a single
+school system operated unchanged throughout Sumerian history.
+
+The evidence most often used to describe the *edubba*—including
+exercise tablets and literary compositions about school life—comes
+substantially from the Old Babylonian period. These sources preserve
+older Sumerian literary traditions, but they do not prove that every
+detail of the later scribal curriculum existed in the same form in
+the third millennium BCE. The Yale volume's chapter on scribal
+education and apprenticeship provides a useful modern framework
+for understanding this distinction.
+
 ## What can we know about ordinary Sumerians?
 
 The evidence for daily life in ancient Sumer is rich, but incomplete. Thousands of administrative and legal tablets preserve details about land, labour, food, payments and family transactions. Archaeology reveals houses, tools, pottery, burials and neighbourhoods. Literary works add stories, ideals and glimpses of personal concerns.
@@ -105,6 +148,7 @@ What connected them was the urban and agricultural landscape of southern Mesopot
 - Hammurabi. *The Code of Hammurabi*, Law 117. Old Babylonian period. (Cited here specifically for the three-year debt-service provision, not as a general Sumerian law.)
 - Kramer, Samuel Noah. *The Sumerians: Their History, Culture, and Character*. Chicago: University of Chicago Press, 1963.
 - Lassen, Agnete W., Eckart Frahm, and Klaus Wagensonner, eds. *Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection*. New Haven: Yale Peabody Museum of Natural History, 2019. Especially chapters 7, “Mesopotamian Economy and Trade”; 8, “Women, Family Life, and Gender”; and 11, “Becoming a Scribe: On Aspects of Education and Apprenticeship in Ancient Mesopotamia.”
+- Kramer, Samuel Noah. *Sumerian Mythology: A Study of Spiritual and Literary Achievement in the Third Millennium B.C.* Philadelphia: University of Pennsylvania Press, 1944. Consulted for literary context, not as a comprehensive social history.
 
 ## Editorial note
 
