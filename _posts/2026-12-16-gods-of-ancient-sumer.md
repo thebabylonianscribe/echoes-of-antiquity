@@ -241,32 +241,6 @@ permalink: /discover/gods-of-ancient-sumer/
     major temple.
   </p>
 
-  <h2>How do we know what the Sumerians believed?</h2>
-
-  <p>
-    There is no single surviving book that sets out Sumerian religion
-    as a complete and systematic doctrine. Our understanding comes
-    from different kinds of evidence: hymns, myths, prayers, offering
-    lists, divine lists, royal inscriptions and records connected
-    with temples.
-  </p>
-
-  <p>
-    Each type of source tells us something different. A hymn reveals
-    how a deity was praised; a myth explores relationships and events
-    involving the gods; an offering record can show which deities
-    received attention in a particular institution. None of these
-    sources, by itself, represents every person’s beliefs or every
-    city’s religious life.
-  </p>
-
-  <p>
-    Modern scholars also have to work with damaged tablets, incomplete
-    passages and texts copied long after the earliest periods they
-    describe. Some stories survive in several versions. Interpretations
-    can therefore change as new texts are identified and studied.
-  </p>
-
   <h2>How myths survive in the written record</h2>
 
   <p>
