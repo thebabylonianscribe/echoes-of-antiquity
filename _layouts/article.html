@@ -13,118 +13,40 @@ layout: default
 <article class="article-page">
   <header class="article-header">
     <p class="eyebrow">
-      {% if page.categories contains "discover" %}
-        DISCOVER THE ANCIENT WORLD
-      {% else %}
-        ECHOES OF ANTIQUITY
-      {% endif %}
+      {% if page.categories contains "discover" %}DISCOVER THE ANCIENT WORLD{% else %}ECHOES OF ANTIQUITY{% endif %}
     </p>
-
     <h1>{{ page.title }}</h1>
-
-    {% if page.description %}
-      <p class="article-deck">{{ page.description }}</p>
-    {% endif %}
-
+    {% if page.description %}<p class="article-deck">{{ page.description }}</p>{% endif %}
     <div class="article-meta">
-      {% if page.date %}
-        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
-          {{ page.date | date: "%B %-d, %Y" }}
-        </time>
-      {% endif %}
-
-      {% if page.author %}
-        <span>·</span>
-        <span>{{ page.author }}</span>
-      {% endif %}
+      {% if page.date %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}
+      {% if page.author %}<span>·</span><span>{{ page.author }}</span>{% endif %}
     </div>
   </header>
 
-  <div class="article-content">
-    {{ content }}
-  </div>
+  <div class="article-content">{{ content }}</div>
 
+  {% assign next_steps = site.data.related[page.slug] %}
   <footer class="article-footer">
-    <p>Continue exploring at your own pace.</p>
-    <nav class="related-articles" aria-label="Next steps">
-      <a href="{{ '/discover/' | relative_url }}">Browse all topics →</a>
-      <a href="{{ '/learn/' | relative_url }}">Follow a guided learning path →</a>
-      <a href="{{ '/transliterator/' | relative_url }}">Explore the cuneiform tool →</a>
+    <p class="eyebrow">KEEP EXPLORING</p>
+    <h2>Where to go next</h2>
+    {% if next_steps %}
+    <div class="article-next-grid">
+      {% for item in next_steps %}
+      <a class="article-next-card" href="{{ item.path | relative_url }}">
+        <span class="article-next-label">RELATED NEXT STEP</span>
+        <strong>{{ item.title }}</strong>
+        <span>{{ item.reason }}</span>
+        <span class="article-next-arrow" aria-hidden="true">→</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p>Continue exploring related subjects or follow a guided introduction.</p>
+    {% endif %}
+    <nav class="article-footer-links" aria-label="More ways to explore">
+      <a href="{{ '/discover/' | relative_url }}">All subjects</a>
+      <a href="{{ '/learn/' | relative_url }}">Guided learning</a>
+      <a href="{{ '/experience/' | relative_url }}">Interactive experiences</a>
     </nav>
-  </footer>: default
----
-
-<article class="article-page">
-  <header class="article-header">
-    <p class="eyebrow">
-      {% if page.categories contains "discover" %}
-        DISCOVER THE ANCIENT WORLD
-      {% else %}
-        ECHOES OF ANTIQUITY
-      {% endif %}
-    </p>
-
-    <h1>{{ page.title }}</h1>
-
-    {% if page.description %}
-      <p class="article-deck">{{ page.description }}</p>
-    {% endif %}
-
-    <div class="article-meta">
-      {% if page.date %}
-        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
-          {{ page.date | date: "%B %-d, %Y" }}
-        </time>
-      {% endif %}
-
-      {% if page.author %}
-        <span>·</span>
-        <span>{{ page.author }}</span>
-      {% endif %}
-    </div>
-  </header>
-
-  <div class="article-content">
-    {{ content }}
-  </div>
-
-  <footer class="article-footer">
-  <p>Continue exploring the ancient world.</p>
-
-  <nav class="related-articles" aria-label="Related articles">
-    <a href="{{ '/discover/' | relative_url }}">
-      Explore all stories →
-    </a>
-
-    {% unless page.url contains 'ancient-mesopotamia' %}
-      <a href="{{ '/discover/ancient-mesopotamia/' | relative_url }}">
-        Ancient Mesopotamia →
-      </a>
-    {% endunless %}
-
-    {% unless page.url contains 'sumerian-civilization' %}
-      <a href="{{ '/discover/sumerian-civilization/' | relative_url }}">
-        Sumerian Civilization →
-      </a>
-    {% endunless %}
-
-    {% unless page.url contains 'gilgamesh-humanitys-first-great-hero' %}
-      <a href="{{ '/discover/gilgamesh-humanitys-first-great-hero/' | relative_url }}">
-        The Epic of Gilgamesh →
-      </a>
-    {% endunless %}
-
-    {% unless page.url contains 'royal-game-of-ur' %}
-      <a href="{{ '/discover/royal-game-of-ur/' | relative_url }}">
-        The Royal Game of Ur →
-      </a>
-    {% endunless %}
-
-    {% unless page.url contains 'before-books-clay-tablets' %}
-      <a href="{{ '/discover/before-books-clay-tablets/' | relative_url }}">
-        Before Books, There Were Clay Tablets →
-      </a>
-    {% endunless %}
-  </nav>
-</footer>
+  </footer>
 </article>
