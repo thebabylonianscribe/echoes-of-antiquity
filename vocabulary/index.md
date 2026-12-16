@@ -5,44 +5,57 @@ description: Explore Sumerian words and cuneiform signs through concise, context
 permalink: /vocabulary/
 ---
 
-<section class="page-heading daily-vocabulary-heading">
-  <p class="eyebrow">A DAILY ENCOUNTER WITH THE ANCIENT WORLD</p>
-  <h1>Vocabulary of the Day.<br><em>One word at a time.</em></h1>
-  <p class="hero-copy">
-    Discover a Sumerian word, a cuneiform sign or a historical term —
-    with a short explanation of what the evidence can and cannot tell us.
-  </p>
-</section>
-
-<section class="daily-vocabulary-feature" aria-labelledby="daily-vocabulary-title">
-  <div class="daily-vocabulary-heading-row">
-    <div>
-      <p class="eyebrow">FEATURED SUMERIAN WORD</p>
-      <h2 id="daily-vocabulary-title">LUGAL</h2>
-    </div>
-    <span class="daily-vocabulary-label">SUMERIAN</span>
-  </div>
-
-  <div class="vocabulary-feature-entry">
-    <span class="vocabulary-feature-sign" lang="sux" aria-label="Cuneiform sign LUGAL">𒈗</span>
-    <div>
-      <p class="vocabulary-feature-reading">𒈗 · LUGAL</p>
-      <h3>king · ruler</h3>
-      <p><strong>Why it matters:</strong> LUGAL is a well-known Sumerian writing used for a ruler or king. Its interpretation in an actual text still depends on context.</p>
-      <p class="daily-vocabulary-caption">This is an introductory gloss, not a complete translation of every occurrence or a claim that one sign always has only one meaning.</p>
-      <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Look up Sumerian sign values →</a>
-    </div>
+<section class="vocabulary-hero">
+  <img src="{{ '/assets/images/vocabulary-mesopotamia.svg' | relative_url }}" alt="Illustration of a Mesopotamian ziggurat beside a river at sunset">
+  <div class="vocabulary-hero-copy">
+    <p class="eyebrow">A DAILY ENCOUNTER WITH THE ANCIENT WORLD</p>
+    <h1>Vocabulary of the Day</h1>
+    <p>A new word. A sign. A glimpse into the world behind it.</p>
   </div>
 </section>
 
-<section class="daily-vocabulary-about">
-  <p class="eyebrow">HOW TO READ THESE ENTRIES</p>
-  <h2>A word is a starting point.</h2>
-  <p>
-    Cuneiform signs can have several readings and functions. A vocabulary
-    entry should identify the language, distinguish the sign from its reading
-    and explain when a meaning depends on context. New entries will be added
-    as their supporting information is reviewed.
-  </p>
+<section class="vocabulary-intro">
+  <p>LANGUAGE · WRITING · CULTURE</p>
+  <h2>Discover the ancient world, <em>one word at a time.</em></h2>
+  <p>Each entry introduces a Sumerian word, a cuneiform sign or a historical term, with a concise explanation grounded in context and evidence.</p>
+</section>
+
+<section class="vocabulary-entry" aria-labelledby="vocabulary-entry-title">
+  <div class="vocabulary-entry-art">
+    <span class="vocabulary-entry-art-label">SUMERIAN · SIGN & WORD</span>
+    <span class="vocabulary-entry-glyph" lang="sux" aria-label="Cuneiform sign LUGAL">𒈗</span>
+    <span class="vocabulary-entry-art-caption">A sign with a history</span>
+  </div>
+  <div class="vocabulary-entry-copy">
+    <p class="eyebrow">TODAY'S WORD</p>
+    <h2 id="vocabulary-entry-title">LUGAL</h2>
+    <p class="vocabulary-entry-reading">𒈗 <span>·</span> <em>lugal</em></p>
+    <p class="vocabulary-entry-meaning">king · ruler</p>
+    <div class="vocabulary-entry-rule"></div>
+    <p><strong>Why it matters</strong></p>
+    <p>LUGAL is a well-known Sumerian writing associated with a ruler or king. It appears in royal names, titles and administrative or historical contexts.</p>
+    <p class="vocabulary-entry-context"><strong>Read with context:</strong> A sign can have more than one reading or function. This short gloss introduces a common value; it is not a translation of every occurrence.</p>
+    <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Explore sign values in the Cuneiform Tool →</a>
+  </div>
+  <aside class="vocabulary-related">
+    <p class="eyebrow">FOLLOW THE IDEA</p>
+    <h3>Explore related topics</h3>
+    <a href="{{ '/discover/how-sumerian-cities-were-governed/' | relative_url }}">How Sumerian Cities Were Governed</a>
+    <a href="{{ '/discover/sumerian-king-list/' | relative_url }}">The Sumerian King List</a>
+    <a href="{{ '/discover/sumerian-civilization/' | relative_url }}">Sumerian Civilization</a>
+  </aside>
+</section>
+
+<section class="vocabulary-note">
+  <div>
+    <p class="eyebrow">HOW TO USE THIS PAGE</p>
+    <h2>A word is a <em>starting point.</em></h2>
+  </div>
+  <p>We distinguish the written sign from its reading and meaning, identify the language, and make uncertainty visible. Entries are introductory guides, not substitutes for specialist dictionaries or the study of complete texts.</p>
+</section>
+
+<section class="vocabulary-next">
+  <span class="vocabulary-next-mark" aria-hidden="true">𒀭</span>
+  <div><p class="eyebrow">CONTINUE EXPLORING</p><h2>There is always another sign to discover.</h2></div>
   <a class="text-link" href="{{ '/discover/' | relative_url }}">Explore the ancient world →</a>
 </section>
