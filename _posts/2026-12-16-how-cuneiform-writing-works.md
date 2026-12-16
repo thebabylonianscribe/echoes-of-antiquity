@@ -80,6 +80,20 @@ permalink: /discover/how-cuneiform-writing-works/
     establish how it was read in a particular text.
   </p>
 
+  <h2>What was proto-cuneiform?</h2>
+
+  <p>
+    The earliest large group of Mesopotamian written records comes from
+    Uruk in the late fourth millennium BCE. Scholars call this early
+    stage proto-cuneiform. It was largely logographic: signs generally
+    represented words or categories rather than the syllables used to
+    spell ordinary speech. Its relationship to the Sumerian language
+    remains debated, because the earliest tablets contain few clear
+    phonetic indicators and lack many grammatical elements found in
+    later writing. It is therefore unsafe to assume that every early
+    tablet can be read as a Sumerian sentence.
+  </p>
+
   <h2>3. How signs came to represent sounds</h2>
 
   <p>
@@ -252,6 +266,13 @@ permalink: /discover/how-cuneiform-writing-works/
       University of Chicago Press, 1963. Appendix A,
       “The Origin and Development of the Cuneiform System of Writing,”
       including Figure 6.
+    </li>
+    <li>
+      <strong>Frahm, Eckart, and Klaus Wagensonner.</strong>
+      “Cuneiform Writing: Origins, History, Decipherment.” In
+      <em>Ancient Mesopotamia Speaks: Highlights of the Yale Babylonian Collection</em>,
+      edited by Agnete W. Lassen, Eckart Frahm and Klaus Wagensonner.
+      Yale Peabody Museum of Natural History, 2019, pp. 23–34.
     </li>
     <li>
       <strong>Cuneiform Digital Library Initiative (CDLI).</strong>
