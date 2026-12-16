@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+<title id="title">An illustrated landscape of ancient Mesopotamia at sunset</title>
+<desc id="desc">A monumental stepped ziggurat rises above a river plain, with palm trees and a warm setting sun.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#26394a"/><stop offset=".52" stop-color="#b56f49"/><stop offset="1" stop-color="#e6b46e"/></linearGradient>
+ <linearGradient id="river" x2="0" y2="1"><stop stop-color="#526a6a"/><stop offset="1" stop-color="#243d49"/></linearGradient>
+ <linearGradient id="brick" x2="1" y2="1"><stop stop-color="#d59a58"/><stop offset="1" stop-color="#875137"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f9d99a" stop-opacity=".9"/><stop offset="1" stop-color="#f9d99a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="420" fill="url(#sky)"/>
+<circle cx="1090" cy="145" r="190" fill="url(#glow)"/><circle cx="1090" cy="145" r="45" fill="#f5d69b"/>
+<path d="M0 260 Q220 230 430 270 T850 255 T1440 250 V420 H0Z" fill="#6f684b"/>
+<path d="M0 302 Q240 270 470 308 T920 300 T1440 285 V420 H0Z" fill="#9a754c"/>
+<path d="M0 342 Q220 315 450 350 T900 340 T1440 330 V420 H0Z" fill="url(#river)"/>
+<path d="M0 374 Q250 354 490 382 T960 369 T1440 365" fill="none" stroke="#d9b77d" stroke-width="4" opacity=".6"/>
+<!-- ziggurat terraces -->
+<path d="M430 330 L565 210 H875 L1010 330Z" fill="#71452f"/>
+<path d="M455 300 L565 190 H875 L985 300Z" fill="url(#brick)"/>
+<path d="M520 245 L610 150 H830 L920 245Z" fill="#c58a4e"/>
+<path d="M590 185 L665 105 H775 L850 185Z" fill="#d9a15d"/>
+<path d="M665 112 L720 54 L775 112Z" fill="#e4b56f"/>
+<path d="M455 300 H985 L1010 330 H430Z" fill="#8c573c"/>
+<path d="M520 245 H920 L985 300 H455Z" fill="#a96f43"/>
+<path d="M590 185 H850 L920 245 H520Z" fill="#bd8249"/>
+<path d="M665 112 H775 L850 185 H590Z" fill="#d69b58"/>
+<g stroke="#70452f" stroke-width="3" opacity=".5" fill="none">
+ <path d="M470 290 H970 M535 235 H905 M603 177 H837 M677 106 H763"/>
+ <path d="M550 278 l20 -20 M620 230 l20 -20 M690 174 l20 -20 M760 230 l20 -20 M840 278 l20 -20"/>
+</g>
+<!-- distant settlements -->
+<g fill="#594a39" opacity=".8"><path d="M170 295 v-36 h24 v36 M210 295 v-48 h32 v48 M270 295 v-29 h18 v29 M1160 286 v-45 h26 v45 M1210 286 v-33 h30 v33"/></g>
+<!-- palms -->
+<g stroke="#493e31" stroke-width="8" fill="none" stroke-linecap="round">
+ <path d="M130 315 Q120 260 136 200 M130 250 Q85 205 55 218 M132 235 Q175 185 212 190 M130 220 Q110 175 93 167 M132 220 Q165 150 198 147"/>
+ <path d="M1290 306 Q1300 245 1284 190 M1288 237 Q1240 195 1212 208 M1288 220 Q1330 174 1362 178 M1286 210 Q1270 166 1250 155 M1288 208 Q1320 145 1350 142"/>
+</g>
+<g fill="#697451"><path d="M136 200 Q70 150 38 177 Q85 174 136 200 Q86 120 68 127 Q100 153 136 200 Q130 124 150 115 Q157 160 136 200 Q183 135 210 151 Q174 176 136 200Z"/><path d="M1284 190 Q1225 139 1198 166 Q1245 163 1284 190 Q1240 111 1222 119 Q1250 150 1284 190 Q1280 113 1300 105 Q1305 151 1284 190 Q1332 124 1360 140 Q1322 166 1284 190Z"/></g>
+<g fill="#d6b37b" opacity=".6"><path d="M0 405 Q300 390 570 408 T1120 400 T1440 405 V420 H0Z"/></g>
+</svg>
