@@ -14,12 +14,23 @@ permalink: /discover/
   </p>
 </section>
 
-<nav class="explore-topic-nav" aria-label="Explore topics">
-  <a href="#civilizations">Civilizations</a>
-  <a href="#writing">Writing & knowledge</a>
-  <a href="#stories">Myths & literature</a>
-  <a href="#daily-life">Daily life & games</a>
-  <a href="#economy">Economy & trade</a>
+<section class="explore-start" aria-labelledby="explore-start-title">
+  <p class="eyebrow">CHOOSE YOUR STARTING POINT</p>
+  <h2 id="explore-start-title">What would you like to understand?</h2>
+  <div class="explore-start-grid">
+    <a href="#civilizations"><strong>The big picture</strong><span>Places, people and the rise of cities</span></a>
+    <a href="#writing"><strong>How writing works</strong><span>Clay tablets, signs and cuneiform</span></a>
+    <a href="#stories"><strong>Gods and stories</strong><span>Myths, literature and ancient beliefs</span></a>
+    <a href="#daily-life"><strong>Everyday life</strong><span>Homes, work, food and recreation</span></a>
+  </div>
+</section>
+
+<nav class="explore-topic-nav" aria-label="Explore topics" aria-label="Explore topics">
+  <a href="#civilizations">Places & people</a>
+  <a href="#writing">Writing</a>
+  <a href="#stories">Stories & beliefs</a>
+  <a href="#daily-life">Daily life</a>
+  <a href="#economy">Trade</a>
   <a href="#law">Law & society</a>
 </nav>
 
