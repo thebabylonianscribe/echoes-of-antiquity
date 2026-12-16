@@ -69,6 +69,20 @@
   </header>
 
   <main>
+    {% unless page.url == "/" or page.url == "/search.json" or page.layout == "article" %}
+    <nav class="page-breadcrumbs" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      {% if page.url contains "/discover/" and page.url != "/discover/" %}
+        <a href="{{ '/discover/' | relative_url }}">Explore</a><span aria-hidden="true">/</span>
+      {% elsif page.url contains "/experience/" and page.url != "/experience/" %}
+        <a href="{{ '/experience/' | relative_url }}">Experiences</a><span aria-hidden="true">/</span>
+      {% elsif page.url contains "/learn/" and page.url != "/learn/" %}
+        <a href="{{ '/learn/' | relative_url }}">Learning Paths</a><span aria-hidden="true">/</span>
+      {% endif %}
+      <span aria-current="page">{{ page.title | default: "About" }}</span>
+    </nav>
+    {% endunless %}
     {{ content }}
   </main>
 
