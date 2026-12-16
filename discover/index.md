@@ -25,7 +25,7 @@ permalink: /discover/
   </div>
 </section>
 
-<nav class="explore-topic-nav" aria-label="Explore topics" aria-label="Explore topics">
+<nav class="explore-topic-nav" aria-label="Explore topics">
   <a href="#civilizations">Places & people</a>
   <a href="#writing">Writing</a>
   <a href="#stories">Stories & beliefs</a>
@@ -151,7 +151,6 @@ permalink: /discover/
   </div>
 </section>
 
-{% assign ur_game = site.posts | where: "url", "/discover/royal-game-of-ur/" | first %}
 {% assign daily_life = site.posts | where: "url", "/discover/daily-life-in-ancient-sumer/" | first %}
 <section class="discover-section" id="daily-life">
   <div class="section-heading">
@@ -168,14 +167,13 @@ permalink: /discover/
       <a class="text-link" href="{{ daily_life.url | relative_url }}">Read about daily life in Sumer →</a>
     </article>
     {% endif %}
-    {% if ur_game %}
-    <article class="discover-card">
-      <span class="card-index">GAMES & RECREATION</span>
-      <h3><a href="{{ ur_game.url | relative_url }}">{{ ur_game.title }}</a></h3>
-      <p>{{ ur_game.description }}</p>
-      <a class="text-link" href="{{ ur_game.url | relative_url }}">Discover the Royal Game of Ur →</a>
+    <article class="discover-card explore-feature-card">
+      <span class="card-index">INTERACTIVE GAME</span>
+      <h3>The Royal Game of Ur</h3>
+      <p>Explore an ancient board game through an interactive activity, then read about the surviving board and what is known about its rules.</p>
+      <a class="text-link" href="{{ '/experience/royal-game-of-ur/' | relative_url }}">Try the Royal Game of Ur →</a>
+      <a class="text-link" href="{{ '/discover/royal-game-of-ur/' | relative_url }}">Read its history →</a>
     </article>
-    {% endif %}
     <article class="discover-card explore-feature-card">
       <span class="card-index">INTERACTIVE RECONSTRUCTION</span>
       <h3>A Day in Ancient Sumer</h3>
