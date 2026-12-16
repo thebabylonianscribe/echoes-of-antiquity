@@ -94,6 +94,7 @@ permalink: /discover/
 </section>
 
 {% assign ur_game = site.posts | where: "url", "/discover/royal-game-of-ur/" | first %}
+{% assign daily_life = site.posts | where: "url", "/discover/daily-life-in-ancient-sumer/" | first %}
 <section class="discover-section" id="daily-life">
   <div class="section-heading">
     <p class="eyebrow">04 / DAILY LIFE & GAMES</p>
@@ -101,6 +102,14 @@ permalink: /discover/
     <p>Look beyond palaces and monuments to discover recreation, ordinary activities and the objects people left behind.</p>
   </div>
   <div class="discover-grid">
+    {% if daily_life %}
+    <article class="discover-card">
+      <span class="card-index">DAILY LIFE & SOCIETY</span>
+      <h3><a href="{{ daily_life.url | relative_url }}">{{ daily_life.title }}</a></h3>
+      <p>{{ daily_life.description }}</p>
+      <a class="text-link" href="{{ daily_life.url | relative_url }}">Read about daily life in Sumer →</a>
+    </article>
+    {% endif %}
     {% if ur_game %}
     <article class="discover-card">
       <span class="card-index">GAMES & RECREATION</span>
