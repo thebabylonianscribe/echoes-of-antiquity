@@ -1,5 +1,6 @@
 ---
 layout: article
+image: /assets/images/articles/eridu.webp
 title: "Eridu: The Ancient City of Enki and the Origins of Sumerian Civilization"
 description: "Explore Eridu, one of southern Mesopotamia’s earliest sacred centres, its temple of Enki, archaeological layers and role in Sumerian traditions about the beginnings of civilization."
 date: 2026-12-16
