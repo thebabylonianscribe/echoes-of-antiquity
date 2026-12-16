@@ -1,5 +1,6 @@
 ---
 layout: article
+image: /assets/images/articles/sumerian-government.webp
 title: "How Were Sumerian Cities Governed? Temples, Rulers and Power"
 description: "Explore how power worked in ancient Sumerian city-states, from temple institutions and rulers to palace administration, warfare and political reform."
 date: 2026-12-16
