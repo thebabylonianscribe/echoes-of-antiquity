@@ -1,6 +1,6 @@
 # Cuneiform data schema
 
-This directory contains reusable, static JSON datasets for the Echoes of Antiquity learning tools.
+This directory contains reusable, static JSON datasets for the Echoes of Babylon learning tools.
 
 ## Files
 
