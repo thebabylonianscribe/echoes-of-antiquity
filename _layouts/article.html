@@ -21,6 +21,11 @@ layout: default
       {% if page.date %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}
       {% if page.author %}<span>·</span><span>{{ page.author }}</span>{% endif %}
     </div>
+    {% if page.image %}
+    <figure class="article-illustration">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" loading="eager" decoding="async">
+    </figure>
+    {% endif %}
   </header>
 
   <div class="article-content">{{ content }}</div>
