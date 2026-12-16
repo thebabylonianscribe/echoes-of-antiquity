@@ -20,6 +20,7 @@ permalink: /discover/
   <a href="#stories">Myths & literature</a>
   <a href="#daily-life">Daily life & games</a>
   <a href="#economy">Economy & trade</a>
+  <a href="#law">Law & society</a>
 </nav>
 
 {% assign mesopotamia = site.posts | where: "url", "/discover/ancient-mesopotamia/" | first %}
@@ -187,6 +188,25 @@ permalink: /discover/
       <h3><a href="{{ trade.url | relative_url }}">{{ trade.title }}</a></h3>
       <p>{{ trade.description }}</p>
       <a class="text-link" href="{{ trade.url | relative_url }}">Explore Mesopotamian trade →</a>
+    </article>
+    {% endif %}
+  </div>
+</section>
+
+{% assign hammurabi = site.posts | where: "url", "/discover/hammurabis-laws-explained/" | first %}
+<section class="discover-section" id="law">
+  <div class="section-heading">
+    <p class="eyebrow">06 / LAW & SOCIETY</p>
+    <h2>How did ancient Mesopotamians define justice?</h2>
+    <p>Explore written law collections and the social values, obligations and hierarchies they reveal.</p>
+  </div>
+  <div class="discover-grid">
+    {% if hammurabi %}
+    <article class="discover-card">
+      <span class="card-index">BABYLONIAN LAW</span>
+      <h3><a href="{{ hammurabi.url | relative_url }}">{{ hammurabi.title }}</a></h3>
+      <p>{{ hammurabi.description }}</p>
+      <a class="text-link" href="{{ hammurabi.url | relative_url }}">Explore Hammurabi’s laws →</a>
     </article>
     {% endif %}
   </div>
