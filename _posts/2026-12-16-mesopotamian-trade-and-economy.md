@@ -1,5 +1,6 @@
 ---
 layout: article
+image: /assets/images/articles/mesopotamian-trade.webp
 title: "Trade in Ancient Mesopotamia: How Cities Obtained the Resources They Needed"
 description: "Discover how ancient Mesopotamian cities exchanged grain, textiles, metals and other goods, and why trade connected local economies to distant regions."
 date: 2026-12-16
