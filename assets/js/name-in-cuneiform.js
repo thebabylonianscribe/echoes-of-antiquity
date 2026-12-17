@@ -56,7 +56,7 @@
         if (
           reading.language !== "Sumerian" ||
           reading.type !== "syllabic" ||
-          !/^[a-z]+$/i.test(reading.form || "")
+          (reading.form || "").length < 2 || !/^[a-z]+$/i.test(reading.form || "")
         ) return;
 
         const key = reading.form.toLowerCase();
