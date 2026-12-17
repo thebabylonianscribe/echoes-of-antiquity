@@ -6,7 +6,7 @@
   const button = document.getElementById("name-generate");
   const output = document.getElementById("name-output");
   const details = document.getElementById("name-details");
-  if (!input || !button || !output || !details) return;
+  if (!input || !button || !output || !details || !pronunciationInput) return;
 
   const base = (window.SITE_BASEURL || "").replace(/\/$/, "");
   let signs = [];
@@ -15,23 +15,6 @@
   function normalize(value) {
     return String(value || "").toLowerCase().normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "");
-  }
-
-  // A deliberately modest English spelling-to-sound approximation.
-  // It is not a dictionary pronunciation engine or IPA transcription.
-  function estimateEnglishSounds(value) {
-    let s = normalize(value);
-    const rules = [
-      [/tion/g, "shun"], [/tch/g, "ch"], [/dge/g, "j"],
-      [/igh/g, "eye"], [/eigh/g, "ay"], [/ough/g, "oh"],
-      [/ph/g, "f"], [/sh/g, "sh"], [/ch/g, "ch"], [/th/g, "th"],
-      [/wh/g, "w"], [/ck/g, "k"], [/qu/g, "kw"], [/x/g, "ks"],
-      [/c(?=[eiy])/g, "s"], [/c/g, "k"], [/g(?=[eiy])/g, "j"]
-    ];
-    rules.forEach(([pattern, replacement]) => { s = s.replace(pattern, replacement); });
-    // A final silent e is a common pattern, but not universal.
-    s = s.replace(/([b-df-hj-np-tv-z])e$/, "$1");
-    return s;
   }
 
   function escapeHtml(value) {
@@ -51,82 +34,74 @@
       if (reading.language !== "Sumerian" || reading.type !== "syllabic" ||
           form.length < 2 || !/^[a-z]+$/i.test(form)) return;
       const key = form.toLowerCase();
-      const candidate = {
+      const id = sign.id + ":" + key;
+      if (!unique.has(id)) unique.set(id, {
         key, sign, status: sign.verification?.status || "unclassified",
         note: reading.note || ""
-      };
-      const id = sign.id + ":" + key;
-      if (!unique.has(id)) unique.set(id, candidate);
+      });
     }));
-    readings = [...unique.values()].sort((a, b) =>
-      b.key.length - a.key.length ||
-      statusPriority(a.status) - statusPriority(b.status) ||
-      a.sign.id.localeCompare(b.sign.id)
-    );
+    readings = [...unique.values()];
   }
 
-  function findMatches(soundString) {
-    const matched = [], unmatched = [];
-    for (let position = 0; position < soundString.length;) {
-      const candidates = readings.filter(item => soundString.startsWith(item.key, position));
-      if (!candidates.length) {
-        unmatched.push(soundString[position]);
-        position++;
-        continue;
-      }
-      const length = candidates[0].key.length;
-      const options = candidates.filter(item => item.key.length === length)
+  function matchUnits(units) {
+    return units.map(unit => {
+      const options = readings.filter(item => item.key === unit)
         .sort((a, b) => statusPriority(a.status) - statusPriority(b.status) ||
           a.sign.id.localeCompare(b.sign.id));
-      matched.push({ ...options[0], position, alternatives: options.slice(1) });
-      position += length;
-    }
-    return { matched, unmatched };
+      return { unit, match: options[0] || null, alternatives: options.slice(1) };
+    });
   }
 
-  function renderDetails(matched, unmatched, soundString) {
-    const rows = matched.map(item => {
-      const alternatives = item.alternatives.length
+  function renderDetails(results) {
+    const matched = results.filter(result => result.match);
+    const rows = matched.map(result => {
+      const item = result.match;
+      const alternatives = result.alternatives.length
         ? '<p class="name-detail-note">Other signs with this same documented reading: ' +
-          item.alternatives.map(option =>
+          result.alternatives.map(option =>
             '<span lang="sux">' + escapeHtml(option.sign.unicode) + '</span> (' +
             escapeHtml(option.status) + ')').join(" · ") + '.</p>'
         : "";
       return '<li class="name-detail-item"><span class="name-detail-sign" lang="sux">' +
         escapeHtml(item.sign.unicode) + '</span><div class="name-detail-content">' +
-        '<strong>' + escapeHtml(item.key.toUpperCase()) + '</strong>' +
+        '<strong>' + escapeHtml(result.unit.toUpperCase()) + '</strong>' +
         '<p class="name-detail-status">Dataset status: ' + escapeHtml(item.status) + '</p>' +
         (item.note ? '<p class="name-detail-note">' + escapeHtml(item.note) + '</p>' : "") +
         alternatives + '<a class="text-link" href="' + escapeHtml(base + "/transliterator/") +
         '">Compare documented readings in the Transliteration Converter →</a></div></li>';
     }).join("");
 
-    const unmatchedText = unmatched.length
-      ? '<p class="name-unmatched"><strong>Sound sequence not matched:</strong> ' +
-        escapeHtml(unmatched.join(" · ").toUpperCase()) +
-        '. No sign was assigned to these sounds.</p>'
-      : '<p class="name-unmatched">All estimated sound letters were matched. This does not establish an authentic ancient spelling.</p>';
+    const unmatched = results.filter(result => !result.match).map(result => result.unit.toUpperCase());
+    const note = unmatched.length
+      ? '<p class="name-unmatched"><strong>Units without a direct match:</strong> ' +
+        escapeHtml(unmatched.join(" · ")) + '. No sign was assigned to these units.</p>'
+      : '<p class="name-unmatched">Every supplied unit has a direct dataset match. This does not establish an authentic ancient spelling.</p>';
 
     details.innerHTML = '<p class="name-details-heading">Documented syllabic sign values</p>' +
-      '<p class="name-sound-line"><strong>Sound sequence searched:</strong> ' +
-      escapeHtml(soundString.toUpperCase().split("").join(" · ")) + '</p>' +
-      '<ul class="name-detail-list">' + rows + '</ul>' + unmatchedText;
+      '<p class="name-sound-line"><strong>Units checked separately:</strong> ' +
+      escapeHtml(results.map(result => result.unit.toUpperCase()).join(" · ")) + '</p>' +
+      '<ul class="name-detail-list">' + rows + '</ul>' + note;
   }
 
   function createResult() {
     const original = input.value.trim();
-    const spelling = normalize(original);
-    const pronunciationHint = pronunciationInput ? pronunciationInput.value.trim() : "";
-    const soundString = pronunciationHint ? normalize(pronunciationHint) : estimateEnglishSounds(original);
-
-    if (!original || !spelling) {
+    const guide = pronunciationInput.value.trim();
+    if (!original || !normalize(original)) {
       output.innerHTML = '<p class="name-placeholder">Please enter a name using the Latin alphabet.</p>';
       details.textContent = "";
       input.focus();
       return;
     }
-    if (!soundString) {
-      output.innerHTML = '<p class="name-placeholder">Please enter a pronunciation guide using Latin letters.</p>';
+    if (!guide) {
+      output.innerHTML = '<p class="name-placeholder">Add an approximate pronunciation guide, separating each sound unit with a space or hyphen.</p>';
+      details.textContent = "";
+      pronunciationInput.focus();
+      return;
+    }
+
+    const units = guide.split(/[\s-]+/).map(normalize).filter(Boolean);
+    if (!units.length) {
+      output.innerHTML = '<p class="name-placeholder">Please enter sound units using Latin letters, separated by spaces or hyphens.</p>';
       details.textContent = "";
       return;
     }
@@ -135,32 +110,29 @@
       return;
     }
 
-    const { matched, unmatched } = findMatches(soundString);
-    const matchedLength = matched.reduce((total, item) => total + item.key.length, 0);
-    const coverage = Math.round((matchedLength / soundString.length) * 100);
+    const results = matchUnits(units);
+    const matched = results.filter(result => result.match);
     if (!matched.length) {
-      output.innerHTML = '<p class="name-placeholder">No direct match was found among the documented Sumerian syllabic readings for this estimated sound sequence.</p>';
-      details.innerHTML = '<p class="name-unmatched">Sound sequence searched: ' +
-        escapeHtml(soundString.toUpperCase().split("").join(" · ")) +
-        '. No unrelated sign has been substituted.</p><a class="text-link" href="' +
-        escapeHtml(base + "/transliterator/") + '">Open the Cuneiform Transliteration Converter →</a>';
+      output.innerHTML = '<p class="name-placeholder">No exact unit matches were found among the documented Sumerian syllabic readings. Try adjusting the sound guide; no partial or unrelated signs have been substituted.</p>';
+      renderDetails(results);
       return;
     }
 
     output.innerHTML = '<div class="name-result-signs" lang="sux">' +
-      matched.map(item => escapeHtml(item.sign.unicode)).join("　") + '</div>' +
+      matched.map(result => escapeHtml(result.match.sign.unicode)).join("　") + '</div>' +
       '<p class="name-result-reading">' +
-      matched.map(item => escapeHtml(item.key.toUpperCase())).join(" · ") + '</p>' +
-      '<p class="name-match-context"><strong>Rough English sound estimate:</strong> ' +
-      escapeHtml(soundString.toUpperCase().split("").join(" · ")) + '</p>' +
-      '<p class="name-coverage">Dataset coverage: <strong>' + coverage + '%</strong> of the estimated sound sequence matched.</p>' +
-      '<p class="name-result-caution">This is an approximate sound-based association with documented Sumerian syllabic readings. English spelling does not determine pronunciation reliably, and this result is not a translation, an authentic Sumerian or Akkadian spelling, or a historical name form.</p>';
-    renderDetails(matched, unmatched, soundString);
+      matched.map(result => escapeHtml(result.unit.toUpperCase())).join(" · ") + '</p>' +
+      '<p class="name-match-context"><strong>User-supplied sound units:</strong> ' +
+      escapeHtml(units.map(unit => unit.toUpperCase()).join(" · ")) + '</p>' +
+      '<p class="name-coverage"><strong>' + matched.length + ' of ' + units.length +
+      ' supplied units</strong> have an exact documented syllabic-reading match.</p>' +
+      '<p class="name-result-caution">This is a creative association based on the sound units you supplied. Each unit is checked separately against documented Sumerian syllabic readings; the tool does not infer or verify pronunciation. This is not a translation, an authentic Sumerian or Akkadian spelling, or a historical name form.</p>';
+    renderDetails(results);
   }
 
   button.disabled = true;
   button.addEventListener("click", createResult);
-  [input, pronunciationInput].filter(Boolean).forEach(field =>
+  [input, pronunciationInput].forEach(field =>
     field.addEventListener("keydown", event => {
       if (event.key === "Enter" && !button.disabled) createResult();
     })
