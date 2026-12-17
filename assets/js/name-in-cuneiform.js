@@ -136,6 +136,8 @@
     }
 
     const { matched, unmatched } = findMatches(soundString);
+    const matchedLength = matched.reduce((total, item) => total + item.key.length, 0);
+    const coverage = Math.round((matchedLength / soundString.length) * 100);
     if (!matched.length) {
       output.innerHTML = '<p class="name-placeholder">No direct match was found among the documented Sumerian syllabic readings for this estimated sound sequence.</p>';
       details.innerHTML = '<p class="name-unmatched">Sound sequence searched: ' +
@@ -149,8 +151,9 @@
       matched.map(item => escapeHtml(item.sign.unicode)).join("　") + '</div>' +
       '<p class="name-result-reading">' +
       matched.map(item => escapeHtml(item.key.toUpperCase())).join(" · ") + '</p>' +
-      '<p class="name-match-context"><strong>English pronunciation approximation:</strong> ' +
+      '<p class="name-match-context"><strong>Rough English sound estimate:</strong> ' +
       escapeHtml(soundString.toUpperCase().split("").join(" · ")) + '</p>' +
+      '<p class="name-coverage">Dataset coverage: <strong>' + coverage + '%</strong> of the estimated sound sequence matched.</p>' +
       '<p class="name-result-caution">This is an approximate sound-based association with documented Sumerian syllabic readings. English spelling does not determine pronunciation reliably, and this result is not a translation, an authentic Sumerian or Akkadian spelling, or a historical name form.</p>';
     renderDetails(matched, unmatched, soundString);
   }
