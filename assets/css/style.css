@@ -3038,3 +3038,31 @@ button, input, select, textarea { max-width: 100%; }
   }
 }
 
+
+/* NAME TOOL — PRONUNCIATION-AWARE PRESENTATION */
+.name-pronunciation-label { margin-top: 18px; }
+.name-pronunciation-input {
+  display: block; width: 100%; box-sizing: border-box; padding: 12px 15px;
+  border: 1px solid var(--line); background: #fffdf8; color: var(--ink);
+  font: 15px var(--sans);
+}
+.name-tool .tablet-note { max-width: 680px; line-height: 1.7; }
+.name-match-context { margin: 13px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.name-match-context strong { color: var(--ink); }
+.name-result-caution { max-width: 650px; margin: 17px auto 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.name-details-heading { margin: 22px 0 8px; font: 500 22px/1.25 var(--serif); }
+.name-sound-line, .name-detail-status, .name-detail-note, .name-unmatched {
+  color: var(--muted); font-size: 12px; line-height: 1.7;
+}
+.name-detail-item { align-items: flex-start !important; }
+.name-detail-content { min-width: 0; }
+.name-detail-content > p { margin: 5px 0; }
+.name-detail-content .text-link { display: inline-block; margin-top: 5px; font-size: 12px; }
+.name-detail-note { margin: 5px 0; }
+.name-unmatched { margin-top: 18px; padding: 14px 16px; background: rgba(238,233,222,.65); }
+.name-unmatched strong { color: var(--ink); }
+@media (max-width: 600px) {
+  .name-tool { margin-top: 28px; }
+  .name-output { padding: 22px 14px; }
+  .name-detail-list li { align-items: flex-start; }
+}
