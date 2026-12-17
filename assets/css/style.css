@@ -3066,3 +3066,6 @@ button, input, select, textarea { max-width: 100%; }
   .name-output { padding: 22px 14px; }
   .name-detail-list li { align-items: flex-start; }
 }
+
+.name-coverage { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+.name-coverage strong { color: var(--terra); }
