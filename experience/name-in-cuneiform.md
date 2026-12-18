@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Explore Your Name Through Cuneiform
-description: Create a playful sound-based association between a modern name and documented Sumerian syllabic sign values, with clear notes on its limits.
+description: Create a playful visual association between a modern name and documented Sumerian syllabic sign values, with clear notes on its limits.
 permalink: /experience/name-in-cuneiform/
 ---
 
 <section class="page-heading experience-heading">
   <p class="eyebrow">EXPERIENCE · CREATIVE SIGN ACTIVITY</p>
   <h1>Explore Your Name<br><em>Through Cuneiform.</em></h1>
-  <p class="hero-copy">Explore how sound units in your name can be associated with documented Sumerian syllabic signs.</p>
+  <p class="hero-copy">Enter your name and discover letter sequences that can be visually associated with documented Sumerian syllabic signs.</p>
 </section>
 
 <section class="name-tool" aria-label="Name in cuneiform activity">
@@ -17,22 +17,20 @@ permalink: /experience/name-in-cuneiform/
     <input id="name-input" type="text" maxlength="40" autocomplete="off" placeholder="e.g. Alexander" />
     <button id="name-generate" class="challenge-next" type="button">Create signs</button>
   </div>
-  <label for="name-pronunciation" class="name-pronunciation-label">Pronunciation guide <span>(for sound-based matching)</span></label>
-  <input id="name-pronunciation" class="name-pronunciation-input" type="text" maxlength="60" autocomplete="off" placeholder="Separate sound units, e.g. al-ex-an-der" />
-  <p class="tablet-note">You can enter your name first. To generate signs, add a rough pronunciation guide in Latin letters, separating each sound unit with a space or hyphen. For example, “al-ex-an-der” is an illustrative guide for “Alexander”, not an automatic pronunciation supplied by the tool. Each complete unit is checked separately against documented Sumerian syllabic readings. This is not IPA.</p>
+  <p class="tablet-note">Enter a name using the Latin alphabet. The activity automatically looks for matching letter sequences in our Sumerian syllabic-reading dataset. You do not need to enter a pronunciation or divide your name into syllables.</p>
   <div id="name-output" class="name-output" aria-live="polite">
-    <p class="name-placeholder">Enter your name. Add a pronunciation guide when you are ready to create a sound-based sign result.</p>
+    <p class="name-placeholder">Enter your name to create a visual association with cuneiform signs.</p>
   </div>
   <div id="name-details" class="name-details" aria-live="polite"></div>
 </section>
 
 <section class="name-explainer">
   <p class="eyebrow">A NOTE ON ACCURACY</p>
-  <h2>A sound-based creative activity, not a translation.</h2>
-  <p>Modern spelling does not reliably reveal pronunciation, so this activity asks you to supply a rough sound guide. The units you enter are checked one by one against documented Sumerian syllabic readings; the tool does not claim to verify how a name is pronounced.</p>
-  <p>Only complete units with an exact documented reading are assigned signs. Units without a direct match are shown as unmatched rather than being broken into smaller fragments or assigned unrelated signs. Where several signs share a reading, alternatives are identified.</p>
-  <p>This is not a full phonetic transcription, a translation, an authentic Sumerian or Akkadian spelling, or a historical form of a modern name. Sign values and their uses depend on linguistic and historical context.</p>
+  <h2>A visual association, not a translation.</h2>
+  <p>This activity looks for sequences of letters in a modern name that match normalized forms of documented Sumerian syllabic readings. The matching process is automatic; it does not infer how your name is pronounced.</p>
+  <p>Only matching sequences receive signs. Letters without a direct sequence match remain unmatched rather than being assigned unrelated signs. Where several signs share a reading, the activity selects a documented option and identifies alternatives when available.</p>
+  <p>This is a creative visual exercise, not a phonetic conversion, translation, authentic Sumerian or Akkadian spelling, or historical form of a modern name. The same letters can represent different sounds in different languages, and ancient sign values depend on linguistic and historical context.</p>
   <p>To explore documented Sumerian readings in more depth, visit the <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Cuneiform Transliteration Converter</a> or browse the resources on our <a class="text-link" href="{{ '/discover/' | relative_url }}">Discover page</a>.</p>
 </section>
 
-<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-units-20261217-2" defer></script>
+<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-letter-matching-20261218-1" defer></script>
