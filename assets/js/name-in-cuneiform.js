@@ -310,7 +310,7 @@
     output.innerHTML = '<div class="name-result-signs" lang="sux">' +
       matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
       '<p class="name-result-reading">' +
-      matched.map(result => escapeHtml((result.displaySequence || result.sequence).toUpperCase())).join(" · ") + '</p>' +
+      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
       '<p class="name-match-context"><strong>Name entered:</strong> ' +
       escapeHtml(name.toUpperCase()) + '</p>' +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + name.length +
@@ -334,7 +334,7 @@
     output.innerHTML = '<div class="name-result-signs" lang="sux">' +
       matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
       '<p class="name-result-reading">' +
-      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
+      matched.map(result => escapeHtml((result.displaySequence || result.sequence).toUpperCase())).join(" · ") + '</p>' +
       '<p class="name-match-context"><strong>Name entered:</strong> ' +
       escapeHtml(name.toUpperCase()) + '</p>' +
       '<p class="name-match-context"><strong>Simplified spelling used:</strong> ' +
