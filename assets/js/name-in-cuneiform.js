@@ -151,7 +151,7 @@
           covered: state.covered + sequence.length,
           quality: state.quality + sequence.length * sequence.length * 10 +
             (5 - statusPriority(selected.matches[0].status)),
-          parts: [...state.parts, { sequence, ...selected }]
+          parts: [...state.parts, { sequence, displaySequence: lookupSequence, ...selected }]
         };
         if (isBetter(candidate, best[index + sequence.length])) {
           best[index + sequence.length] = candidate;
@@ -264,7 +264,14 @@
       return '<li class="name-detail-item"><span class="name-detail-sign" lang="sux">' +
         result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ") +
         '</span><div class="name-detail-content"><strong>' +
-        escapeHtml(result.sequence.toUpperCase()) + '</strong>' +
+        escapeHtml(result.sequence.toUpperCase()) +
+        (result.displaySequence && result.displaySequence !== result.sequence
+          ? ' <span class="name-detail-note">→ ' + escapeHtml(result.displaySequence.toUpperCase()) + '</span>'
+          : '') + '</strong>' +
+        (result.displaySequence && result.displaySequence !== result.sequence
+          ? '<p class="name-detail-note">Creative spelling segment: ' + escapeHtml(result.sequence.toUpperCase()) +
+            ' · Matched using the documented reading ' + escapeHtml(result.displaySequence.toUpperCase()) + '.</p>'
+          : '') +
         '<p class="name-detail-status">Dataset reading: ' + escapeHtml(forms.join(" / ")) +
         ' · Highest available status: ' + escapeHtml(result.matches[0].status) +
         (result.matches.length > 1 ? ' · ' + result.matches.length + ' equally ranked signs' : '') +
@@ -303,7 +310,7 @@
     output.innerHTML = '<div class="name-result-signs" lang="sux">' +
       matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
       '<p class="name-result-reading">' +
-      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
+      matched.map(result => escapeHtml((result.displaySequence || result.sequence).toUpperCase())).join(" · ") + '</p>' +
       '<p class="name-match-context"><strong>Name entered:</strong> ' +
       escapeHtml(name.toUpperCase()) + '</p>' +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + name.length +
