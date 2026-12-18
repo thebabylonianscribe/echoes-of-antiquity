@@ -93,9 +93,8 @@
       return;
     }
     if (!guide) {
-      output.innerHTML = '<p class="name-placeholder">Add an approximate pronunciation guide, separating each sound unit with a space or hyphen.</p>';
-      details.textContent = "";
-      pronunciationInput.focus();
+      output.innerHTML = '<p class="name-placeholder">Your name is ready. To create a sound-based sign result, add a rough pronunciation guide above and click “Create signs” again. For example, you could enter “al-ex-an-der” as a guide for “Alexander”; the tool will check those units exactly as supplied.</p>';
+      details.textContent = "The pronunciation guide is optional to enter, but required for sound-based matching. The tool deliberately does not guess how a modern name is pronounced.";
       return;
     }
 
