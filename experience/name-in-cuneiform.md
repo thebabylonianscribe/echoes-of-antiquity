@@ -27,10 +27,10 @@ permalink: /experience/name-in-cuneiform/
 <section class="name-explainer">
   <p class="eyebrow">A NOTE ON ACCURACY</p>
   <h2>A visual association, not a translation.</h2>
-  <p>This activity looks for sequences of letters in a modern name that match normalized forms of documented Sumerian syllabic readings. The matching process is automatic; it does not infer how your name is pronounced.</p>
-  <p>Only matching sequences receive signs. Letters without a direct sequence match remain unmatched rather than being assigned unrelated signs. Where several signs share a reading, the activity selects a documented option and identifies alternatives when available.</p>
+  <p>This activity looks for sequences of letters in a modern name that match simple, non-numbered, non-compound forms of documented Sumerian syllabic readings. A few scholarly characters are represented by common Latin equivalents for matching. The matching process is automatic; it does not infer how your name is pronounced.</p>
+  <p>Only matching sequences receive signs. Letters without a direct sequence match remain unmatched rather than being assigned unrelated signs. Where several signs share a reading, the activity displays all options at the highest available verification status and identifies lower-status alternatives separately.</p>
   <p>This is a creative visual exercise, not a phonetic conversion, translation, authentic Sumerian or Akkadian spelling, or historical form of a modern name. The same letters can represent different sounds in different languages, and ancient sign values depend on linguistic and historical context.</p>
   <p>To explore documented Sumerian readings in more depth, visit the <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Cuneiform Transliteration Converter</a> or browse the resources on our <a class="text-link" href="{{ '/discover/' | relative_url }}">Discover page</a>.</p>
 </section>
 
-<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-letter-matching-20261218-2" defer></script>
+<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-letter-matching-20261218-3" defer></script>
