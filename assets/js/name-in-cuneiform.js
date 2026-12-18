@@ -2,19 +2,21 @@
   "use strict";
 
   const input = document.getElementById("name-input");
-  const pronunciationInput = document.getElementById("name-pronunciation");
   const button = document.getElementById("name-generate");
   const output = document.getElementById("name-output");
   const details = document.getElementById("name-details");
-  if (!input || !button || !output || !details || !pronunciationInput) return;
+  if (!input || !button || !output || !details) return;
 
   const base = (window.SITE_BASEURL || "").replace(/\/$/, "");
   let signs = [];
-  let readings = [];
+  let readingsBySequence = new Map();
 
   function normalize(value) {
-    return String(value || "").toLowerCase().normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "");
+    return String(value || "").toLowerCase()
+      .replace(/ĝ/g, "g").replace(/ŋ/g, "ng")
+      .replace(/š/g, "sh").replace(/ṣ/g, "s")
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z]/g, "");
   }
 
   function escapeHtml(value) {
@@ -28,35 +30,84 @@
   }
 
   function prepareReadings() {
-    const unique = new Map();
+    readingsBySequence = new Map();
     signs.forEach(sign => (sign.readings || []).forEach(reading => {
-      const form = reading.form || "";
-      if (reading.language !== "Sumerian" || reading.type !== "syllabic" ||
-          form.length < 2 || !/^[a-z]+$/i.test(form)) return;
-      const key = form.toLowerCase();
-      const id = sign.id + ":" + key;
-      if (!unique.has(id)) unique.set(id, {
-        key, sign, status: sign.verification?.status || "unclassified",
-        note: reading.note || ""
-      });
+      if (reading.language !== "Sumerian" || reading.type !== "syllabic") return;
+      const sequence = normalize(reading.form);
+      if (sequence.length < 2) return;
+
+      if (!readingsBySequence.has(sequence)) readingsBySequence.set(sequence, []);
+      const list = readingsBySequence.get(sequence);
+      if (!list.some(item => item.sign.id === sign.id)) {
+        list.push({
+          sequence,
+          form: reading.form,
+          sign,
+          status: sign.verification?.status || "unclassified",
+          note: reading.note || ""
+        });
+      }
     }));
-    readings = [...unique.values()];
+
+    readingsBySequence.forEach(list => list.sort((a, b) =>
+      statusPriority(a.status) - statusPriority(b.status) ||
+      a.sign.id.localeCompare(b.sign.id)
+    ));
   }
 
-  function matchUnits(units) {
-    return units.map(unit => {
-      const options = readings.filter(item => item.key === unit)
-        .sort((a, b) => statusPriority(a.status) - statusPriority(b.status) ||
-          a.sign.id.localeCompare(b.sign.id));
-      return { unit, match: options[0] || null, alternatives: options.slice(1) };
-    });
+  // Find a transparent letter-by-letter segmentation. Only documented
+  // multi-letter readings can receive signs; unmatched letters stay visible.
+  function segmentName(name) {
+    const best = Array(name.length + 1).fill(null);
+    best[0] = { covered: 0, quality: 0, parts: [] };
+
+    function isBetter(candidate, current) {
+      if (!current) return true;
+      if (candidate.covered !== current.covered) return candidate.covered > current.covered;
+      if (candidate.quality !== current.quality) return candidate.quality > current.quality;
+      return candidate.parts.filter(part => part.match).length <
+        current.parts.filter(part => part.match).length;
+    }
+
+    for (let index = 0; index < name.length; index += 1) {
+      const state = best[index];
+      if (!state) continue;
+
+      const unmatched = {
+        covered: state.covered,
+        quality: state.quality,
+        parts: [...state.parts, { sequence: name[index], match: null }]
+      };
+      if (isBetter(unmatched, best[index + 1])) best[index + 1] = unmatched;
+
+      readingsBySequence.forEach((options, sequence) => {
+        if (!name.startsWith(sequence, index)) return;
+        const match = options[0];
+        const candidate = {
+          covered: state.covered + sequence.length,
+          quality: state.quality + sequence.length * sequence.length,
+          parts: [...state.parts, { sequence, match, alternatives: options.slice(1) }]
+        };
+        if (isBetter(candidate, best[index + sequence.length])) {
+          best[index + sequence.length] = candidate;
+        }
+      });
+    }
+
+    const rawParts = best[name.length]?.parts || [];
+    return rawParts.reduce((parts, part) => {
+      const previous = parts[parts.length - 1];
+      if (!part.match && previous && !previous.match) previous.sequence += part.sequence;
+      else parts.push({ ...part });
+      return parts;
+    }, []);
   }
 
   function renderDetails(results) {
     const matched = results.filter(result => result.match);
     const rows = matched.map(result => {
       const item = result.match;
-      const alternatives = result.alternatives.length
+      const alternatives = result.alternatives?.length
         ? '<p class="name-detail-note">Other signs with this same documented reading: ' +
           result.alternatives.map(option =>
             '<span lang="sux">' + escapeHtml(option.sign.unicode) + '</span> (' +
@@ -64,55 +115,46 @@
         : "";
       return '<li class="name-detail-item"><span class="name-detail-sign" lang="sux">' +
         escapeHtml(item.sign.unicode) + '</span><div class="name-detail-content">' +
-        '<strong>' + escapeHtml(result.unit.toUpperCase()) + '</strong>' +
-        '<p class="name-detail-status">Dataset status: ' + escapeHtml(item.status) + '</p>' +
+        '<strong>' + escapeHtml(result.sequence.toUpperCase()) + '</strong>' +
+        '<p class="name-detail-status">Dataset reading: ' + escapeHtml(item.form) +
+        ' · Status: ' + escapeHtml(item.status) + '</p>' +
         (item.note ? '<p class="name-detail-note">' + escapeHtml(item.note) + '</p>' : "") +
         alternatives + '<a class="text-link" href="' + escapeHtml(base + "/transliterator/") +
         '">Compare documented readings in the Transliteration Converter →</a></div></li>';
     }).join("");
 
-    const unmatched = results.filter(result => !result.match).map(result => result.unit.toUpperCase());
+    const unmatched = results.filter(result => !result.match).map(result => result.sequence.toUpperCase());
     const note = unmatched.length
-      ? '<p class="name-unmatched"><strong>Units without a direct match:</strong> ' +
-        escapeHtml(unmatched.join(" · ")) + '. No sign was assigned to these units.</p>'
-      : '<p class="name-unmatched">Every supplied unit has a direct dataset match. This does not establish an authentic ancient spelling.</p>';
+      ? '<p class="name-unmatched"><strong>Letters without a matching sequence:</strong> ' +
+        escapeHtml(unmatched.join(" · ")) + '. No sign was assigned to these letters.</p>'
+      : '<p class="name-unmatched">Every letter was included in a matched sequence. This does not establish an authentic ancient spelling.</p>';
 
-    details.innerHTML = '<p class="name-details-heading">Documented syllabic sign values</p>' +
-      '<p class="name-sound-line"><strong>Units checked separately:</strong> ' +
-      escapeHtml(results.map(result => result.unit.toUpperCase()).join(" · ")) + '</p>' +
-      '<ul class="name-detail-list">' + rows + '</ul>' + note;
+    details.innerHTML = '<p class="name-details-heading">Documented Sumerian syllabic readings used</p>' +
+      '<p class="name-sound-line"><strong>Name segments:</strong> ' +
+      escapeHtml(results.map(result => result.sequence.toUpperCase()).join(" · ")) + '</p>' +
+      (rows ? '<ul class="name-detail-list">' + rows + '</ul>' : "") + note;
   }
 
   function createResult() {
     const original = input.value.trim();
-    const guide = pronunciationInput.value.trim();
-    if (!original || !normalize(original)) {
+    const name = normalize(original);
+    if (!original || !name) {
       output.innerHTML = '<p class="name-placeholder">Please enter a name using the Latin alphabet.</p>';
       details.textContent = "";
       input.focus();
       return;
     }
-    if (!guide) {
-      output.innerHTML = '<p class="name-placeholder">Your name is ready. To create a sound-based sign result, add a rough pronunciation guide above and click “Create signs” again. For example, you could enter “al-ex-an-der” as a guide for “Alexander”; the tool will check those units exactly as supplied.</p>';
-      details.textContent = "The pronunciation guide is optional to enter, but required for sound-based matching. The tool deliberately does not guess how a modern name is pronounced.";
-      return;
-    }
-
-    const units = guide.split(/[\s-]+/).map(normalize).filter(Boolean);
-    if (!units.length) {
-      output.innerHTML = '<p class="name-placeholder">Please enter sound units using Latin letters, separated by spaces or hyphens.</p>';
-      details.textContent = "";
-      return;
-    }
-    if (!readings.length) {
+    if (!readingsBySequence.size) {
       details.textContent = "The sign dataset is not available yet. Please try again.";
       return;
     }
 
-    const results = matchUnits(units);
+    const results = segmentName(name);
     const matched = results.filter(result => result.match);
+    const matchedLetters = matched.reduce((total, result) => total + result.sequence.length, 0);
+
     if (!matched.length) {
-      output.innerHTML = '<p class="name-placeholder">No exact unit matches were found among the documented Sumerian syllabic readings. Try adjusting the sound guide; no partial or unrelated signs have been substituted.</p>';
+      output.innerHTML = '<p class="name-placeholder">No matching letter sequences were found in the current Sumerian syllabic-reading dataset. No signs have been assigned.</p>';
       renderDetails(results);
       return;
     }
@@ -120,29 +162,27 @@
     output.innerHTML = '<div class="name-result-signs" lang="sux">' +
       matched.map(result => escapeHtml(result.match.sign.unicode)).join("　") + '</div>' +
       '<p class="name-result-reading">' +
-      matched.map(result => escapeHtml(result.unit.toUpperCase())).join(" · ") + '</p>' +
-      '<p class="name-match-context"><strong>User-supplied sound units:</strong> ' +
-      escapeHtml(units.map(unit => unit.toUpperCase()).join(" · ")) + '</p>' +
-      '<p class="name-coverage"><strong>' + matched.length + ' of ' + units.length +
-      ' supplied units</strong> have an exact documented syllabic-reading match.</p>' +
-      '<p class="name-result-caution">This is a creative association based on the sound units you supplied. Each unit is checked separately against documented Sumerian syllabic readings; the tool does not infer or verify pronunciation. This is not a translation, an authentic Sumerian or Akkadian spelling, or a historical name form.</p>';
+      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
+      '<p class="name-match-context"><strong>Letter sequences matched:</strong> ' +
+      escapeHtml(name.toUpperCase()) + '</p>' +
+      '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + name.length +
+      ' letters</strong> appear in matched sequences.</p>' +
+      '<p class="name-result-caution">This is a visual association between modern letter sequences and documented Sumerian syllabic readings. It does not convert modern pronunciation into Sumerian and is not a translation, an authentic ancient spelling, or a historical form of the name.</p>';
     renderDetails(results);
   }
 
   button.disabled = true;
   button.addEventListener("click", createResult);
-  [input, pronunciationInput].forEach(field =>
-    field.addEventListener("keydown", event => {
-      if (event.key === "Enter" && !button.disabled) createResult();
-    })
-  );
+  input.addEventListener("keydown", event => {
+    if (event.key === "Enter" && !button.disabled) createResult();
+  });
 
   async function loadData() {
     const response = await fetch(base + "/data/sumerian-signs.json");
     if (!response.ok) throw new Error("The Sumerian sign dataset could not be loaded.");
     signs = await response.json();
     prepareReadings();
-    if (!readings.length) throw new Error("No Sumerian syllabic readings were found.");
+    if (!readingsBySequence.size) throw new Error("No Sumerian syllabic readings were found.");
     button.disabled = false;
   }
 
