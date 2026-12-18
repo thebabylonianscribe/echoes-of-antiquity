@@ -17,11 +17,11 @@ permalink: /experience/name-in-cuneiform/
     <input id="name-input" type="text" maxlength="40" autocomplete="off" placeholder="e.g. Alexander" />
     <button id="name-generate" class="challenge-next" type="button">Create signs</button>
   </div>
-  <label for="name-pronunciation" class="name-pronunciation-label">Approximate pronunciation guide</label>
+  <label for="name-pronunciation" class="name-pronunciation-label">Pronunciation guide <span>(for sound-based matching)</span></label>
   <input id="name-pronunciation" class="name-pronunciation-input" type="text" maxlength="60" autocomplete="off" placeholder="Separate sound units, e.g. al-ex-an-der" />
-  <p class="tablet-note">Enter your own rough sound guide using Latin letters. Separate each unit with a space or hyphen. The tool checks each complete unit separately against documented Sumerian syllabic readings; it does not automatically infer English pronunciation. This is not IPA, and the example is only an illustration of the input format.</p>
+  <p class="tablet-note">You can enter your name first. To generate signs, add a rough pronunciation guide in Latin letters, separating each sound unit with a space or hyphen. For example, “al-ex-an-der” is an illustrative guide for “Alexander”, not an automatic pronunciation supplied by the tool. Each complete unit is checked separately against documented Sumerian syllabic readings. This is not IPA.</p>
   <div id="name-output" class="name-output" aria-live="polite">
-    <p class="name-placeholder">Enter your name and an approximate pronunciation guide to begin.</p>
+    <p class="name-placeholder">Enter your name. Add a pronunciation guide when you are ready to create a sound-based sign result.</p>
   </div>
   <div id="name-details" class="name-details" aria-live="polite"></div>
 </section>
