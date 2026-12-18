@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Explore Your Name Through Cuneiform
-description: Create a playful visual association between a modern name and documented Sumerian syllabic sign values, with clear notes on its limits.
+description: Create either a documented letter-sequence association or a clearly labelled creative name composition using Sumerian syllabic sign readings.
 permalink: /experience/name-in-cuneiform/
 ---
 
 <section class="page-heading experience-heading">
   <p class="eyebrow">EXPERIENCE · CREATIVE SIGN ACTIVITY</p>
   <h1>Explore Your Name<br><em>Through Cuneiform.</em></h1>
-  <p class="hero-copy">Enter your name and discover letter sequences that can be visually associated with documented Sumerian syllabic signs.</p>
+  <p class="hero-copy">Explore two different ways to associate a modern name with documented Sumerian syllabic signs — one direct, one creative.</p>
 </section>
 
 <section class="name-tool" aria-label="Name in cuneiform activity">
@@ -17,7 +17,14 @@ permalink: /experience/name-in-cuneiform/
     <input id="name-input" type="text" maxlength="40" autocomplete="off" placeholder="e.g. Alexander" />
     <button id="name-generate" class="challenge-next" type="button">Create signs</button>
   </div>
-  <p class="tablet-note">Enter a name using the Latin alphabet. The activity automatically looks for matching letter sequences in our Sumerian syllabic-reading dataset. You do not need to enter a pronunciation or divide your name into syllables.</p>
+  <p class="tablet-note">Enter a name using the Latin alphabet. You do not need to enter a pronunciation or divide your name into syllables.</p>
+
+  <div class="name-mode-switch" role="group" aria-label="Choose a name activity method">
+    <button id="name-mode-documented" class="name-mode-button" type="button" aria-pressed="true">Documented letter matches</button>
+    <button id="name-mode-creative" class="name-mode-button" type="button" aria-pressed="false">Creative name composition</button>
+  </div>
+  <p id="name-mode-note" class="tablet-note">Documented mode checks the name’s written letter sequences directly. It does not infer pronunciation or create syllables.</p>
+
   <div id="name-output" class="name-output" aria-live="polite">
     <p class="name-placeholder">Enter your name to create a visual association with cuneiform signs.</p>
   </div>
@@ -25,12 +32,13 @@ permalink: /experience/name-in-cuneiform/
 </section>
 
 <section class="name-explainer">
-  <p class="eyebrow">A NOTE ON ACCURACY</p>
-  <h2>A visual association, not a translation.</h2>
-  <p>This activity looks for sequences of letters in a modern name that match simple, non-numbered, non-compound forms of documented Sumerian syllabic readings. A few scholarly characters are represented by common Latin equivalents for matching. The matching process is automatic; it does not infer how your name is pronounced.</p>
-  <p>Only matching sequences receive signs. Letters without a direct sequence match remain unmatched rather than being assigned unrelated signs. Where several signs share a reading, the activity displays all options at the highest available verification status and identifies lower-status alternatives separately.</p>
-  <p>This is a creative visual exercise, not a phonetic conversion, translation, authentic Sumerian or Akkadian spelling, or historical form of a modern name. The same letters can represent different sounds in different languages, and ancient sign values depend on linguistic and historical context.</p>
+  <p class="eyebrow">TWO METHODS · DIFFERENT PURPOSES</p>
+  <h2>Documented matches and creative composition.</h2>
+  <p><strong>Documented letter matches</strong> checks sequences of letters in the name as written against simple, non-numbered, non-compound forms of documented Sumerian syllabic readings. A few scholarly characters are represented by common Latin equivalents for matching. Only direct matches receive signs; unmatched letters remain visible.</p>
+  <p><strong>Creative name composition</strong> first applies simplified spelling substitutions, then looks for one-, two- or three-character syllable-shaped patterns in the same Sumerian syllabic-reading dataset. The spelling rules are primarily English-oriented and may not reflect how a name is pronounced in its own language. This mode can therefore produce a more complete-looking result, but it is a modern creative approximation, not a phonetic transcription.</p>
+  <p>Both methods use signs and readings from our dataset rather than inventing new sign values. Where several signs share a reading, the activity displays all options at the highest available verification status and identifies lower-status alternatives separately.</p>
+  <p>Neither method translates a modern name into Sumerian or Akkadian, establishes an authentic ancient spelling, or reproduces a historical form of the name. Ancient sign values depend on linguistic and historical context.</p>
   <p>To explore documented Sumerian readings in more depth, visit the <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Cuneiform Transliteration Converter</a> or browse the resources on our <a class="text-link" href="{{ '/discover/' | relative_url }}">Discover page</a>.</p>
 </section>
 
-<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-letter-matching-20261218-3" defer></script>
+<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-composition-20261218-1" defer></script>
