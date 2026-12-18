@@ -3069,3 +3069,33 @@ button, input, select, textarea { max-width: 100%; }
 
 .name-coverage { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
 .name-coverage strong { color: var(--terra); }
+
+
+/* NAME IN CUNEIFORM — METHOD SWITCH */
+.name-mode-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+.name-mode-button {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: 600 12px var(--sans);
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.name-mode-button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+.name-mode-button:hover {
+  border-color: var(--terra);
+}
+.name-mode-button:focus-visible {
+  outline: 3px solid rgba(140, 87, 60, .35);
+  outline-offset: 3px;
+}
