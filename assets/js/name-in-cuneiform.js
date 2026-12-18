@@ -223,7 +223,12 @@
 
       for (let length = 1; length <= 3 && index + length <= adapted.length; length += 1) {
         const sequence = adapted.slice(index, index + length);
-        const options = creativeReadings.get(sequence);
+        // In this simplified spelling model, e in a consonant-vowel pair
+        // may be represented by the documented i syllable value.
+        const lookupSequence = length === 2 && sequence[1] === "e"
+          ? sequence[0] + "i"
+          : sequence;
+        const options = creativeReadings.get(lookupSequence);
         if (!options) continue;
         const selected = preferredOptions(options);
         const candidate = {
