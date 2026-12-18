@@ -118,7 +118,7 @@
         '<strong>' + escapeHtml(result.sequence.toUpperCase()) + '</strong>' +
         '<p class="name-detail-status">Dataset reading: ' + escapeHtml(item.form) +
         ' · Status: ' + escapeHtml(item.status) + '</p>' +
-        (item.note ? '<p class="name-detail-note">' + escapeHtml(item.note) + '</p>' : "") +
+        (item.note ? '<p class="name-detail-note">' + escapeHtml(item.note.replace(/^Phonetic syllabogram/i, "Documented Sumerian syllabic value")) + '</p>' : "") +
         alternatives + '<a class="text-link" href="' + escapeHtml(base + "/transliterator/") +
         '">Compare documented readings in the Transliteration Converter →</a></div></li>';
     }).join("");
@@ -130,7 +130,7 @@
       : '<p class="name-unmatched">Every letter was included in a matched sequence. This does not establish an authentic ancient spelling.</p>';
 
     details.innerHTML = '<p class="name-details-heading">Documented Sumerian syllabic readings used</p>' +
-      '<p class="name-sound-line"><strong>Name segments:</strong> ' +
+      '<p class="name-sound-line"><strong>Letter groups checked:</strong> ' +
       escapeHtml(results.map(result => result.sequence.toUpperCase()).join(" · ")) + '</p>' +
       (rows ? '<ul class="name-detail-list">' + rows + '</ul>' : "") + note;
   }
@@ -163,7 +163,7 @@
       matched.map(result => escapeHtml(result.match.sign.unicode)).join("　") + '</div>' +
       '<p class="name-result-reading">' +
       matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
-      '<p class="name-match-context"><strong>Letter sequences matched:</strong> ' +
+      '<p class="name-match-context"><strong>Name entered:</strong> ' +
       escapeHtml(name.toUpperCase()) + '</p>' +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + name.length +
       ' letters</strong> appear in matched sequences.</p>' +
