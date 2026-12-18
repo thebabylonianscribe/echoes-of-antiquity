@@ -5,26 +5,43 @@
   const button = document.getElementById("name-generate");
   const output = document.getElementById("name-output");
   const details = document.getElementById("name-details");
+  const documentedModeButton = document.getElementById("name-mode-documented");
+  const creativeModeButton = document.getElementById("name-mode-creative");
+  const modeNote = document.getElementById("name-mode-note");
   if (!input || !button || !output || !details) return;
 
   const base = (window.SITE_BASEURL || "").replace(/\/$/, "");
   let signs = [];
   let readingsBySequence = new Map();
+  let creativeReadings = new Map();
+  let activeMode = "documented";
 
-  // Modern names are compared as written, not as pronounced.
   function normalizeName(value) {
     return String(value || "").toLowerCase()
       .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .replace(/[^a-z]/g, "");
   }
 
-  // Keep only simple, unnumbered syllabic forms. Subscripts distinguish
-  // scholarly readings and hyphenated forms may represent sign sequences.
   function normalizeReading(value) {
     let form = String(value || "").toLowerCase();
     if (/[0-9₀-₉\s-]/.test(form)) return null;
     form = form.replace(/ĝ/g, "g").replace(/ŋ/g, "ng").replace(/š/g, "sh");
     return /^[a-z]{2,}$/.test(form) ? form : null;
+  }
+
+  function normalizeCreativeReading(value) {
+    let form = String(value || "").toLowerCase();
+    if (/[0-9₀-₉\s-]/.test(form)) return null;
+    form = form.replace(/ĝ/g, "g").replace(/ŋ/g, "ŋ");
+    return /^[a-zšḫŋ]{1,3}$/.test(form) ? form : null;
+  }
+
+  function isCreativeSyllable(form) {
+    const consonant = "[bcdfghjklmnprstvwxyzšḫŋ]";
+    return /^[aeiu]$/.test(form) ||
+      new RegExp("^" + consonant + "[aeiu]$").test(form) ||
+      new RegExp("^[aeiu]" + consonant + "$").test(form) ||
+      new RegExp("^" + consonant + "[aeiu]" + consonant + "$").test(form);
   }
 
   function escapeHtml(value) {
@@ -39,31 +56,67 @@
 
   function prepareReadings() {
     readingsBySequence = new Map();
+    creativeReadings = new Map();
+
     signs.forEach(sign => (sign.readings || []).forEach(reading => {
       if (reading.language !== "Sumerian" || reading.type !== "syllabic" ||
           reading.status !== "verified") return;
 
-      const sequence = normalizeReading(reading.form);
-      const status = sign.verification?.status || "unclassified";
-      if (!sequence || statusPriority(status) === 99) return;
+      const signStatus = sign.verification?.status || "unclassified";
+      if (statusPriority(signStatus) === 99) return;
 
-      if (!readingsBySequence.has(sequence)) readingsBySequence.set(sequence, []);
-      const list = readingsBySequence.get(sequence);
-      if (!list.some(item => item.sign.id === sign.id)) {
-        list.push({
-          sequence,
-          form: reading.form,
-          sign,
-          status,
-          note: reading.note || ""
-        });
+      const documentedSequence = normalizeReading(reading.form);
+      if (documentedSequence) {
+        if (!readingsBySequence.has(documentedSequence)) readingsBySequence.set(documentedSequence, []);
+        const documentedList = readingsBySequence.get(documentedSequence);
+        if (!documentedList.some(item => item.sign.id === sign.id)) {
+          documentedList.push({
+            sequence: documentedSequence,
+            form: reading.form,
+            sign,
+            status: signStatus,
+            note: reading.note || ""
+          });
+        }
+      }
+
+      const creativeSequence = normalizeCreativeReading(reading.form);
+      if (creativeSequence && isCreativeSyllable(creativeSequence)) {
+        if (!creativeReadings.has(creativeSequence)) creativeReadings.set(creativeSequence, []);
+        const creativeList = creativeReadings.get(creativeSequence);
+        if (!creativeList.some(item => item.sign.id === sign.id)) {
+          creativeList.push({
+            sequence: creativeSequence,
+            form: reading.form,
+            sign,
+            status: signStatus,
+            note: reading.note || ""
+          });
+        }
       }
     }));
 
-    readingsBySequence.forEach(list => list.sort((a, b) =>
+    [readingsBySequence, creativeReadings].forEach(map => map.forEach(list => list.sort((a, b) =>
       statusPriority(a.status) - statusPriority(b.status) ||
       a.sign.id.localeCompare(b.sign.id)
-    ));
+    )));
+  }
+
+  function preferredOptions(options) {
+    const topPriority = statusPriority(options[0].status);
+    return {
+      matches: options.filter(option => statusPriority(option.status) === topPriority),
+      alternatives: options.filter(option => statusPriority(option.status) > topPriority)
+    };
+  }
+
+  function mergeUnmatched(parts) {
+    return parts.reduce((merged, part) => {
+      const previous = merged[merged.length - 1];
+      if (!part.matches && previous && !previous.matches) previous.sequence += part.sequence;
+      else merged.push({ ...part });
+      return merged;
+    }, []);
   }
 
   // Maximize covered letters; on ties, prefer longer groups and stronger
@@ -93,13 +146,12 @@
 
       readingsBySequence.forEach((options, sequence) => {
         if (!name.startsWith(sequence, index)) return;
-        const topPriority = statusPriority(options[0].status);
-        const preferred = options.filter(option => statusPriority(option.status) === topPriority);
-        const alternatives = options.filter(option => statusPriority(option.status) > topPriority);
+        const selected = preferredOptions(options);
         const candidate = {
           covered: state.covered + sequence.length,
-          quality: state.quality + sequence.length * sequence.length * 10 + (5 - topPriority),
-          parts: [...state.parts, { sequence, matches: preferred, alternatives }]
+          quality: state.quality + sequence.length * sequence.length * 10 +
+            (5 - statusPriority(selected.matches[0].status)),
+          parts: [...state.parts, { sequence, ...selected }]
         };
         if (isBetter(candidate, best[index + sequence.length])) {
           best[index + sequence.length] = candidate;
@@ -107,29 +159,102 @@
       });
     }
 
-    const rawParts = best[name.length]?.parts || [];
-    return rawParts.reduce((parts, part) => {
-      const previous = parts[parts.length - 1];
-      if (!part.matches && previous && !previous.matches) previous.sequence += part.sequence;
-      else parts.push({ ...part });
-      return parts;
-    }, []);
+    return mergeUnmatched(best[name.length]?.parts || []);
   }
 
-  function renderDetails(results) {
+  // A spelling-based experiment, not a pronunciation engine. These
+  // substitutions are deliberately described as simplified and English-oriented.
+  function adaptCreativeSpelling(name) {
+    let value = name.toLowerCase();
+    value = value
+      .replace(/tch|sch|sh|ch/g, "š")
+      .replace(/ph/g, "p")
+      .replace(/th/g, "t")
+      .replace(/gh/g, "")
+      .replace(/wh/g, "w")
+      .replace(/qu/g, "kw")
+      .replace(/q/g, "k")
+      .replace(/x/g, "ks")
+      .replace(/ck/g, "k")
+      .replace(/c(?=[eiy])/g, "s")
+      .replace(/c/g, "k")
+      .replace(/ee|ea|ie|ei/g, "i")
+      .replace(/oo|ou|ew/g, "u")
+      .replace(/ai|ay|au|aw/g, "a")
+      .replace(/ow$/g, "u")
+      .replace(/ey$/g, "i")
+      .replace(/y/g, "i")
+      .replace(/o/g, "u")
+      .replace(/f/g, "p")
+      .replace(/v/g, "b")
+      .replace(/j/g, "y")
+      .replace(/([aeiu])h(?![aeiu])/g, "$1")
+      .replace(/h/g, "ḫ")
+      .replace(/w(?![aeiu])/g, "")
+      .replace(/(.)\1+/gu, "$1");
+    return value;
+  }
+
+  // Match one-, two- or three-character syllable shapes against the actual
+  // Sumerian syllabic readings in our dataset; never invent a sign.
+  function composeCreativeName(name) {
+    const adapted = adaptCreativeSpelling(name);
+    const best = Array(adapted.length + 1).fill(null);
+    best[0] = { covered: 0, quality: 0, parts: [] };
+
+    function isBetter(candidate, current) {
+      if (!current) return true;
+      if (candidate.covered !== current.covered) return candidate.covered > current.covered;
+      if (candidate.quality !== current.quality) return candidate.quality > current.quality;
+      return candidate.parts.filter(part => part.matches).length <
+        current.parts.filter(part => part.matches).length;
+    }
+
+    for (let index = 0; index < adapted.length; index += 1) {
+      const state = best[index];
+      if (!state) continue;
+
+      const unmatched = {
+        covered: state.covered,
+        quality: state.quality,
+        parts: [...state.parts, { sequence: adapted[index], matches: null, alternatives: [] }]
+      };
+      if (isBetter(unmatched, best[index + 1])) best[index + 1] = unmatched;
+
+      for (let length = 1; length <= 3 && index + length <= adapted.length; length += 1) {
+        const sequence = adapted.slice(index, index + length);
+        const options = creativeReadings.get(sequence);
+        if (!options) continue;
+        const selected = preferredOptions(options);
+        const candidate = {
+          covered: state.covered + length,
+          quality: state.quality + length * length * 10 +
+            (5 - statusPriority(selected.matches[0].status)),
+          parts: [...state.parts, { sequence, ...selected }]
+        };
+        if (isBetter(candidate, best[index + length])) best[index + length] = candidate;
+      }
+    }
+
+    return { adapted, parts: mergeUnmatched(best[adapted.length]?.parts || []) };
+  }
+
+  function renderOptionSigns(options) {
+    return options.map(option =>
+      '<span lang="sux">' + escapeHtml(option.sign.unicode) + '</span> (' +
+      escapeHtml(option.status) + ')'
+    ).join(" · ");
+  }
+
+  function renderDetails(results, heading) {
     const matched = results.filter(result => result.matches);
     const rows = matched.map(result => {
-      const preferredSigns = result.matches.map(option =>
-        '<span lang="sux">' + escapeHtml(option.sign.unicode) + '</span> (' +
-        escapeHtml(option.status) + ')'
-      ).join(" · ");
+      const preferredSigns = renderOptionSigns(result.matches);
       const forms = [...new Set(result.matches.map(option => option.form))];
       const notes = [...new Set(result.matches.map(option => option.note).filter(Boolean))];
       const lowerPriority = result.alternatives.length
         ? '<p class="name-detail-note">Other documented options with lower verification priority: ' +
-          result.alternatives.map(option =>
-            '<span lang="sux">' + escapeHtml(option.sign.unicode) + '</span> (' +
-            escapeHtml(option.status) + ')').join(" · ") + '.</p>'
+          renderOptionSigns(result.alternatives) + '.</p>'
         : "";
       return '<li class="name-detail-item"><span class="name-detail-sign" lang="sux">' +
         result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ") +
@@ -149,14 +274,75 @@
 
     const unmatched = results.filter(result => !result.matches).map(result => result.sequence.toUpperCase());
     const note = unmatched.length
-      ? '<p class="name-unmatched"><strong>Letters without a matching sequence:</strong> ' +
-        escapeHtml(unmatched.join(" · ")) + '. No sign was assigned to these letters.</p>'
-      : '<p class="name-unmatched">Every letter was included in a matched sequence. This does not establish an authentic ancient spelling.</p>';
+      ? '<p class="name-unmatched"><strong>Unmatched parts:</strong> ' +
+        escapeHtml(unmatched.join(" · ")) + '. No sign was assigned to these parts.</p>'
+      : '<p class="name-unmatched">Every part received a dataset match. This does not establish an authentic ancient spelling.</p>';
 
-    details.innerHTML = '<p class="name-details-heading">Documented Sumerian syllabic readings used</p>' +
-      '<p class="name-sound-line"><strong>Letter groups checked:</strong> ' +
+    details.innerHTML = '<p class="name-details-heading">' + heading + '</p>' +
+      '<p class="name-sound-line"><strong>Sequence:</strong> ' +
       escapeHtml(results.map(result => result.sequence.toUpperCase()).join(" · ")) + '</p>' +
       (rows ? '<ul class="name-detail-list">' + rows + '</ul>' : "") + note;
+  }
+
+  function renderDocumented(name) {
+    const results = segmentName(name);
+    const matched = results.filter(result => result.matches);
+    const matchedLetters = matched.reduce((total, result) => total + result.sequence.length, 0);
+
+    if (!matched.length) {
+      output.innerHTML = '<p class="name-placeholder">No matching letter sequences were found in the current Sumerian syllabic-reading dataset. No signs have been assigned.</p>';
+      renderDetails(results, "Documented Sumerian syllabic readings used");
+      return;
+    }
+
+    output.innerHTML = '<div class="name-result-signs" lang="sux">' +
+      matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
+      '<p class="name-result-reading">' +
+      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
+      '<p class="name-match-context"><strong>Name entered:</strong> ' +
+      escapeHtml(name.toUpperCase()) + '</p>' +
+      '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + name.length +
+      ' letters</strong> appear in matched sequences.</p>' +
+      '<p class="name-result-caution">This is a visual association between modern letter sequences and documented Sumerian syllabic readings. It does not convert modern pronunciation into Sumerian and is not a translation, an authentic ancient spelling, or a historical form of the name.</p>';
+    renderDetails(results, "Documented Sumerian syllabic readings used");
+  }
+
+  function renderCreative(name) {
+    const composition = composeCreativeName(name);
+    const results = composition.parts;
+    const matched = results.filter(result => result.matches);
+    const matchedLetters = matched.reduce((total, result) => total + result.sequence.length, 0);
+
+    if (!composition.adapted || !matched.length) {
+      output.innerHTML = '<p class="name-placeholder">No usable syllabic sign matches were found for this spelling in the current dataset. No signs have been invented.</p>';
+      renderDetails(results, "Dataset matches used in the creative composition");
+      return;
+    }
+
+    output.innerHTML = '<div class="name-result-signs" lang="sux">' +
+      matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
+      '<p class="name-result-reading">' +
+      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
+      '<p class="name-match-context"><strong>Name entered:</strong> ' +
+      escapeHtml(name.toUpperCase()) + '</p>' +
+      '<p class="name-match-context"><strong>Simplified spelling used:</strong> ' +
+      escapeHtml(composition.adapted.toUpperCase()) + '</p>' +
+      '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + composition.adapted.length +
+      ' adapted letters</strong> received a syllabic sign match.</p>' +
+      '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
+    renderDetails(results, "Documented Sumerian syllabic readings used in this creative composition");
+  }
+
+  function setMode(mode) {
+    activeMode = mode;
+    if (documentedModeButton) documentedModeButton.setAttribute("aria-pressed", String(mode === "documented"));
+    if (creativeModeButton) creativeModeButton.setAttribute("aria-pressed", String(mode === "creative"));
+    if (modeNote) {
+      modeNote.textContent = mode === "creative"
+        ? "Creative mode applies simplified, primarily English-oriented spelling rules before looking for syllable-shaped matches in the dataset."
+        : "Documented mode checks the name’s written letter sequences directly. It does not infer pronunciation or create syllables.";
+    }
+    if (input.value.trim()) createResult();
   }
 
   function createResult() {
@@ -173,27 +359,12 @@
       return;
     }
 
-    const results = segmentName(name);
-    const matched = results.filter(result => result.matches);
-    const matchedLetters = matched.reduce((total, result) => total + result.sequence.length, 0);
-
-    if (!matched.length) {
-      output.innerHTML = '<p class="name-placeholder">No matching letter sequences were found in the current Sumerian syllabic-reading dataset. No signs have been assigned.</p>';
-      renderDetails(results);
-      return;
-    }
-
-    output.innerHTML = '<div class="name-result-signs" lang="sux">' +
-      matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
-      '<p class="name-result-reading">' +
-      matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
-      '<p class="name-match-context"><strong>Name entered:</strong> ' +
-      escapeHtml(name.toUpperCase()) + '</p>' +
-      '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + name.length +
-      ' letters</strong> appear in matched sequences.</p>' +
-      '<p class="name-result-caution">This is a visual association between modern letter sequences and documented Sumerian syllabic readings. It does not convert modern pronunciation into Sumerian and is not a translation, an authentic ancient spelling, or a historical form of the name.</p>';
-    renderDetails(results);
+    if (activeMode === "creative") renderCreative(name);
+    else renderDocumented(name);
   }
+
+  if (documentedModeButton) documentedModeButton.addEventListener("click", () => setMode("documented"));
+  if (creativeModeButton) creativeModeButton.addEventListener("click", () => setMode("creative"));
 
   button.disabled = true;
   button.addEventListener("click", createResult);
