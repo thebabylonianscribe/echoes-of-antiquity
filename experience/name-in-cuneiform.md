@@ -33,4 +33,4 @@ permalink: /experience/name-in-cuneiform/
   <p>To explore documented Sumerian readings in more depth, visit the <a class="text-link" href="{{ '/transliterator/' | relative_url }}">Cuneiform Transliteration Converter</a> or browse the resources on our <a class="text-link" href="{{ '/discover/' | relative_url }}">Discover page</a>.</p>
 </section>
 
-<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-letter-matching-20261218-1" defer></script>
+<script src="{{ '/assets/js/name-in-cuneiform.js' | relative_url }}?v=name-letter-matching-20261218-2" defer></script>
