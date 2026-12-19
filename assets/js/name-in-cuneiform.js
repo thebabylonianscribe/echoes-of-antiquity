@@ -316,19 +316,15 @@
         (result.displaySequence && result.displaySequence !== result.sequence
           ? ' <span class="name-detail-note">→ ' + escapeHtml(result.displaySequence.toUpperCase()) + '</span>'
           : '') + '</strong>' +
-        (result.supportVowel
-          ? '<p class="name-detail-note">Supporting vowel added: ' + escapeHtml(result.sequence.toUpperCase()) +
-            ' → ' + escapeHtml(result.displaySequence.toUpperCase()) +
-            '. The vowel was added by the modern creative method; it is not part of the original name spelling.</p>'
-          : result.displaySequence && result.displaySequence !== result.sequence
-            ? '<p class="name-detail-note">Creative spelling segment: ' + escapeHtml(result.sequence.toUpperCase()) +
-              ' · Matched using the documented reading ' + escapeHtml(result.displaySequence.toUpperCase()) + '.</p>'
-            : '') +
+        (result.displaySequence && result.displaySequence !== result.sequence && !result.supportVowel
+          ? '<p class="name-detail-note">Creative spelling segment: ' + escapeHtml(result.sequence.toUpperCase()) +
+            ' · Matched using the documented reading ' + escapeHtml(result.displaySequence.toUpperCase()) + '.</p>'
+          : '') +
         '<p class="name-detail-status">Dataset reading: ' + escapeHtml(forms.join(" / ")) +
         ' · Highest available status: ' + escapeHtml(result.matches[0].status) +
         (result.matches.length > 1 ? ' · ' + result.matches.length + ' equally ranked signs' : '') +
         '</p>' +
-        (notes.length ? '<p class="name-detail-note">' +
+        (notes.length ? '<p class="name-detail-note"><strong>Additional documented use:</strong> ' +
           notes.map(escapeHtml).join(" ") + '</p>' : "") +
         (result.matches.length > 1
           ? '<p class="name-detail-note">Other equally ranked signs: ' +
