@@ -94,6 +94,7 @@
     <span>Curiosity, with context.</span>
     <nav class="footer-nav" aria-label="Footer navigation">
       <a href="{{ '/discover/' | relative_url }}">Explore the collection</a>
+      <a href="{{ '/search/' | relative_url }}">Search the collection</a>
       <a href="{{ '/transliterator/' | relative_url }}">Cuneiform tool</a>
       <a href="{{ '/vocabulary/' | relative_url }}">Daily Vocabulary</a>
       <a href="{{ '/experience/' | relative_url }}">Interactive experiences</a>
@@ -233,7 +234,7 @@
     });
 
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 900) closeMenu();
+      if (window.innerWidth > 1000) closeMenu();
     });
   })();
   </script>
