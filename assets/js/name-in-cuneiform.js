@@ -175,7 +175,7 @@
     { pattern: /x/g, replacement: "ks", label: "X expansion" },
     { pattern: /ck/g, replacement: "k", label: "CK simplification" },
     { pattern: /c(?=[eiy])/g, replacement: "s", label: "Soft C simplification" },
-    { pattern: /c(?!h)/g, replacement: "k", label: "Other C simplification" },
+    { pattern: /c/g, replacement: "k", label: "C-to-K spelling approximation" },
     { pattern: /ee|ea|ie|ei/g, replacement: "i", label: "Long-E spelling simplification" },
     { pattern: /oo|ou|ew/g, replacement: "u", label: "U-like vowel spelling simplification" },
     { pattern: /ai|ay|au|aw/g, replacement: "a", label: "A-like vowel spelling simplification" },
@@ -253,6 +253,30 @@
         };
         if (isBetter(candidate, best[index + length])) best[index + length] = candidate;
       }
+
+      // If a consonant cannot form a documented syllable with the following
+      // letters, allow a clearly disclosed supporting -a vowel. Only the
+      // consonant from the user's spelling is counted as covered.
+      const consonant = adapted[index];
+      if (/[bcdfghjklmnprstvwxyzšḫŋ]/.test(consonant)) {
+        const supportSequence = consonant + "a";
+        const supportOptions = creativeReadings.get(supportSequence);
+        if (supportOptions) {
+          const selected = preferredOptions(supportOptions);
+          const candidate = {
+            covered: state.covered + 1,
+            quality: state.quality + 10 +
+              (5 - statusPriority(selected.matches[0].status)) - 15,
+            parts: [...state.parts, {
+              sequence: consonant,
+              displaySequence: supportSequence,
+              supportVowel: "a",
+              ...selected
+            }]
+          };
+          if (isBetter(candidate, best[index + 1])) best[index + 1] = candidate;
+        }
+      }
     }
 
     return {
@@ -286,10 +310,14 @@
         (result.displaySequence && result.displaySequence !== result.sequence
           ? ' <span class="name-detail-note">→ ' + escapeHtml(result.displaySequence.toUpperCase()) + '</span>'
           : '') + '</strong>' +
-        (result.displaySequence && result.displaySequence !== result.sequence
-          ? '<p class="name-detail-note">Creative spelling segment: ' + escapeHtml(result.sequence.toUpperCase()) +
-            ' · Matched using the documented reading ' + escapeHtml(result.displaySequence.toUpperCase()) + '.</p>'
-          : '') +
+        (result.supportVowel
+          ? '<p class="name-detail-note">Supporting vowel added: ' + escapeHtml(result.sequence.toUpperCase()) +
+            ' → ' + escapeHtml(result.displaySequence.toUpperCase()) +
+            '. The vowel was added by the modern creative method; it is not part of the original name spelling.</p>'
+          : result.displaySequence && result.displaySequence !== result.sequence
+            ? '<p class="name-detail-note">Creative spelling segment: ' + escapeHtml(result.sequence.toUpperCase()) +
+              ' · Matched using the documented reading ' + escapeHtml(result.displaySequence.toUpperCase()) + '.</p>'
+            : '') +
         '<p class="name-detail-status">Dataset reading: ' + escapeHtml(forms.join(" / ")) +
         ' · Highest available status: ' + escapeHtml(result.matches[0].status) +
         (result.matches.length > 1 ? ' · ' + result.matches.length + ' equally ranked signs' : '') +
@@ -371,9 +399,15 @@
             escapeHtml(change.label + " (" + change.from + " → " + change.to + ")")
           ).join(" · ")
         : 'None') + '</p>' +
+      (results.some(result => result.supportVowel)
+        ? '<p class="name-match-context"><strong>Supporting vowels added:</strong> ' +
+          results.filter(result => result.supportVowel).map(result =>
+            escapeHtml(result.sequence.toUpperCase() + " → " + result.displaySequence.toUpperCase())
+          ).join(" · ") + '</p>'
+        : '') +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + composition.adapted.length +
       ' adapted letters</strong> received a syllabic sign match.</p>' +
-      '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. Unmatched fragments remain visible and receive no sign. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
+      '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. Where needed, the method may add a supporting vowel (shown separately) to a consonant so it can match a documented syllabic reading. Unmatched fragments remain visible and receive no sign. Added vowels are modern composition choices, not sounds established by the name or ancient spellings. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
     renderDetails(results, "Documented Sumerian syllabic readings used in this creative composition", true);
   }
 
