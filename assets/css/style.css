@@ -3185,3 +3185,29 @@ button, input, select, textarea { max-width: 100%; }
 .name-tool .name-option-variant {
   color: var(--terra, #8c573c);
 }
+
+
+/* NAME TOOL — STACK EQUALLY RANKED SIGN VARIANTS */
+.name-tool .name-result-token.name-has-variants {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  line-height: 1;
+  white-space: nowrap;
+}
+.name-tool .name-result-primary,
+.name-tool .name-result-variants,
+.name-tool .name-option-variant {
+  display: block;
+  line-height: 1.05;
+}
+.name-tool .name-result-variants {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.name-tool .name-result-variants .name-option-variant {
+  color: var(--terra, #8c573c);
+}
