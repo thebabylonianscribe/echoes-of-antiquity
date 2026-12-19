@@ -28,7 +28,7 @@
       status("Type at least two characters to search.");
       return;
     }
-    const matches = entries.map(entry => {
+    const allMatches = entries.map(entry => {
       const title = normalize(entry.title);
       const description = normalize(entry.description);
       const content = normalize(entry.content);
@@ -41,7 +41,8 @@
         if (content.includes(term)) score += 1;
       });
       return {entry, score};
-    }).filter(Boolean).sort((a,b) => b.score-a.score).slice(0,8);
+    }).filter(Boolean).sort((a,b) => b.score-a.score);
+    const matches = allMatches.slice(0,8);
 
     if (!matches.length) {
       status("No matches found. Try “Sumer”, “writing” or “city”.");
@@ -49,7 +50,9 @@
     }
     const count = document.createElement("p");
     count.className = "site-search-status";
-    count.textContent = matches.length + (matches.length === 8 ? " relevant results shown." : " result" + (matches.length === 1 ? "" : "s") + " found.");
+    count.textContent = allMatches.length > 8
+      ? "Showing the 8 most relevant of " + allMatches.length + " results."
+      : allMatches.length + " result" + (allMatches.length === 1 ? "" : "s") + " found.";
     results.appendChild(count);
     matches.forEach(({entry}) => {
       const link = document.createElement("a");
