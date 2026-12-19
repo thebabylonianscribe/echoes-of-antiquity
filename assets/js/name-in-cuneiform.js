@@ -162,37 +162,57 @@
     return mergeUnmatched(best[name.length]?.parts || []);
   }
 
-  // A spelling-based experiment, not a pronunciation engine. These
-  // substitutions are deliberately described as simplified and English-oriented.
+  // Controlled English-oriented spelling adaptations. These rules do not
+  // map letter groups directly to signs: the adapted text is still matched
+  // against the Sumerian syllabic readings in the dataset below.
+  const CREATIVE_SPELLING_RULES = [
+    { pattern: /ph/g, replacement: "p", label: "PH simplification" },
+    { pattern: /th/g, replacement: "t", label: "TH simplification" },
+    { pattern: /gh/g, replacement: "", label: "GH omission" },
+    { pattern: /wh/g, replacement: "w", label: "WH simplification" },
+    { pattern: /qu/g, replacement: "kw", label: "QU simplification" },
+    { pattern: /q/g, replacement: "k", label: "Q simplification" },
+    { pattern: /x/g, replacement: "ks", label: "X expansion" },
+    { pattern: /ck/g, replacement: "k", label: "CK simplification" },
+    { pattern: /c(?=[eiy])/g, replacement: "s", label: "Soft C simplification" },
+    { pattern: /c(?!h)/g, replacement: "k", label: "Other C simplification" },
+    { pattern: /ee|ea|ie|ei/g, replacement: "i", label: "Long-E spelling simplification" },
+    { pattern: /oo|ou|ew/g, replacement: "u", label: "U-like vowel spelling simplification" },
+    { pattern: /ai|ay|au|aw/g, replacement: "a", label: "A-like vowel spelling simplification" },
+    { pattern: /ow$/g, replacement: "u", label: "Final OW simplification" },
+    { pattern: /ey$/g, replacement: "i", label: "Final EY simplification" },
+    { pattern: /w(?![aeiu])/g, replacement: "", label: "Non-vocalic W omission" },
+    { pattern: /(.)\1+/gu, replacement: match => match[0], label: "Repeated-letter simplification" }
+  ];
+
   function adaptCreativeSpelling(name) {
     let value = name.toLowerCase();
-    value = value
-      // Keep unfamiliar consonant spellings visible rather than converting
-      // them into Sumerological characters or unrelated Latin letters.
-      .replace(/ph/g, "p")
-      .replace(/th/g, "t")
-      .replace(/gh/g, "")
-      .replace(/wh/g, "w")
-      .replace(/qu/g, "kw")
-      .replace(/q/g, "k")
-      .replace(/x/g, "ks")
-      .replace(/ck/g, "k")
-      .replace(/c(?=[eiy])/g, "s")
-      .replace(/c(?!h)/g, "k")
-      .replace(/ee|ea|ie|ei/g, "i")
-      .replace(/oo|ou|ew/g, "u")
-      .replace(/ai|ay|au|aw/g, "a")
-      .replace(/ow$/g, "u")
-      .replace(/ey$/g, "i")
-      .replace(/w(?![aeiu])/g, "")
-      .replace(/(.)\1+/gu, "$1");
-    return value;
+    const adjustments = [];
+
+    CREATIVE_SPELLING_RULES.forEach(rule => {
+      value = value.replace(rule.pattern, match => {
+        const replacement = typeof rule.replacement === "function"
+          ? rule.replacement(match)
+          : rule.replacement;
+        if (replacement !== match) {
+          adjustments.push({
+            from: match.toUpperCase(),
+            to: replacement ? replacement.toUpperCase() : "∅",
+            label: rule.label
+          });
+        }
+        return replacement;
+      });
+    });
+
+    return { value, adjustments };
   }
 
   // Match one-, two- or three-character syllable shapes against the actual
   // Sumerian syllabic readings in our dataset; never invent a sign.
   function composeCreativeName(name) {
-    const adapted = adaptCreativeSpelling(name);
+    const spelling = adaptCreativeSpelling(name);
+    const adapted = spelling.value;
     const best = Array(adapted.length + 1).fill(null);
     best[0] = { covered: 0, quality: 0, parts: [] };
 
@@ -235,7 +255,11 @@
       }
     }
 
-    return { adapted, parts: mergeUnmatched(best[adapted.length]?.parts || []) };
+    return {
+      adapted,
+      adjustments: spelling.adjustments,
+      parts: mergeUnmatched(best[adapted.length]?.parts || [])
+    };
   }
 
   function renderOptionSigns(options) {
@@ -341,6 +365,12 @@
       escapeHtml(name.toUpperCase()) + '</p>' +
       '<p class="name-match-context"><strong>Simplified spelling used:</strong> ' +
       escapeHtml(composition.adapted.toUpperCase()) + '</p>' +
+      '<p class="name-match-context"><strong>Spelling adjustments:</strong> ' +
+      (composition.adjustments.length
+        ? composition.adjustments.map(change =>
+            escapeHtml(change.label + " (" + change.from + " → " + change.to + ")")
+          ).join(" · ")
+        : 'None') + '</p>' +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + composition.adapted.length +
       ' adapted letters</strong> received a syllabic sign match.</p>' +
       '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. Unmatched fragments remain visible and receive no sign. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
