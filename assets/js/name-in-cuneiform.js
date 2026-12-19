@@ -184,7 +184,6 @@
       .replace(/ai|ay|au|aw/g, "a")
       .replace(/ow$/g, "u")
       .replace(/ey$/g, "i")
-      .replace(/([aeiu])h(?![aeiu])/g, "$1")
       .replace(/w(?![aeiu])/g, "")
       .replace(/(.)\1+/gu, "$1");
     return value;
