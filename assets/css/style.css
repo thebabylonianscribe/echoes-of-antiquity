@@ -3345,3 +3345,36 @@ button, input, select, textarea { max-width: 100%; }
     margin-bottom: 42px;
   }
 }
+
+
+/* EXPERIENCES INDEX — CLEARLY GROUPED FEATURED ACTIVITY */
+.experience-featured {
+  margin: 64px 0 72px;
+  padding: 34px clamp(18px, 4vw, 38px) 12px;
+  border: 1px solid var(--line);
+  background: rgba(238, 233, 222, .38);
+}
+.experience-featured .message-intro {
+  margin-top: 0;
+}
+.experience-featured .message-tablet {
+  margin-top: 30px;
+}
+.experience-featured .challenge-panel,
+.experience-featured .challenge-result {
+  background: rgba(246, 243, 236, .72);
+}
+.experience-more-link {
+  display: inline-block;
+  margin-left: 20px;
+}
+@media (max-width: 600px) {
+  .experience-featured {
+    margin: 48px 0 56px;
+    padding: 24px 15px 8px;
+  }
+  .experience-more-link {
+    display: block;
+    margin: 12px 0 0;
+  }
+}
