@@ -61,39 +61,51 @@ permalink: /
   </div>
 </section>
 
-<section class="home-questions" id="start-here" aria-labelledby="questions-title">
+<section class="home-tablets" id="start-here" aria-labelledby="tablets-title">
   <div class="section-heading">
-    <p class="eyebrow">START WITH A QUESTION</p>
-    <h2 id="questions-title">What would you like to discover?</h2>
-    <p>Choose the question closest to your curiosity. Each one takes you to a subject area, where you can choose an article or an interactive tool.</p>
+    <p class="eyebrow">EXPLORE THE ANCIENT WORLD</p>
+    <h2 id="tablets-title">Choose a subject to explore.</h2>
+    <p>Start with a topic and follow the evidence, stories and discoveries preserved from the ancient world.</p>
   </div>
-  <div class="home-question-grid">
-    <a class="home-question-card" href="{{ '/discover/#civilizations' | relative_url }}">
-      <span class="card-index">PLACE & HISTORY</span><span class="home-question-sign" aria-hidden="true">𒀭</span>
-      <h3>Where was ancient Mesopotamia?</h3><p>Find the rivers, landscapes and cities that shaped this ancient region.</p><span class="text-link">Explore Mesopotamia →</span>
+  <div class="home-tablet-grid">
+    <a class="home-clay-tablet" href="{{ '/discover/#civilizations' | relative_url }}">
+      <span class="tablet-sign" aria-hidden="true">𒀭</span>
+      <span class="tablet-label">PLACES &amp; PEOPLE</span>
+      <strong>Mesopotamia &amp; Civilizations</strong>
+      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/#civilizations' | relative_url }}">
-      <span class="card-index">PEOPLE & CIVILIZATIONS</span><span class="home-question-sign" aria-hidden="true">𒈗</span>
-      <h3>Who were the Sumerians?</h3><p>Meet the people, city-states and traditions of southern Mesopotamia.</p><span class="text-link">Meet the Sumerians →</span>
+    <a class="home-clay-tablet" href="{{ '/discover/#writing' | relative_url }}">
+      <span class="tablet-sign" aria-hidden="true">𒁹</span>
+      <span class="tablet-label">WRITING &amp; KNOWLEDGE</span>
+      <strong>Cuneiform &amp; Writing</strong>
+      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/#writing' | relative_url }}">
-      <span class="card-index">WRITING & KNOWLEDGE</span><span class="home-question-sign" aria-hidden="true">𒁹</span>
-      <h3>How did writing begin?</h3><p>Discover why people began pressing signs into clay and what their tablets recorded.</p><span class="text-link">Discover the first writing →</span>
+    <a class="home-clay-tablet" href="{{ '/discover/#stories' | relative_url }}">
+      <span class="tablet-sign" aria-hidden="true">𒀭</span>
+      <span class="tablet-label">MYTHS &amp; LITERATURE</span>
+      <strong>Gods &amp; Mythology</strong>
+      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/#stories' | relative_url }}">
-      <span class="card-index">RELIGION & BELIEFS</span><span class="home-question-sign" aria-hidden="true">𒀭</span>
-      <h3>Which gods did Sumerians worship?</h3><p>Meet An, Enlil, Enki, Inanna and the wider world of Sumerian belief.</p><span class="text-link">Meet the Sumerian gods →</span>
+    <a class="home-clay-tablet" href="{{ '/discover/#daily-life' | relative_url }}">
+      <span class="tablet-sign" aria-hidden="true">𒂍</span>
+      <span class="tablet-label">PEOPLE &amp; DAILY LIFE</span>
+      <strong>Life in Ancient Sumer</strong>
+      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/#daily-life' | relative_url }}">
-      <span class="card-index">PEOPLE & DAILY LIFE</span><span class="home-question-sign" aria-hidden="true">𒂍</span>
-      <h3>What was everyday life like?</h3><p>Explore homes, food, work, family life and education in ancient Sumer.</p><span class="text-link">Explore daily life →</span>
+    <a class="home-clay-tablet" href="{{ '/discover/#economy' | relative_url }}">
+      <span class="tablet-sign" aria-hidden="true">𒊬</span>
+      <span class="tablet-label">ECONOMY &amp; CONNECTIONS</span>
+      <strong>Trade &amp; Exchange</strong>
+      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
     </a>
-    <a class="home-question-card" href="{{ '/discover/#stories' | relative_url }}">
-      <span class="card-index">MYTHS & LITERATURE</span><span class="home-question-sign" aria-hidden="true">𒄑</span>
-      <h3>Who was Gilgamesh?</h3><p>Explore the legendary king and the ancient story of friendship, loss and mortality.</p><span class="text-link">Read the Epic's story →</span>
+    <a class="home-clay-tablet" href="{{ '/discover/#law' | relative_url }}">
+      <span class="tablet-sign" aria-hidden="true">𒉈</span>
+      <span class="tablet-label">LAW &amp; SOCIETY</span>
+      <strong>Rules &amp; Society</strong>
+      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
     </a>
   </div>
-  <p class="home-more-topics"><a class="text-link" href="{{ '/discover/' | relative_url }}">Browse all subjects in Explore →</a></p>
+  <p class="home-tablets-more"><a class="text-link" href="{{ '/discover/' | relative_url }}">View all articles and topics →</a></p>
 </section>
 
 <section class="home-pathways" aria-labelledby="pathways-title">
