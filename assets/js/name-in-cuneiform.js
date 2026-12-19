@@ -303,7 +303,7 @@
       const preferredSigns = renderOptionSigns(result.matches, true);
       const forms = [...new Set(result.matches.map(option => option.form))];
       const notes = [...new Set(result.matches.map(option => option.note).filter(note =>
-        note && !/^Phonetic syllabogram\\s*\\/[^/]+\\/\\.?$/i.test(note.trim())
+        note && !/^Phonetic syllabogram/i.test(note.trim())
       ))];
       const lowerPriority = result.alternatives.length
         ? '<p class="name-detail-note">Other documented options with lower verification priority: ' +
