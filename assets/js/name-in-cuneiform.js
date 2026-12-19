@@ -178,7 +178,7 @@
       .replace(/x/g, "ks")
       .replace(/ck/g, "k")
       .replace(/c(?=[eiy])/g, "s")
-      .replace(/c/g, "k")
+      .replace(/c(?!h)/g, "k")
       .replace(/ee|ea|ie|ei/g, "i")
       .replace(/oo|ou|ew/g, "u")
       .replace(/ai|ay|au|aw/g, "a")
