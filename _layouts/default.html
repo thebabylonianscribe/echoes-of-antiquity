@@ -26,7 +26,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=mobile-footer-refined-20261219-2">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=collection-search-20261219-1">
 
   {% if page.transliterator %}
   <link rel="stylesheet" href="{{ '/assets/css/transliterator.css' | relative_url }}">
@@ -65,13 +65,14 @@
       <a href="{{ '/experience/' | relative_url }}">Experiences</a>
       <a href="{{ '/transliterator/' | relative_url }}">Cuneiform Tool</a>
       <a href="{{ '/vocabulary/' | relative_url }}">Vocabulary</a>
+      <a href="{{ '/search/' | relative_url }}">Search</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
     </nav>
 
   </header>
 
   <main>
-    {% unless page.url == "/" or page.url == "/search.json" or page.layout == "article" %}
+    {% unless page.url == "/" or page.url == "/search.json" or page.url == "/search/" or page.layout == "article" %}
     <nav class="page-breadcrumbs" aria-label="Breadcrumb">
       <a href="{{ '/' | relative_url }}">Home</a>
       <span aria-hidden="true">/</span>
