@@ -151,7 +151,7 @@
           covered: state.covered + sequence.length,
           quality: state.quality + sequence.length * sequence.length * 10 +
             (5 - statusPriority(selected.matches[0].status)),
-          parts: [...state.parts, { sequence, displaySequence: lookupSequence, ...selected }]
+          parts: [...state.parts, { sequence, ...selected }]
         };
         if (isBetter(candidate, best[index + sequence.length])) {
           best[index + sequence.length] = candidate;
@@ -235,7 +235,7 @@
           covered: state.covered + length,
           quality: state.quality + length * length * 10 +
             (5 - statusPriority(selected.matches[0].status)),
-          parts: [...state.parts, { sequence, ...selected }]
+          parts: [...state.parts, { sequence, displaySequence: lookupSequence, ...selected }]
         };
         if (isBetter(candidate, best[index + length])) best[index + length] = candidate;
       }
@@ -251,7 +251,7 @@
     ).join(" · ");
   }
 
-  function renderDetails(results, heading) {
+  function renderDetails(results, heading, creative = false) {
     const matched = results.filter(result => result.matches);
     const rows = matched.map(result => {
       const preferredSigns = renderOptionSigns(result.matches);
@@ -291,7 +291,7 @@
       : '<p class="name-unmatched">Every part received a dataset match. This does not establish an authentic ancient spelling.</p>';
 
     details.innerHTML = '<p class="name-details-heading">' + heading + '</p>' +
-      '<p class="name-sound-line"><strong>Sequence:</strong> ' +
+      '<p class="name-sound-line"><strong>' + (creative ? 'Simplified spelling segments:' : 'Sequence:') + '</strong> ' +
       escapeHtml(results.map(result => result.sequence.toUpperCase()).join(" · ")) + '</p>' +
       (rows ? '<ul class="name-detail-list">' + rows + '</ul>' : "") + note;
   }
@@ -327,7 +327,7 @@
 
     if (!composition.adapted || !matched.length) {
       output.innerHTML = '<p class="name-placeholder">No usable syllabic sign matches were found for this spelling in the current dataset. No signs have been invented.</p>';
-      renderDetails(results, "Dataset matches used in the creative composition");
+      renderDetails(results, "Dataset matches used in the creative composition", true);
       return;
     }
 
@@ -342,7 +342,7 @@
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + composition.adapted.length +
       ' adapted letters</strong> received a syllabic sign match.</p>' +
       '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
-    renderDetails(results, "Documented Sumerian syllabic readings used in this creative composition");
+    renderDetails(results, "Documented Sumerian syllabic readings used in this creative composition", true);
   }
 
   function setMode(mode) {
