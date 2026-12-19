@@ -3101,3 +3101,66 @@ button, input, select, textarea { max-width: 100%; }
   outline: 3px solid rgba(140, 87, 60, .35);
   outline-offset: 3px;
 }
+
+
+/* NAME TOOL — REFINED TYPOGRAPHY */
+.name-tool .name-output {
+  padding: 22px 18px;
+}
+.name-tool .name-result-signs {
+  font-size: clamp(30px, 5.2vw, 46px);
+  line-height: 1.35;
+}
+.name-tool .name-result-reading {
+  margin-top: 6px;
+  font-size: 11px;
+  letter-spacing: .11em;
+}
+.name-tool .name-match-context {
+  margin-top: 9px;
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+.name-tool .name-coverage,
+.name-tool .name-result-caution {
+  font-size: 11px;
+  line-height: 1.65;
+}
+.name-tool .name-details-heading {
+  margin-top: 18px;
+  font-size: 18px;
+}
+.name-tool .name-sound-line,
+.name-tool .name-detail-status,
+.name-tool .name-detail-note,
+.name-tool .name-unmatched {
+  font-size: 11px;
+  line-height: 1.6;
+}
+.name-tool .name-detail-sign {
+  font-size: 27px;
+}
+.name-tool .name-detail-list {
+  gap: 0 14px;
+}
+.name-tool .name-detail-list li {
+  gap: 10px;
+  padding: 10px 0;
+}
+.name-tool .name-detail-list strong {
+  font-size: 11px;
+}
+.name-tool .name-detail-content .text-link {
+  font-size: 11px;
+}
+@media (max-width: 600px) {
+  .name-tool .name-output {
+    padding: 18px 12px;
+  }
+  .name-tool .name-result-signs {
+    font-size: clamp(27px, 7vw, 36px);
+  }
+  .name-tool .name-detail-sign {
+    font-size: 25px;
+  }
+}
