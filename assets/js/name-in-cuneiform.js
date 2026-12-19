@@ -286,9 +286,11 @@
     };
   }
 
-  function renderOptionSigns(options) {
-    return options.map(option =>
-      '<span lang="sux">' + escapeHtml(option.sign.unicode) + '</span> (' +
+  function renderOptionSigns(options, highlightVariants = false) {
+    return options.map((option, index) =>
+      '<span lang="sux"' +
+      (highlightVariants && index > 0 ? ' class="name-option-variant"' : '') +
+      '>' + escapeHtml(option.sign.unicode) + '</span> (' +
       escapeHtml(option.status) + ')'
     ).join(" · ");
   }
@@ -296,7 +298,7 @@
   function renderDetails(results, heading, creative = false) {
     const matched = results.filter(result => result.matches);
     const rows = matched.map(result => {
-      const preferredSigns = renderOptionSigns(result.matches);
+      const preferredSigns = renderOptionSigns(result.matches, true);
       const forms = [...new Set(result.matches.map(option => option.form))];
       const notes = [...new Set(result.matches.map(option => option.note).filter(Boolean))];
       const lowerPriority = result.alternatives.length
