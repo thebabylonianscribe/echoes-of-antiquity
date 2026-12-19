@@ -222,7 +222,7 @@ permalink: /discover/how-cuneiform-writing-works/
   <h2>8. Try looking up a Sumerian reading</h2>
 
   <p>
-    The Echoes of Babylon Cuneiform Transliteration Converter
+    The Echoes of Antiquity Cuneiform Transliteration Converter
     provides a limited, documented lookup of Sumerian readings in
     the site’s current sign dataset. Enter a transliterated form
     to see the associated sign or candidate signs.
