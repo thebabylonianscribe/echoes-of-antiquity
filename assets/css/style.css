@@ -1564,6 +1564,8 @@ button.progress-reset:hover {
 .name-output { margin-top: 28px; padding: 28px 20px; border: 1px solid var(--line); background: var(--paper-dark, #eee9de); text-align: center; }
 .name-placeholder { margin: 0; color: var(--muted); font-size: 14px; }
 .name-result-signs { color: var(--ink); font-family: "Noto Sans Cuneiform", "Segoe UI Historic", serif; font-size: clamp(42px, 9vw, 76px); line-height: 1.5; overflow-wrap: anywhere; }
+.name-result-token { white-space: nowrap; }
+.name-result-unmatched { display: inline-block; vertical-align: middle; padding: 4px 7px; border: 1px dashed var(--muted); color: var(--muted); font: 600 12px/1.4 var(--sans); letter-spacing: .06em; }
 .name-result-reading { margin: 8px 0 0; color: var(--terra); font-size: 12px; font-weight: 700; letter-spacing: .15em; }
 .name-details { margin-top: 18px; }
 .name-detail-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; padding: 0; list-style: none; }
