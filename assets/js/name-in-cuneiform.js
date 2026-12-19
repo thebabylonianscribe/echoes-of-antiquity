@@ -302,7 +302,9 @@
     const rows = matched.map(result => {
       const preferredSigns = renderOptionSigns(result.matches, true);
       const forms = [...new Set(result.matches.map(option => option.form))];
-      const notes = [...new Set(result.matches.map(option => option.note).filter(Boolean))];
+      const notes = [...new Set(result.matches.map(option => option.note).filter(note =>
+        note && !/^Phonetic syllabogram\\s*\\/[^/]+\\/\\.?$/i.test(note.trim())
+      ))];
       const lowerPriority = result.alternatives.length
         ? '<p class="name-detail-note">Other documented options with lower verification priority: ' +
           renderOptionSigns(result.alternatives) + '.</p>'
@@ -328,8 +330,10 @@
         '</p>' +
         (notes.length ? '<p class="name-detail-note">' +
           notes.map(escapeHtml).join(" ") + '</p>' : "") +
-        '<p class="name-detail-note">Documented sign options at this status: ' +
-        preferredSigns + '.</p>' + lowerPriority +
+        (result.matches.length > 1
+          ? '<p class="name-detail-note">Other equally ranked signs: ' +
+            renderOptionSigns(result.matches.slice(1)) + '.</p>'
+          : '') + lowerPriority +
         '<a class="text-link" href="' + escapeHtml(base + "/transliterator/") +
         '">Compare documented readings in the Transliteration Converter →</a></div></li>';
     }).join("");
@@ -413,12 +417,6 @@
             escapeHtml(change.label + " (" + change.from + " → " + change.to + ")")
           ).join(" · ")
         : 'None') + '</p>' +
-      (results.some(result => result.supportVowel)
-        ? '<p class="name-match-context"><strong>Supporting vowels added:</strong> ' +
-          results.filter(result => result.supportVowel).map(result =>
-            escapeHtml(result.sequence.toUpperCase() + " → " + result.displaySequence.toUpperCase())
-          ).join(" · ") + '</p>'
-        : '') +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + composition.adapted.length +
       ' adapted letters</strong> received a syllabic sign match.</p>' +
       '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. Where needed, the method may add a supporting vowel (shown separately) to a consonant so it can match a documented syllabic reading. Unmatched fragments remain visible and receive no sign. Added vowels are modern composition choices, not sounds established by the name or ancient spellings. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
