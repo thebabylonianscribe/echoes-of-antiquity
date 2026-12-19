@@ -383,7 +383,11 @@
 
     const visualSequence = results.map(result => result.matches
       ? '<span class="name-result-token" lang="sux">' +
-        result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ") + '</span>'
+        result.matches.map((option, index) =>
+          (index ? '<span class="name-option-variant" style="color: #8c573c !important;">' :
+            '<span style="color: var(--ink);">') +
+          escapeHtml(option.sign.unicode) + '</span>'
+        ).join(' <span class="name-variant-separator">/</span> ') + '</span>'
       : '<span class="name-result-unmatched" title="No sign assigned">' +
         escapeHtml(result.sequence.toUpperCase()) + '</span>'
     ).join(" ");
