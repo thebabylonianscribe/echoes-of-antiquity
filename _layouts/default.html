@@ -26,7 +26,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=clay-tablets-navigation-20261219-1">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=discover-structure-20261219-2">
 
   {% if page.transliterator %}
   <link rel="stylesheet" href="{{ '/assets/css/transliterator.css' | relative_url }}">
@@ -76,7 +76,7 @@
       <a href="{{ '/' | relative_url }}">Home</a>
       <span aria-hidden="true">/</span>
       {% if page.url contains "/discover/" and page.url != "/discover/" %}
-        <a href="{{ '/discover/' | relative_url }}">Explore</a><span aria-hidden="true">/</span>
+        <a href="{{ '/discover/' | relative_url }}">Articles &amp; Topics</a><span aria-hidden="true">/</span>
       {% elsif page.url contains "/experience/" and page.url != "/experience/" %}
         <a href="{{ '/experience/' | relative_url }}">Experiences</a><span aria-hidden="true">/</span>
       {% elsif page.url contains "/learn/" and page.url != "/learn/" %}
