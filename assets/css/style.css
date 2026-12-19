@@ -3179,3 +3179,9 @@ button, input, select, textarea { max-width: 100%; }
   .name-result-signs { font-size: 26px !important; }
   .name-output { padding: 16px 10px; }
 }
+
+
+/* NAME TOOL — DISTINGUISH EQUALLY RANKED SIGN VARIANTS */
+.name-tool .name-option-variant {
+  color: var(--terra, #8c573c);
+}
