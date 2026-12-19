@@ -87,6 +87,41 @@
     </nav>
     {% endunless %}
     {{ content }}
+
+    {% if page.url contains "/learn/" and page.url != "/learn/" %}
+      {% assign lesson_urls = "/learn/what-was-ancient-mesopotamia/,/learn/geography-of-mesopotamia/,/learn/the-rise-of-the-first-cities/,/learn/sumerian-civilization/,/learn/cuneiform-the-first-writing-systems/,/learn/the-legacy-of-mesopotamia/" | split: "," %}
+      {% assign lesson_titles = "What Was Ancient Mesopotamia?,Geography of Mesopotamia,The Rise of the First Cities,Sumerian Civilization,Cuneiform: The First Writing Systems,The Legacy of Mesopotamia" | split: "," %}
+      {% for lesson_url in lesson_urls %}
+        {% if page.url == lesson_url %}
+          {% assign lesson_index = forloop.index0 %}
+        {% endif %}
+      {% endfor %}
+      <nav class="learning-lesson-nav" aria-label="Course navigation">
+        <a href="{{ '/learn/' | relative_url }}">← All lessons</a>
+        <div>
+          {% if lesson_index > 0 %}
+            {% assign previous_index = lesson_index | minus: 1 %}
+            <a href="{{ lesson_urls[previous_index] | relative_url }}"><span>PREVIOUS LESSON</span>{{ lesson_titles[previous_index] }}</a>
+          {% endif %}
+          {% assign next_index = lesson_index | plus: 1 %}
+          {% if next_index < 6 %}
+            <a href="{{ lesson_urls[next_index] | relative_url }}"><span>NEXT LESSON</span>{{ lesson_titles[next_index] }} →</a>
+          {% else %}
+            <a href="{{ '/learn/completion/' | relative_url }}"><span>COURSE FINISH</span>Review your learning →</a>
+          {% endif %}
+        </div>
+      </nav>
+    {% elsif page.url contains "/experience/" and page.url != "/experience/" %}
+      <nav class="resource-return-nav" aria-label="Experience navigation">
+        <a href="{{ '/experience/' | relative_url }}">← Back to all interactive experiences</a>
+        <a href="{{ '/discover/' | relative_url }}">Explore related articles →</a>
+      </nav>
+    {% elsif page.url == "/transliterator/" %}
+      <nav class="resource-return-nav" aria-label="Tool navigation">
+        <a href="{{ '/discover/' | relative_url }}">← Explore articles about writing</a>
+        <a href="{{ '/experience/' | relative_url }}">Try interactive experiences →</a>
+      </nav>
+    {% endif %}
   </main>
 
   <footer class="site-footer">
