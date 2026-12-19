@@ -3164,3 +3164,18 @@ button, input, select, textarea { max-width: 100%; }
     font-size: 25px;
   }
 }
+
+
+/* NAME TOOL — COMPACT SIGN DISPLAY */
+.name-result-signs {
+  font-size: 30px !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0 !important;
+}
+.name-result-token { margin: 0; padding: 0; }
+.name-output { padding: 18px 14px; }
+@media (max-width: 600px) {
+  .name-result-signs { font-size: 26px !important; }
+  .name-output { padding: 16px 10px; }
+}
