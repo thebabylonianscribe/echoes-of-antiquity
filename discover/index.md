@@ -14,14 +14,49 @@ permalink: /discover/
   </p>
 </section>
 
-<section class="explore-start" aria-labelledby="explore-start-title">
-  <p class="eyebrow">CHOOSE YOUR STARTING POINT</p>
-  <h2 id="explore-start-title">What would you like to understand?</h2>
-  <div class="explore-start-grid">
-    <a href="#civilizations"><strong>The big picture</strong><span>Places, people and the rise of cities</span></a>
-    <a href="#writing"><strong>How writing works</strong><span>Clay tablets, signs and cuneiform</span></a>
-    <a href="#stories"><strong>Gods and stories</strong><span>Myths, literature and ancient beliefs</span></a>
-    <a href="#daily-life"><strong>Everyday life</strong><span>Homes, work, food and recreation</span></a>
+<section class="home-tablets discover-start" aria-labelledby="explore-start-title">
+  <div class="section-heading">
+    <p class="eyebrow">EXPLORE BY SUBJECT</p>
+    <h2 id="explore-start-title">Choose a subject to begin</h2>
+    <p>Follow a topic through concise introductions, historical articles and interactive activities.</p>
+  </div>
+  <div class="home-tablet-grid">
+    <a class="home-clay-tablet" href="#civilizations">
+      <span class="tablet-sign" aria-hidden="true">𒆠</span>
+      <span class="tablet-label">01 / PLACES & PEOPLE</span>
+      <strong>Mesopotamia & Civilizations</strong>
+      <span class="tablet-link">Explore this subject →</span>
+    </a>
+    <a class="home-clay-tablet" href="#writing">
+      <span class="tablet-sign" aria-hidden="true">𒁹</span>
+      <span class="tablet-label">02 / WRITING & KNOWLEDGE</span>
+      <strong>Cuneiform & Writing</strong>
+      <span class="tablet-link">Explore this subject →</span>
+    </a>
+    <a class="home-clay-tablet" href="#stories">
+      <span class="tablet-sign" aria-hidden="true">𒀭</span>
+      <span class="tablet-label">03 / MYTHS & LITERATURE</span>
+      <strong>Gods & Mythology</strong>
+      <span class="tablet-link">Explore this subject →</span>
+    </a>
+    <a class="home-clay-tablet" href="#daily-life">
+      <span class="tablet-sign" aria-hidden="true">𒂍</span>
+      <span class="tablet-label">04 / DAILY LIFE & GAMES</span>
+      <strong>Life in Ancient Sumer</strong>
+      <span class="tablet-link">Explore this subject →</span>
+    </a>
+    <a class="home-clay-tablet" href="#economy">
+      <span class="tablet-sign" aria-hidden="true">𒊬</span>
+      <span class="tablet-label">05 / ECONOMY & CONNECTIONS</span>
+      <strong>Trade & Exchange</strong>
+      <span class="tablet-link">Explore this subject →</span>
+    </a>
+    <a class="home-clay-tablet" href="#law">
+      <span class="tablet-sign" aria-hidden="true">𒉈</span>
+      <span class="tablet-label">06 / LAW & SOCIETY</span>
+      <strong>Rules & Society</strong>
+      <span class="tablet-link">Explore this subject →</span>
+    </a>
   </div>
 </section>
 
