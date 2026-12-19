@@ -289,10 +289,12 @@
   function renderOptionSigns(options, highlightVariants = false) {
     return options.map((option, index) =>
       '<span lang="sux"' +
-      (highlightVariants && index > 0 ? ' class="name-option-variant"' : '') +
+      (highlightVariants && index > 0
+        ? ' class="name-option-variant" style="color: #8c573c !important;"'
+        : '') +
       '>' + escapeHtml(option.sign.unicode) + '</span> (' +
       escapeHtml(option.status) + ')'
-    ).join(" · ");
+    ).join(highlightVariants ? " / " : " · ");
   }
 
   function renderDetails(results, heading, creative = false) {
