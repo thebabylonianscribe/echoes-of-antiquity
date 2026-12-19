@@ -325,17 +325,25 @@
       return;
     }
 
-    output.innerHTML = '<div class="name-result-signs" lang="sux">' +
-      matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
+    const visualSequence = results.map(result => result.matches
+      ? '<span class="name-result-token" lang="sux">' +
+        result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ") + '</span>'
+      : '<span class="name-result-unmatched" title="No sign assigned">' +
+        escapeHtml(result.sequence.toUpperCase()) + '</span>'
+    ).join("　");
+
+    output.innerHTML = '<div class="name-result-signs">' + visualSequence + '</div>' +
       '<p class="name-result-reading">' +
-      matched.map(result => escapeHtml((result.displaySequence || result.sequence).toUpperCase())).join(" · ") + '</p>' +
+      results.map(result => escapeHtml(
+        (result.matches ? (result.displaySequence || result.sequence) : result.sequence).toUpperCase()
+      )).join(" · ") + '</p>' +
       '<p class="name-match-context"><strong>Name entered:</strong> ' +
       escapeHtml(name.toUpperCase()) + '</p>' +
       '<p class="name-match-context"><strong>Simplified spelling used:</strong> ' +
       escapeHtml(composition.adapted.toUpperCase()) + '</p>' +
       '<p class="name-coverage"><strong>' + matchedLetters + ' of ' + composition.adapted.length +
       ' adapted letters</strong> received a syllabic sign match.</p>' +
-      '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
+      '<p class="name-result-caution">Creative spelling-based composition. Simplified, primarily English-oriented spelling rules were applied before matching syllable-shaped sequences to documented Sumerian readings. Unmatched fragments remain visible and receive no sign. This does not establish your name’s actual pronunciation, translate it into Sumerian, or reproduce an attested ancient spelling.</p>';
     renderDetails(results, "Documented Sumerian syllabic readings used in this creative composition", true);
   }
 
