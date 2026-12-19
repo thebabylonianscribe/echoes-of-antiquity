@@ -382,12 +382,18 @@
     }
 
     const visualSequence = results.map(result => result.matches
-      ? '<span class="name-result-token" lang="sux">' +
-        result.matches.map((option, index) =>
-          (index ? '<span class="name-option-variant" style="color: #8c573c !important;">' :
-            '<span style="color: var(--ink);">') +
-          escapeHtml(option.sign.unicode) + '</span>'
-        ).join(' <span class="name-variant-separator">/</span> ') + '</span>'
+      ? '<span class="name-result-token' +
+        (result.matches.length > 1 ? ' name-has-variants' : '') + '" lang="sux">' +
+        '<span class="name-result-primary">' +
+        escapeHtml(result.matches[0].sign.unicode) + '</span>' +
+        (result.matches.length > 1
+          ? '<span class="name-result-variants" aria-label="Alternative signs with the same reading">' +
+            result.matches.slice(1).map(option =>
+              '<span class="name-option-variant">' +
+              escapeHtml(option.sign.unicode) + '</span>'
+            ).join('') + '</span>'
+          : '') +
+        '</span>'
       : '<span class="name-result-unmatched" title="No sign assigned">' +
         escapeHtml(result.sequence.toUpperCase()) + '</span>'
     ).join(" ");
