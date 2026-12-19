@@ -3265,3 +3265,83 @@ button, input, select, textarea { max-width: 100%; }
   .home-clay-tablet .tablet-sign { font-size:30px; margin-bottom:9px; }
   .home-clay-tablet strong { font-size:21px; }
 }
+
+
+/* DISCOVER PAGE — CLEAR CONTENT HIERARCHY */
+.discover-start {
+  margin-top: 28px;
+}
+.discover-start .section-heading {
+  text-align: left;
+  margin-left: 0;
+  margin-right: 0;
+}
+.discover-start .section-heading h2 {
+  margin-top: 8px;
+}
+.discover-section {
+  scroll-margin-top: 28px;
+  padding-top: 12px;
+}
+.discover-section .section-heading {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.discover-section .section-heading .eyebrow {
+  color: var(--terra);
+}
+.discover-card {
+  min-width: 0;
+}
+.discover-card .card-index {
+  display: inline-block;
+  color: var(--terra);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+.discover-card p {
+  line-height: 1.75;
+}
+.discover-card .text-link {
+  display: inline-block;
+  margin-right: 18px;
+}
+.discover-activities,
+.discover-tools {
+  margin-top: 82px;
+  padding: 34px 34px 8px;
+  border: 1px solid var(--line);
+  background: rgba(238, 233, 222, .62);
+}
+.discover-activities .section-heading,
+.discover-tools .section-heading {
+  max-width: 720px;
+}
+.discover-activities .discover-grid,
+.discover-tools .discover-grid {
+  border-top-color: rgba(140, 87, 60, .25);
+}
+.discover-activities .discover-card,
+.discover-tools .discover-card {
+  padding-top: 26px;
+  padding-bottom: 28px;
+}
+.discover-activities .discover-card h3,
+.discover-tools .discover-card h3 {
+  margin-top: 12px;
+}
+.discover-tools {
+  background: rgba(217, 211, 199, .24);
+}
+@media (max-width: 760px) {
+  .discover-activities,
+  .discover-tools {
+    margin-top: 58px;
+    padding: 23px 18px 4px;
+  }
+  .discover-activities .discover-grid,
+  .discover-tools .discover-grid {
+    margin-bottom: 42px;
+  }
+}
