@@ -394,7 +394,7 @@
             ).join('') + '</span>'
           : '') +
         '</span>'
-      : '<span class="name-result-unmatched" title="No sign assigned">' +
+      : '<span class="name-result-token name-result-unmatched" title="No sign assigned">' +
         escapeHtml(result.sequence.toUpperCase()) + '</span>'
     ).join(" ");
 
