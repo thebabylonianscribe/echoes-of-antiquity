@@ -304,7 +304,7 @@
           renderOptionSigns(result.alternatives) + '.</p>'
         : "";
       return '<li class="name-detail-item"><span class="name-detail-sign" lang="sux">' +
-        result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ") +
+        escapeHtml(result.matches[0].sign.unicode) +
         '</span><div class="name-detail-content"><strong>' +
         escapeHtml(result.sequence.toUpperCase()) +
         (result.displaySequence && result.displaySequence !== result.sequence
@@ -354,7 +354,7 @@
     }
 
     output.innerHTML = '<div class="name-result-signs" lang="sux">' +
-      matched.map(result => result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ")).join("　") + '</div>' +
+      matched.map(result => escapeHtml(result.matches[0].sign.unicode)).join(" ") + '</div>' +
       '<p class="name-result-reading">' +
       matched.map(result => escapeHtml(result.sequence.toUpperCase())).join(" · ") + '</p>' +
       '<p class="name-match-context"><strong>Name entered:</strong> ' +
@@ -382,7 +382,7 @@
         result.matches.map(option => escapeHtml(option.sign.unicode)).join(" / ") + '</span>'
       : '<span class="name-result-unmatched" title="No sign assigned">' +
         escapeHtml(result.sequence.toUpperCase()) + '</span>'
-    ).join("　");
+    ).join(" ");
 
     output.innerHTML = '<div class="name-result-signs">' + visualSequence + '</div>' +
       '<p class="name-result-reading">' +
