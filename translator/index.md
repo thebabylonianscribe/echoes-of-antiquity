@@ -11,7 +11,7 @@ permalink: /translator/
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="refresh" content="0; url={{ '/transliterator/' | relative_url }}">
   <link rel="canonical" href="{{ '/transliterator/' | absolute_url }}">
-  <title>Cuneiform tool moved · Echoes of Babylon</title>
+  <title>Cuneiform tool moved · Echoes of Antiquity</title>
   <script>
     window.location.replace({{ '/transliterator/' | relative_url | jsonify }});
   </script>
