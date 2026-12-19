@@ -167,7 +167,8 @@
   function adaptCreativeSpelling(name) {
     let value = name.toLowerCase();
     value = value
-      .replace(/tch|sch|sh|ch/g, "š")
+      // Keep unfamiliar consonant spellings visible rather than converting
+      // them into Sumerological characters or unrelated Latin letters.
       .replace(/ph/g, "p")
       .replace(/th/g, "t")
       .replace(/gh/g, "")
@@ -183,15 +184,9 @@
       .replace(/ai|ay|au|aw/g, "a")
       .replace(/ow$/g, "u")
       .replace(/ey$/g, "i")
-      .replace(/y/g, "i")
-      .replace(/o/g, "u")
-      .replace(/f/g, "p")
-      .replace(/v/g, "b")
-      .replace(/j/g, "y")
       .replace(/([aeiu])h(?![aeiu])/g, "$1")
-      .replace(/h/g, "ḫ")
       .replace(/w(?![aeiu])/g, "")
-      .replace(/(.)\1+/gu, "$1");
+      .replace(/(.)\\1+/gu, "$1");
     return value;
   }
 
