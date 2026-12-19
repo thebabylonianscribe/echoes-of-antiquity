@@ -3187,27 +3187,40 @@ button, input, select, textarea { max-width: 100%; }
 }
 
 
-/* NAME TOOL — STACK EQUALLY RANKED SIGN VARIANTS */
-.name-tool .name-result-token.name-has-variants {
+/* NAME TOOL — INLINE PRIMARY SIGNS WITH COMPACT ALTERNATIVES */
+.name-tool .name-result-signs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.18em;
+  row-gap: 0.12em;
+}
+.name-tool .name-result-token {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   vertical-align: middle;
   line-height: 1;
   white-space: nowrap;
 }
-.name-tool .name-result-primary,
-.name-tool .name-result-variants,
-.name-tool .name-option-variant {
+.name-tool .name-result-primary {
   display: block;
-  line-height: 1.05;
+  line-height: 1.1;
 }
 .name-tool .name-result-variants {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
+  justify-content: center;
+  gap: 0.12em;
+  margin-top: 1px;
+  font-size: 0.48em;
+  line-height: 1;
 }
 .name-tool .name-result-variants .name-option-variant {
+  display: inline-block;
   color: var(--terra, #8c573c);
+  line-height: 1;
 }
