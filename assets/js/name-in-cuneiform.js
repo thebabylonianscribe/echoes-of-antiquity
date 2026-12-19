@@ -186,7 +186,7 @@
       .replace(/ey$/g, "i")
       .replace(/([aeiu])h(?![aeiu])/g, "$1")
       .replace(/w(?![aeiu])/g, "")
-      .replace(/(.)\\1+/gu, "$1");
+      .replace(/(.)\1+/gu, "$1");
     return value;
   }
 
