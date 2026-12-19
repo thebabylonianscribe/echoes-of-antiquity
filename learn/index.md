@@ -9,18 +9,21 @@ permalink: /learn/
   <p class="eyebrow">LEARNING PATHS</p>
   <h1>Understand the past.<br><em>One step at a time.</em></h1>
   <p class="hero-copy">
-    Follow guided learning paths, build your historical knowledge
-    and discover how the earliest civilizations shaped human history.
+    Follow a guided, beginner-friendly course through the foundations
+    of ancient Mesopotamian history, society and writing.
   </p>
+  <div class="learning-hero-meta"><span>6 LESSONS</span><span>BEGINNER LEVEL</span><span>SELF-PACED</span></div>
+  <a class="learning-start-link" href="#lesson-list">Begin with lesson 01 ↓</a>
 </section>
 
 <section class="learning-intro">
   <p class="eyebrow">YOUR LEARNING JOURNEY</p>
-  <h2>Start with the foundations.</h2>
+  <h2>A guided route through the ancient world.</h2>
   <p>
-    No previous knowledge is required. Begin with the geography and
-    history of Mesopotamia, then explore its cities, people, writing
-    systems and cultural legacy.
+    No previous knowledge is required. The six lessons are arranged
+    in a suggested order: first the region and its geography, then
+    the rise of cities and Sumerian civilization, the development
+    of writing, and finally Mesopotamia's wider legacy.
   </p>
 </section>
 
@@ -62,13 +65,18 @@ permalink: /learn/
 
     <div class="learning-progress-footer">
       <p id="progress-message">
-        Your progress will appear here as you explore the lessons.
+        Your progress will appear here as you explore the lessons. It is saved in this browser.
       </p>
       <button type="button" class="progress-reset" id="progress-reset">
         Reset progress
       </button>
     </div>
   </section>
+
+  <div class="learning-sequence-label" id="lesson-list">
+    <span class="eyebrow">THE SIX-LESSON COURSE</span>
+    <span>Follow in order, or explore at your own pace.</span>
+  </div>
 
   <div class="lesson-list">
 
@@ -173,8 +181,9 @@ permalink: /learn/
   <p class="eyebrow">LEARN THROUGH EXPLORATION</p>
   <h2>Go beyond the lessons.</h2>
   <p>
-    Historical knowledge becomes more meaningful when you explore
-    the objects, stories and written records left by ancient people.
+    The course provides a guided foundation. Articles offer deeper
+    historical context, while interactive tools let you examine
+    cuneiform and engage with ancient objects and ideas.
   </p>
   <div class="learning-links">
     <a href="{{ '/discover/' | relative_url }}">Discover historical stories →</a>
