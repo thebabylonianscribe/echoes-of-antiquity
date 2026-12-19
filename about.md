@@ -1,14 +1,14 @@
 ---
 layout: default
-title: About Echoes of Babylon
-description: Learn about Echoes of Babylon, an independent educational project exploring ancient Mesopotamia and the wider ancient world.
+title: About Echoes of Antiquity
+description: Learn about Echoes of Antiquity, an independent educational project exploring ancient Mesopotamia and the wider ancient world.
 permalink: /about/
 ---
 
 <section class="page-heading">
   <p class="eyebrow">ABOUT THE PROJECT</p>
   <h1>Curiosity, with context.</h1>
-  <p class="hero-copy">Echoes of Babylon is an independent educational project exploring the people, writing, stories and material cultures of the ancient world.</p>
+  <p class="hero-copy">Echoes of Antiquity is an independent educational project exploring the people, writing, stories and material cultures of the ancient world.</p>
 </section>
 
 <div class="prose">
@@ -28,5 +28,5 @@ permalink: /about/
   <p>The converter currently offers a Sumerian sign lookup based on the site's documented sign dataset. It matches transliterated input to possible cuneiform signs; it does not parse grammar or translate complete sentences. Akkadian support is not yet available.</p>
 
   <h2>An independent educational resource</h2>
-  <p>Echoes of Babylon is designed as an accessible starting point for curious readers, students and educators. It is not a substitute for specialist editions, dictionaries or academic research. Where readings or interpretations are uncertain, that uncertainty should remain visible.</p>
+  <p>Echoes of Antiquity is designed as an accessible starting point for curious readers, students and educators. It is not a substitute for specialist editions, dictionaries or academic research. Where readings or interpretations are uncertain, that uncertainty should remain visible.</p>
 </div>
