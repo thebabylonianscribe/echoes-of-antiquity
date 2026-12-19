@@ -3,7 +3,7 @@ layout: default
 title: Cuneiform Transliteration Converter
 permalink: /transliterator/
 transliterator: true
-description: Convert documented Sumerian transliterations into cuneiform signs using the Echoes of Babylon sign dataset.
+description: Convert documented Sumerian transliterations into cuneiform signs using the Echoes of Antiquity sign dataset.
 ---
 
 <section class="page-heading translit-heading">
@@ -11,7 +11,7 @@ description: Convert documented Sumerian transliterations into cuneiform signs u
   <h1>Cuneiform Transliteration Converter</h1>
   <p>
     Enter a Sumerian transliteration to find the cuneiform signs associated
-    with each documented reading in the Echoes of Babylon dataset.
+    with each documented reading in the Echoes of Antiquity dataset.
   </p>
 </section>
 
