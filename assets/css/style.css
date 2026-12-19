@@ -3378,3 +3378,59 @@ button, input, select, textarea { max-width: 100%; }
     margin: 12px 0 0;
   }
 }
+
+
+/* LEARNING PATHS — COURSE ORIENTATION */
+.learning-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 22px;
+  margin: 24px 0 13px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+.learning-hero-meta span + span {
+  padding-left: 22px;
+  border-left: 1px solid var(--line);
+}
+.learning-start-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--terra);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 5px;
+}
+.learning-start-link:hover {
+  border-color: var(--terra);
+}
+.learning-intro {
+  padding-left: 22px;
+  border-left: 2px solid var(--terra);
+}
+.learning-sequence-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.learning-sequence-label > span:last-child {
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  .learning-hero-meta { gap: 8px 13px; }
+  .learning-hero-meta span + span { padding-left: 13px; }
+  .learning-intro { padding-left: 16px; }
+  .learning-sequence-label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
