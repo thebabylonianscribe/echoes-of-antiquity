@@ -1,7 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/sumerian-king-list.webp
-title: "The Sumerian King List: History, Myth and the Origins of Kingship"
+title: "The Sumerian King List: History and Myth"
 description: "Discover what the Sumerian King List records, why its earliest rulers have impossibly long reigns, and how historians use this ancient text with caution."
 date: 2026-12-16
 categories:
