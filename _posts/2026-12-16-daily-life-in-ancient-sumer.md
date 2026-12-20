@@ -1,7 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/daily-life-sumer.webp
-title: "Daily Life in Ancient Sumer: Homes, Food, Work and Education"
+title: "Daily Life in Ancient Sumer: Homes, Food and Work"
 description: "Discover what daily life in ancient Sumer may have looked like, from family households and food to work, trade, social status and scribal education."
 date: 2026-12-16
 permalink: /discover/daily-life-in-ancient-sumer/
