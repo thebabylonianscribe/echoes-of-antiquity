@@ -1,7 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/cuneiform-writing.webp
-title: "How Does Cuneiform Writing Work? A Beginner’s Guide"
+title: "How Does Cuneiform Writing Work?"
 description: "Learn how cuneiform signs could represent words and sounds, why one sign could have several readings, and how scribes used context to make meaning clear."
 date: 2026-12-16
 categories:
