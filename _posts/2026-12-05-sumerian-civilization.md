@@ -1,7 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/sumerian-civilization.webp
-title: "Sumerian Civilization: History, Cities, Culture and Achievements"
+title: "Sumerian Civilization: History, Cities and Culture"
 description: "Discover the Sumerian civilization, from its first cities and rulers to cuneiform writing, religion, agriculture and lasting achievements."
 date: 2026-12-05
 categories:
