@@ -159,6 +159,7 @@
       <a href="{{ '/experience/' | relative_url }}">Interactive experiences</a>
       <a href="{{ '/learn/' | relative_url }}">Guided learning</a>
       <a href="{{ '/about/' | relative_url }}">About the project</a>
+      <button class="cookie-settings-link" type="button" id="cookie-settings-open">Cookie settings</button>
     </nav>
   </footer>
 
@@ -295,6 +296,58 @@
     window.addEventListener("resize", function () {
       if (window.innerWidth > 1000) closeMenu();
     });
+  })();
+  </script>
+
+
+  <section class="cookie-notice" id="cookie-notice" role="region" aria-label="Cookie preferences" aria-live="polite" hidden>
+    <div class="cookie-notice-copy">
+      <p class="cookie-notice-title">Your privacy matters</p>
+      <p>Echoes of Babylon uses essential browser storage to remember your learning progress and this choice. We do not currently use advertising or analytics cookies. You can allow optional cookies or keep storage limited to what the site needs.</p>
+    </div>
+    <div class="cookie-notice-actions">
+      <button type="button" class="cookie-button cookie-button-secondary" id="cookie-essential">Essential only</button>
+      <button type="button" class="cookie-button cookie-button-primary" id="cookie-optional">Allow optional</button>
+    </div>
+  </section>
+
+  <script>
+  (function () {
+    const key = "echoesCookieChoice";
+    const notice = document.getElementById("cookie-notice");
+    const essentialButton = document.getElementById("cookie-essential");
+    const optionalButton = document.getElementById("cookie-optional");
+    const settingsButton = document.getElementById("cookie-settings-open");
+    if (!notice || !essentialButton || !optionalButton) return;
+
+    function readChoice() {
+      try { return localStorage.getItem(key); }
+      catch (error) { return null; }
+    }
+
+    function showNotice() {
+      notice.hidden = false;
+    }
+
+    function saveChoice(choice) {
+      try { localStorage.setItem(key, choice); }
+      catch (error) { /* The notice can still be dismissed for this visit. */ }
+      notice.hidden = true;
+    }
+
+    if (!readChoice()) showNotice();
+
+    essentialButton.addEventListener("click", function () {
+      saveChoice("essential");
+    });
+
+    optionalButton.addEventListener("click", function () {
+      saveChoice("optional");
+    });
+
+    if (settingsButton) {
+      settingsButton.addEventListener("click", showNotice);
+    }
   })();
   </script>
 
