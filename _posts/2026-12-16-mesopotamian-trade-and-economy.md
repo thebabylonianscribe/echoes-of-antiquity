@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/mesopotamian-trade.webp
+image_alt: "Illustration of two people transporting baskets, textiles and pottery in a long reed boat along a river lined with palm trees."
 title: "Trade in Ancient Mesopotamia: Resources and Exchange"
 description: "Discover how ancient Mesopotamian cities exchanged grain, textiles, metals and other goods, and why trade connected local economies to distant regions."
 date: 2026-12-16
