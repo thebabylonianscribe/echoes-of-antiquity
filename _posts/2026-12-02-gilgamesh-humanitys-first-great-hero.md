@@ -12,6 +12,9 @@ author: Echoes of Antiquity
 permalink: /discover/gilgamesh-humanitys-first-great-hero/
 ---
 
+
+<p class="article-related-inline">The Sumerian King List also preserves a tradition connecting Gilgamesh with the city of Uruk. Read <a href="{{ '/discover/sumerian-king-list/' | relative_url }}">the Sumerian King List</a> to see how ancient Mesopotamians remembered their rulers.</p>
+
 ## A hero from the dawn of literature
 
 More than four thousand years ago, people in Mesopotamia told stories about a powerful king named Gilgamesh.
