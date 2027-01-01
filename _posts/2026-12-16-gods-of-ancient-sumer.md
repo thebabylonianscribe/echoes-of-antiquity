@@ -30,6 +30,9 @@ permalink: /discover/gods-of-ancient-sumer/
     over many centuries.
   </p>
 
+
+<p class="article-related-inline">One important centre associated with Enki was Eridu. Explore its archaeology and religious traditions in <a href="{{ '/discover/eridu-city-of-enki/' | relative_url }}">Eridu: The Ancient City of Enki</a>.</p>
+
   <h2>A world populated by many gods</h2>
 
   <p>
