@@ -32,6 +32,9 @@ permalink: /discover/sumerian-king-list/
     not only what it says, but also why it was arranged that way.
   </p>
 
+
+<p class="article-related-inline">The list's tradition of kingship also appears in literary memory of individual rulers. Explore <a href="{{ '/discover/gilgamesh-humanitys-first-great-hero/' | relative_url }}">the Epic of Gilgamesh</a> and its legendary king of Uruk.</p>
+
   <h2>What is the Sumerian King List?</h2>
 
   <p>
