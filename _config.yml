@@ -14,3 +14,10 @@ exclude:
   - docs
   - node_modules
   - vendor
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      author: Echoes of Babylon
