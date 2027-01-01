@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/royal-game-of-ur.webp
+image_alt: "Illustration of the Royal Game of Ur board, with decorated square playing spaces, round counters and tetrahedral dice."
 title: "The Royal Game of Ur: History and Rules"
 description: "Discover the Royal Game of Ur, an ancient board game that reveals how people in Mesopotamia spent their free time."
 date: 2026-12-02
