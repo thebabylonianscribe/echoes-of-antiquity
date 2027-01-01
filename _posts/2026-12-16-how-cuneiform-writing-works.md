@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/cuneiform-writing.webp
+image_alt: "Close-up illustration of a hand pressing a reed stylus into a clay tablet to make wedge-shaped cuneiform signs."
 title: "How Does Cuneiform Writing Work?"
 description: "Learn how cuneiform signs could represent words and sounds, why one sign could have several readings, and how scribes used context to make meaning clear."
 date: 2026-12-16
