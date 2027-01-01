@@ -2,10 +2,26 @@
 layout: default
 ---
 
+{% assign article_subject_path = '/discover/#society' %}
+{% assign article_subject_label = 'Life, Society & Power' %}
+{% case page.slug %}
+  {% when 'ancient-mesopotamia' or 'sumerian-civilization' or 'eridu-city-of-enki' %}
+    {% assign article_subject_path = '/discover/#civilizations' %}
+    {% assign article_subject_label = 'Mesopotamia & Early Civilizations' %}
+  {% when 'before-books-clay-tablets' or 'how-cuneiform-writing-works' %}
+    {% assign article_subject_path = '/discover/#writing' %}
+    {% assign article_subject_label = 'Writing & Knowledge' %}
+  {% when 'gods-of-ancient-sumer' or 'gilgamesh-humanitys-first-great-hero' %}
+    {% assign article_subject_path = '/discover/#stories' %}
+    {% assign article_subject_label = 'Gods, Myths & Literature' %}
+{% endcase %}
+
 <nav class="article-breadcrumbs" aria-label="Breadcrumb">
   <a href="{{ '/' | relative_url }}">Home</a>
   <span aria-hidden="true">/</span>
   <a href="{{ '/discover/' | relative_url }}">Articles &amp; Topics</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ article_subject_path | relative_url }}">{{ article_subject_label }}</a>
   <span aria-hidden="true">/</span>
   <span aria-current="page">{{ page.title }}</span>
 </nav>
@@ -49,7 +65,8 @@ layout: default
     <p>Continue exploring related subjects or follow a guided introduction.</p>
     {% endif %}
     <nav class="article-footer-links" aria-label="More ways to explore">
-      <a href="{{ '/discover/' | relative_url }}">All subjects</a>
+      <a href="{{ article_subject_path | relative_url }}">Browse {{ article_subject_label }}</a>
+      <a href="{{ '/discover/' | relative_url }}">All articles</a>
       <a href="{{ '/learn/' | relative_url }}">Guided learning</a>
       <a href="{{ '/experience/' | relative_url }}">Interactive experiences</a>
     </nav>
