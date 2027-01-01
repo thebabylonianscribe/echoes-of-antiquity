@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/sumerian-gods.webp
+image_alt: "Symbolic illustration of Mesopotamian religious imagery, with a crescent moon, an eight-pointed star, a sun disk, temple buildings and a horned emblem on a pedestal."
 title: "Gods of Ancient Sumer: An, Enlil, Enki and Inanna"
 description: "Meet some of the best-known deities of ancient Sumer, including An, Enlil, Enki, Ninhursag and Inanna, and discover the myths and temples that shaped their roles."
 date: 2026-12-16
