@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/before-books-clay-tablets.webp
+image_alt: "An illustrated clay tablet covered with rows of cuneiform signs, beside a pointed reed stylus."
 title: Before Books, There Were Clay Tablets
 description: Discover how writing emerged in ancient Mesopotamia and how clay tablets transformed the way people recorded information.
 date: 2026-12-01
