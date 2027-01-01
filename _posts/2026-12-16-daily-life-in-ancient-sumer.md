@@ -22,6 +22,9 @@ Sumer developed in southern Mesopotamia, where communities grew into some of the
 
 What follows is therefore a guide to patterns that can be reconstructed from texts and archaeology—not a single, universal picture of every Sumerian household.
 
+
+<p class="article-related-inline">Daily routines were also shaped by the movement of goods and resources between communities. Explore <a href="{{ '/discover/mesopotamian-trade-and-economy/' | relative_url }}">trade in ancient Mesopotamia</a> for the wider economic picture.</p>
+
 ## A society of different roles and statuses
 
 Sumerian city-states were socially complex. People lived and worked within households, extended families, temples, palaces, workshops and agricultural estates. Their opportunities and obligations depended on wealth, occupation, family connections, gender and legal status.
