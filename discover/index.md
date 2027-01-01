@@ -188,7 +188,7 @@ permalink: /discover/
     {% assign king_list = site.posts | where: "url", "/discover/sumerian-king-list/" | first %}
     {% assign trade = site.posts | where: "url", "/discover/mesopotamian-trade-and-economy/" | first %}
     {% assign hammurabi = site.posts | where: "url", "/discover/hammurabis-laws-explained/" | first %}
-    {% assign ur_history = site.posts | where: "url", "/discover/royal-game-of-ur/" | first %}
+    {% assign ur_history = site.posts | where: "url", "/discover/the-royal-game-of-ur/" | first %}
     {% if daily_life %}
     <article class="discover-card">
       <span class="card-index">EVERYDAY LIFE</span>
