@@ -5,13 +5,13 @@ layout: default
 {% assign article_subject_path = '/discover/#society' %}
 {% assign article_subject_label = 'Life, Society & Power' %}
 {% case page.slug %}
-  {% when 'ancient-mesopotamia' or 'sumerian-civilization' or 'eridu-city-of-enki' %}
+  {% when 'ancient-mesopotamia', 'sumerian-civilization', 'eridu-city-of-enki' %}
     {% assign article_subject_path = '/discover/#civilizations' %}
     {% assign article_subject_label = 'Mesopotamia & Early Civilizations' %}
-  {% when 'before-books-clay-tablets' or 'how-cuneiform-writing-works' %}
+  {% when 'before-books-clay-tablets', 'how-cuneiform-writing-works' %}
     {% assign article_subject_path = '/discover/#writing' %}
     {% assign article_subject_label = 'Writing & Knowledge' %}
-  {% when 'gods-of-ancient-sumer' or 'gilgamesh-humanitys-first-great-hero' %}
+  {% when 'gods-of-ancient-sumer', 'gilgamesh-humanitys-first-great-hero' %}
     {% assign article_subject_path = '/discover/#stories' %}
     {% assign article_subject_label = 'Gods, Myths & Literature' %}
 {% endcase %}
