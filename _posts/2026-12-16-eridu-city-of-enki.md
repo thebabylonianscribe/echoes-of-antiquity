@@ -24,6 +24,9 @@ permalink: /discover/eridu-city-of-enki/
     relationships with the landscape around it.
   </p>
 
+
+<p class="article-related-inline">Eridu's religious traditions are closely connected with the wider Sumerian pantheon. Meet Enki and other deities in <a href="{{ '/discover/gods-of-ancient-sumer/' | relative_url }}">Gods of Ancient Sumer</a>.</p>
+
   <h2>Where was Eridu?</h2>
 
   <p>
