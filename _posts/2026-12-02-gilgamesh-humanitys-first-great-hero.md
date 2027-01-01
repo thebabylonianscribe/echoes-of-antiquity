@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/gilgamesh.webp
+image_alt: "Illustration of a bearded, crowned figure in patterned robes standing beside a lion, with an ancient stepped temple and city in the background."
 title: "The Epic of Gilgamesh: Story and Characters"
 description: "Meet Gilgamesh, the legendary king whose ancient story explores friendship, ambition, loss and the search for immortality."
 date: 2026-12-02
