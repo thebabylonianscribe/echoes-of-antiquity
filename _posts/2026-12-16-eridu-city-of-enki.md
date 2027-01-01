@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/eridu.webp
+image_alt: "Illustration of an ancient settlement beside marshland, with boats, palm trees, mud-brick houses and a raised temple building."
 title: "Eridu: The Ancient City of Enki"
 description: "Explore Eridu, one of southern Mesopotamia’s earliest sacred centres, its temple of Enki, archaeological layers and role in Sumerian traditions about the beginnings of civilization."
 date: 2026-12-16
