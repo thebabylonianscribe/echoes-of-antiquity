@@ -65,47 +65,35 @@ permalink: /
   <div class="section-heading">
     <p class="eyebrow">EXPLORE THE ANCIENT WORLD</p>
     <h2 id="tablets-title">Choose a subject to explore.</h2>
-    <p>Start with a topic and follow the evidence, stories and discoveries preserved from the ancient world.</p>
+    <p>Four broad subjects make it easier to find the articles you want to read.</p>
   </div>
   <div class="home-tablet-grid">
     <a class="home-clay-tablet" href="{{ '/discover/#civilizations' | relative_url }}">
-      <span class="tablet-sign" aria-hidden="true">𒀭</span>
-      <span class="tablet-label">PLACES &amp; PEOPLE</span>
-      <strong>Mesopotamia &amp; Civilizations</strong>
-      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
+      <span class="tablet-sign" aria-hidden="true">𒆠</span>
+      <span class="tablet-label">PLACES & PEOPLE</span>
+      <strong>Mesopotamia & Early Civilizations</strong>
+      <span class="tablet-link">Explore 3 articles →</span>
     </a>
     <a class="home-clay-tablet" href="{{ '/discover/#writing' | relative_url }}">
       <span class="tablet-sign" aria-hidden="true">𒁹</span>
-      <span class="tablet-label">WRITING &amp; KNOWLEDGE</span>
-      <strong>Cuneiform &amp; Writing</strong>
-      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
+      <span class="tablet-label">WRITING & KNOWLEDGE</span>
+      <strong>Cuneiform & Writing</strong>
+      <span class="tablet-link">Explore 2 articles →</span>
     </a>
     <a class="home-clay-tablet" href="{{ '/discover/#stories' | relative_url }}">
       <span class="tablet-sign" aria-hidden="true">𒀭</span>
-      <span class="tablet-label">MYTHS &amp; LITERATURE</span>
-      <strong>Gods &amp; Mythology</strong>
-      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
+      <span class="tablet-label">BELIEFS & STORIES</span>
+      <strong>Gods, Myths & Literature</strong>
+      <span class="tablet-link">Explore 2 articles →</span>
     </a>
-    <a class="home-clay-tablet" href="{{ '/discover/#daily-life' | relative_url }}">
+    <a class="home-clay-tablet" href="{{ '/discover/#society' | relative_url }}">
       <span class="tablet-sign" aria-hidden="true">𒂍</span>
-      <span class="tablet-label">PEOPLE &amp; DAILY LIFE</span>
-      <strong>Life in Ancient Sumer</strong>
-      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
-    </a>
-    <a class="home-clay-tablet" href="{{ '/discover/#economy' | relative_url }}">
-      <span class="tablet-sign" aria-hidden="true">𒊬</span>
-      <span class="tablet-label">ECONOMY &amp; CONNECTIONS</span>
-      <strong>Trade &amp; Exchange</strong>
-      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
-    </a>
-    <a class="home-clay-tablet" href="{{ '/discover/#law' | relative_url }}">
-      <span class="tablet-sign" aria-hidden="true">𒉈</span>
-      <span class="tablet-label">LAW &amp; SOCIETY</span>
-      <strong>Rules &amp; Society</strong>
-      <span class="tablet-link">Explore this subject <span aria-hidden="true">→</span></span>
+      <span class="tablet-label">PEOPLE & SOCIETY</span>
+      <strong>Life, Society & Power</strong>
+      <span class="tablet-link">Explore 6 articles →</span>
     </a>
   </div>
-  <p class="home-tablets-more"><a class="text-link" href="{{ '/discover/' | relative_url }}">View all articles and topics →</a></p>
+  <p class="home-tablets-more"><a class="text-link" href="{{ '/discover/' | relative_url }}">View the complete article library →</a></p>
 </section>
 
 <section class="home-pathways" aria-labelledby="pathways-title">
