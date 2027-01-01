@@ -24,6 +24,9 @@ permalink: /discover/mesopotamian-trade-and-economy/
     Trade connected these local economies to a much wider world.
   </p>
 
+
+<p class="article-related-inline">Trade affected the work, food and material choices of ordinary households. Continue with <a href="{{ '/discover/daily-life-in-ancient-sumer/' | relative_url }}">daily life in ancient Sumer</a> to see how economic activity connected with everyday experience.</p>
+
   <h2>Why trade mattered</h2>
 
   <p>
