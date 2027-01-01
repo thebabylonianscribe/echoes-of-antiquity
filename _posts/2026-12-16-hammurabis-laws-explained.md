@@ -24,6 +24,9 @@ permalink: /discover/hammurabis-laws-explained/
     a complete record of how every case was decided.
   </p>
 
+
+<p class="article-related-inline">To compare Babylonian law with the institutions of earlier Sumerian city-states, see <a href="{{ '/discover/how-sumerian-cities-were-governed/' | relative_url }}">how Sumerian cities were governed</a>.</p>
+
   <h2>Who was Hammurabi?</h2>
 
   <p>
