@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/sumerian-king-list.webp
+image_alt: "Illustration of a large clay tablet covered in cuneiform signs, with a smaller inscribed fragment beside it."
 title: "The Sumerian King List: History and Myth"
 description: "Discover what the Sumerian King List records, why its earliest rulers have impossibly long reigns, and how historians use this ancient text with caution."
 date: 2026-12-16
