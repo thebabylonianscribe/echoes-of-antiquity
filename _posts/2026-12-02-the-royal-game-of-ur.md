@@ -12,6 +12,9 @@ author: Echoes of Antiquity
 permalink: /discover/royal-game-of-ur/
 ---
 
+
+<p class="article-related-inline">The game offers one small window into the wider routines and experiences of ancient communities. Continue with <a href="{{ '/discover/daily-life-in-ancient-sumer/' | relative_url }}">daily life in ancient Sumer</a>.</p>
+
 ## A game from the ancient world
 
 Imagine sitting down with a friend, placing small pieces on a board, rolling dice and hoping to reach the finish before your opponent.
