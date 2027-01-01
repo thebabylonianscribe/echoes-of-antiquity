@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/sumerian-government.webp
+image_alt: "Illustration of a bearded ruler seated on a throne in an ancient city, with a stepped temple, defensive wall and a tablet on a small stand."
 title: "How Were Sumerian Cities Governed?"
 description: "Explore how power worked in ancient Sumerian city-states, from temple institutions and rulers to palace administration, warfare and political reform."
 date: 2026-12-16
