@@ -32,6 +32,9 @@ permalink: /discover/how-sumerian-cities-were-governed/
     temples, rulers, households and the palace.
   </p>
 
+
+<p class="article-related-inline">The changing role of rulers is also reflected in ancient traditions about dynasties and political authority. Read <a href="{{ '/discover/sumerian-king-list/' | relative_url }}">the Sumerian King List</a> for another perspective on kingship.</p>
+
   <h2>A city-state was more than its walls</h2>
 
   <p>
