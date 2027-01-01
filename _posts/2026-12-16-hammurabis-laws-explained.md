@@ -1,6 +1,7 @@
 ---
 layout: article
 image: /assets/images/articles/hammurabi-laws.webp
+image_alt: "Illustration of a tall stone law stele covered in cuneiform, with a standing figure facing a seated figure carved at the top."
 title: "Hammurabi’s Laws: What They Reveal About Babylon"
 description: "Learn what Hammurabi’s famous law collection says about justice, family, work, property and social status in Old Babylonian Mesopotamia."
 date: 2026-12-16
