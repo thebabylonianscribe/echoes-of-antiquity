@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Search the Collection
-description: Search articles, learning lessons, interactive experiences, vocabulary and tools across Echoes of Antiquity.
+description: Search articles, learning lessons, interactive experiences, vocabulary and tools across Echoes of Babylon.
 permalink: /search/
 ---
 
